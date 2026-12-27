@@ -1,0 +1,331 @@
+[
+ {
+  "id": "19-259b5c90",
+  "lesson": 19,
+  "text": "I wonder how [...] students are in Tom's class.",
+  "options": [
+   "many",
+   "some",
+   "much",
+   "any"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Tôi tự hỏi liệu lớp của Tom có bao nhiêu học sinh.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2537905 (CK) & #9010043 (Kenbi93)"
+ },
+ {
+  "id": "19-38b2f439",
+  "lesson": 19,
+  "text": "How [...] money is left?",
+  "options": [
+   "much",
+   "any",
+   "some",
+   "many"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ không đếm được đi với much.",
+  "translation": "Còn lại bao nhiêu tiền?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3823069 (CK) & #5767684 (yippe)"
+ },
+ {
+  "id": "19-45e951eb",
+  "lesson": 19,
+  "text": "How [...] moons does Jupiter have?",
+  "options": [
+   "much",
+   "many",
+   "any",
+   "some"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Sao Mộc có mấy mặt trăng?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1820916 (Amastan) & #9793931 (dotheduyet1999)"
+ },
+ {
+  "id": "19-70fd170f",
+  "lesson": 19,
+  "text": "How [...] children do you have?",
+  "options": [
+   "much",
+   "any",
+   "some",
+   "many"
+  ],
+  "answer": 3,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Bạn có mấy người con?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #24512 (CK) & #9734396 (dotheduyet1999)"
+ },
+ {
+  "id": "19-7466027c",
+  "lesson": 19,
+  "text": "How [...] people do you know named Tom?",
+  "options": [
+   "much",
+   "many",
+   "any",
+   "some"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Có bao nhiêu người mà bạn biết tên là Tom?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5903484 (CK) & #13249749 (leucammieuvu)"
+ },
+ {
+  "id": "19-78f54e65",
+  "lesson": 19,
+  "text": "How [...] kids do you have?",
+  "options": [
+   "much",
+   "many",
+   "any",
+   "some"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Bạn có mấy người con?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #245942 (CK) & #9734396 (dotheduyet1999)"
+ },
+ {
+  "id": "19-8b906f9f",
+  "lesson": 19,
+  "text": "How [...] times do I need to repeat it?",
+  "options": [
+   "much",
+   "some",
+   "any",
+   "many"
+  ],
+  "answer": 3,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Tôi cần phải lặp lại điều này bao nhiêu lần nữa?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4943621 (AlanF_US) & #4950204 (ChinesePoster)"
+ },
+ {
+  "id": "19-919bb779",
+  "lesson": 19,
+  "text": "How [...] sandwiches are there left?",
+  "options": [
+   "much",
+   "many",
+   "any",
+   "some"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2042 (Swift) & #12562909 (thanhcona40)"
+ },
+ {
+  "id": "19-99304792",
+  "lesson": 19,
+  "text": "How [...] work do you have to do today?",
+  "options": [
+   "some",
+   "many",
+   "much",
+   "any"
+  ],
+  "answer": 2,
+  "explanation": "Danh từ không đếm được đi với much.",
+  "translation": "Bạn phải làm bao nhiêu việc trong hôm nay?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6435786 (CK) & #10291522 (Alex_do)"
+ },
+ {
+  "id": "19-b25314c4",
+  "lesson": 19,
+  "text": "How [...] people are there in your family?",
+  "options": [
+   "many",
+   "some",
+   "any",
+   "much"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Nhà bạn có mấy người?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #387554 (Mouseneb) & #13480577 (leucammieuvu)"
+ },
+ {
+  "id": "19-ba34d91e",
+  "lesson": 19,
+  "text": "How [...] years were you in Boston?",
+  "options": [
+   "many",
+   "any",
+   "some",
+   "much"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Bạn đã ở Boston bao nhiêu năm?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6348190 (CK) & #11445027 (chaule3)"
+ },
+ {
+  "id": "19-bc37d952",
+  "lesson": 19,
+  "text": "How [...] floors does that building have?",
+  "options": [
+   "any",
+   "many",
+   "some",
+   "much"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Cái tòa nhà kia có bao nhiêu tầng?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #68629 (CK) & #9715115 (dotheduyet1999)"
+ },
+ {
+  "id": "19-c8c7e279",
+  "lesson": 19,
+  "text": "How [...] sisters do you have?",
+  "options": [
+   "many",
+   "any",
+   "some",
+   "much"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Nhà bạn có mấy chị em gái?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #69563 (CK) & #9012875 (dotheduyet1999)"
+ },
+ {
+  "id": "19-ce0bac29",
+  "lesson": 19,
+  "text": "How [...] time do you think you need to do that?",
+  "options": [
+   "any",
+   "much",
+   "some",
+   "many"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ không đếm được đi với much.",
+  "translation": "Bạn nghĩ bạn cần bao nhiêu thời gian để làm điều đó?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6235607 (CK) & #11412650 (chaule3)"
+ },
+ {
+  "id": "19-d90105fa",
+  "lesson": 19,
+  "text": "How [...] pictures did you take on your trip?",
+  "options": [
+   "any",
+   "many",
+   "some",
+   "much"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Hôm bữa đi chơi chụp được bao nhiêu tấm hình vậy?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3819087 (CK) & #4623062 (khoaharp)"
+ },
+ {
+  "id": "19-da015848",
+  "lesson": 19,
+  "text": "How [...] money does Tom make a month?",
+  "options": [
+   "much",
+   "any",
+   "some",
+   "many"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ không đếm được đi với much.",
+  "translation": "Tom kiếm được bao nhiêu tiền trong một tháng?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2912623 (CK) & #5147345 (truongap)"
+ },
+ {
+  "id": "19-de0e841f",
+  "lesson": 19,
+  "text": "How [...] cars do you have?",
+  "options": [
+   "many",
+   "much",
+   "any",
+   "some"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Ngài có mấy chiếc xe ô tô?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #265601 (CK) & #8834872 (dotheduyet1999)"
+ },
+ {
+  "id": "19-e5057443",
+  "lesson": 19,
+  "text": "How [...] times have you seen this movie?",
+  "options": [
+   "many",
+   "much",
+   "some",
+   "any"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Bạn đã xem bộ phim này mấy lần?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2538790 (CK) & #10658597 (broombroom)"
+ },
+ {
+  "id": "19-ecbda37c",
+  "lesson": 19,
+  "text": "How [...] liters does it take to fill a hot tub?",
+  "options": [
+   "much",
+   "some",
+   "many",
+   "any"
+  ],
+  "answer": 2,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Cần bao nhiêu lít để đổ đầy bồn tắm nóng?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3087409 (Hybrid) & #5144912 (truongap)"
+ },
+ {
+  "id": "19-ed33a62d",
+  "lesson": 19,
+  "text": "How [...] boys are there in your class?",
+  "options": [
+   "much",
+   "many",
+   "any",
+   "some"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Trong lớp bạn có bao nhiêu con trai?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #70931 (CK) & #9003251 (dotheduyet1999)"
+ },
+ {
+  "id": "19-f5e880a9",
+  "lesson": 19,
+  "text": "How [...] instruments do you know how to play?",
+  "options": [
+   "much",
+   "some",
+   "any",
+   "many"
+  ],
+  "answer": 3,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Bạn biết chơi bao nhiêu nhạc cụ?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4208065 (CK) & #10257824 (hothuyhien)"
+ },
+ {
+  "id": "19-fbea5002",
+  "lesson": 19,
+  "text": "How [...] rackets do you have?",
+  "options": [
+   "many",
+   "much",
+   "any",
+   "some"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Mày có mấy cây vợt?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #69711 (CK) & #1550266 (trieuho)"
+ }
+]

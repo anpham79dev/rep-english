@@ -1,0 +1,332 @@
+[
+ {
+  "id": "12-0bc9628a",
+  "lesson": 12,
+  "text": "One boy is [...] than the other.",
+  "options": [
+   "tallest",
+   "tall",
+   "taller",
+   "most tall"
+  ],
+  "answer": 2,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Một cậu bé cao hơn người còn lại.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1116327 (CM) & #8998849 (dotheduyet1999)"
+ },
+ {
+  "id": "12-178f8cad",
+  "lesson": 12,
+  "text": "My girlfriend is five years [...] than I am.",
+  "options": [
+   "most young",
+   "youngest",
+   "younger",
+   "young"
+  ],
+  "answer": 2,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Bạn gái tôi nhỏ hơn tôi năm tuổi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11427622 (CK) & #12543131 (leucammieuvu)"
+ },
+ {
+  "id": "12-1e65bdde",
+  "lesson": 12,
+  "text": "I thought that you were [...] than that.",
+  "options": [
+   "most smart",
+   "smartest",
+   "smarter",
+   "smart"
+  ],
+  "answer": 2,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tôi tưởng rằng bạn thông minh hơn thế.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7172075 (CK) & #11449236 (chaule3)"
+ },
+ {
+  "id": "12-2c3303e5",
+  "lesson": 12,
+  "text": "Do you think you're [...] than me?",
+  "options": [
+   "smart",
+   "most smart",
+   "smartest",
+   "smarter"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Cậu nghĩ mình thông minh hơn tớ á?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2539908 (CK) & #6275380 (moriole)"
+ },
+ {
+  "id": "12-2ff4487a",
+  "lesson": 12,
+  "text": "She's two years [...] than I am.",
+  "options": [
+   "older",
+   "oldest",
+   "most old",
+   "old"
+  ],
+  "answer": 0,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Nó lớn hơn tôi 2 tuổi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1408623 (CK) & #1564026 (trieuho)"
+ },
+ {
+  "id": "12-3208efdd",
+  "lesson": 12,
+  "text": "Tom is [...] than average.",
+  "options": [
+   "most short",
+   "short",
+   "shorter",
+   "shortest"
+  ],
+  "answer": 2,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tom thấp hơn mức trung bình.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2453028 (sharptoothed) & #3304628 (trieuho)"
+ },
+ {
+  "id": "12-46ba903a",
+  "lesson": 12,
+  "text": "Tom is much [...] than Mary is.",
+  "options": [
+   "young",
+   "most young",
+   "youngest",
+   "younger"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tom nhỏ tuổi hơn Mary nhiều.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5916366 (CK) & #13249784 (leucammieuvu)"
+ },
+ {
+  "id": "12-4eea0508",
+  "lesson": 12,
+  "text": "They're all [...] than you.",
+  "options": [
+   "oldest",
+   "most old",
+   "old",
+   "older"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Họ đều lớn tuổi hơn bạn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3402429 (CK) & #11449317 (chaule3)"
+ },
+ {
+  "id": "12-5a849331",
+  "lesson": 12,
+  "text": "I woke up [...] than usual today.",
+  "options": [
+   "earlier",
+   "earliest",
+   "early",
+   "most early"
+  ],
+  "answer": 0,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Hôm nay tôi dậy sớm hơn so với thông thường.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #13724157 (CK) & #13726642 (leucammieuvu)"
+ },
+ {
+  "id": "12-62298bd6",
+  "lesson": 12,
+  "text": "The population of Japan is [...] than that of Canada.",
+  "options": [
+   "most large",
+   "large",
+   "largest",
+   "larger"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Dân số Nhật Bản nhiều hơn dân số Canada.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #528513 (fanty) & #8973833 (dotheduyet1999)"
+ },
+ {
+  "id": "12-71c77e9c",
+  "lesson": 12,
+  "text": "He came home [...] than usual.",
+  "options": [
+   "late",
+   "latest",
+   "most late",
+   "later"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Anh ấy đã về nhà muộn hơn mọi khi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #289080 (CK) & #9028705 (dotheduyet1999)"
+ },
+ {
+  "id": "12-8d7882b4",
+  "lesson": 12,
+  "text": "Tom does that [...] than me.",
+  "options": [
+   "fast",
+   "fastest",
+   "most fast",
+   "faster"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tom làm điều đó nhanh hơn tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6268213 (CK) & #8961999 (dotheduyet1999)"
+ },
+ {
+  "id": "12-9a982441",
+  "lesson": 12,
+  "text": "I'm [...] than Tom.",
+  "options": [
+   "taller",
+   "tall",
+   "most tall",
+   "tallest"
+  ],
+  "answer": 0,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tôi cao hơn Tom.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2713684 (CK) & #3304649 (trieuho)"
+ },
+ {
+  "id": "12-a72783df",
+  "lesson": 12,
+  "text": "You're much [...] than me, aren't you?",
+  "options": [
+   "fastest",
+   "faster",
+   "fast",
+   "most fast"
+  ],
+  "answer": 1,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Bạn nhanh hơn tôi nhiều, phải không?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6898960 (CK) & #11266531 (chaule3)"
+ },
+ {
+  "id": "12-b06a13f7",
+  "lesson": 12,
+  "text": "My feet are [...] than yours.",
+  "options": [
+   "smaller",
+   "most small",
+   "small",
+   "smallest"
+  ],
+  "answer": 0,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Chân tôi nhỏ hơn chân bạn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3665511 (_undertoad) & #9713050 (dotheduyet1999)"
+ },
+ {
+  "id": "12-b16f5a0b",
+  "lesson": 12,
+  "text": "Tom has to be [...] than me.",
+  "options": [
+   "tall",
+   "taller",
+   "most tall",
+   "tallest"
+  ],
+  "answer": 1,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tom phải cao hơn tôi chứ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5737306 (CM) & #5772352 (yippe)"
+ },
+ {
+  "id": "12-ce2fddd0",
+  "lesson": 12,
+  "text": "Tom is [...] than me, too.",
+  "options": [
+   "old",
+   "oldest",
+   "most old",
+   "older"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tom cũng nhiều tuổi hơn tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7990139 (CK) & #9070965 (dotheduyet1999)"
+ },
+ {
+  "id": "12-d620244c",
+  "lesson": 12,
+  "text": "Japanese is [...] than English.",
+  "options": [
+   "most hard",
+   "hard",
+   "hardest",
+   "harder"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tiếng Nhật khó hơn tiếng Anh.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1542458 (Aomori) & #1542441 (Aomori)"
+ },
+ {
+  "id": "12-ea9177b0",
+  "lesson": 12,
+  "text": "I know that Tom is a few pounds [...] than Mary.",
+  "options": [
+   "heavier",
+   "heavy",
+   "heaviest",
+   "most heavy"
+  ],
+  "answer": 0,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tôi biết là Tom nặng hơn Mary vài pound.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7507939 (CK) & #9075721 (dotheduyet1999)"
+ },
+ {
+  "id": "12-ee67366a",
+  "lesson": 12,
+  "text": "A car is [...] than a bicycle.",
+  "options": [
+   "fastest",
+   "most fast",
+   "faster",
+   "fast"
+  ],
+  "answer": 2,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Xe hơi thì nhanh hơn xe đạp.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1550977 (FiRez) & #1552376 (trieuho)"
+ },
+ {
+  "id": "12-f28f2152",
+  "lesson": 12,
+  "text": "Tom is three years [...] than Mary.",
+  "options": [
+   "younger",
+   "most young",
+   "youngest",
+   "young"
+  ],
+  "answer": 0,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tom nhỏ hơn Mary 3 tuổi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1028477 (CK) & #1554962 (trieuho)"
+ },
+ {
+  "id": "12-fedfa32b",
+  "lesson": 12,
+  "text": "Don't you have anything [...] than that?",
+  "options": [
+   "smaller",
+   "small",
+   "smallest",
+   "most small"
+  ],
+  "answer": 0,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Bạn có cái nào nhỏ hơn cái đó không?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #824823 (Zifre) & #9016108 (dotheduyet1999)"
+ }
+]

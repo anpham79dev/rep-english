@@ -1,0 +1,376 @@
+[
+ {
+  "id": "18-06c0837d",
+  "lesson": 18,
+  "text": "[...] much money is left?",
+  "options": [
+   "How",
+   "Who",
+   "What",
+   "Why"
+  ],
+  "answer": 0,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Còn lại bao nhiêu tiền?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3823069 (CK) & #5767684 (yippe)"
+ },
+ {
+  "id": "18-07769d6d",
+  "lesson": 18,
+  "text": "[...] much are these trousers?",
+  "options": [
+   "How",
+   "Who",
+   "What",
+   "Why"
+  ],
+  "answer": 0,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Chiếc quần tây này giá bao nhiêu?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11277689 (chaule3) & #11277690 (chaule3)"
+ },
+ {
+  "id": "18-0e5950e3",
+  "lesson": 18,
+  "text": "[...] long have you owned it?",
+  "options": [
+   "Why",
+   "How",
+   "Who",
+   "What"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Cậu sở hữu nó được bao lâu rồi?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3378685 (CK) & #5161417 (truongap)"
+ },
+ {
+  "id": "18-124adecb",
+  "lesson": 18,
+  "text": "[...] old are your sisters?",
+  "options": [
+   "Why",
+   "How",
+   "Who",
+   "What"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Chị em trong nhà bạn bao nhiêu tuổi?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6691872 (CK) & #12054429 (dotheduyet1999)"
+ },
+ {
+  "id": "18-2280beb0",
+  "lesson": 18,
+  "text": "[...] old is your dog?",
+  "options": [
+   "What",
+   "Who",
+   "How",
+   "Why"
+  ],
+  "answer": 2,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Con chó của bạn bao nhiêu tuổi?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2556286 (Hybrid) & #9016716 (dotheduyet1999)"
+ },
+ {
+  "id": "18-32e717dc",
+  "lesson": 18,
+  "text": "[...] much are those?",
+  "options": [
+   "How",
+   "Who",
+   "What",
+   "Why"
+  ],
+  "answer": 0,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Những cái đó bao nhiêu tiền?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11277716 (chaule3) & #11277719 (chaule3)"
+ },
+ {
+  "id": "18-3451709a",
+  "lesson": 18,
+  "text": "[...] much will it be?",
+  "options": [
+   "Who",
+   "Why",
+   "What",
+   "How"
+  ],
+  "answer": 3,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Cái này bao nhiêu?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #880528 (CK) & #13173392 (leucammieuvu)"
+ },
+ {
+  "id": "18-36ad0da6",
+  "lesson": 18,
+  "text": "[...] old is that painting?",
+  "options": [
+   "What",
+   "Who",
+   "How",
+   "Why"
+  ],
+  "answer": 2,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Bức họa này bao nhiêu năm rồi?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #436247 (lukaszpp) & #1574473 (trieuho)"
+ },
+ {
+  "id": "18-3c47b5ae",
+  "lesson": 18,
+  "text": "[...] much is this ring?",
+  "options": [
+   "Who",
+   "How",
+   "What",
+   "Why"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Cái nhẫn này bao nhiêu tiền?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4356239 (CK) & #9013926 (dotheduyet1999)"
+ },
+ {
+  "id": "18-462f452d",
+  "lesson": 18,
+  "text": "[...] time is it there now?",
+  "options": [
+   "How",
+   "Why",
+   "Who",
+   "What"
+  ],
+  "answer": 3,
+  "explanation": "Hỏi giờ, màu hay loại thì bắt đầu bằng what.",
+  "translation": "Ở đó bây giờ là mấy giờ?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2182820 (CK) & #9015883 (dotheduyet1999)"
+ },
+ {
+  "id": "18-55bec000",
+  "lesson": 18,
+  "text": "[...] long did you stay?",
+  "options": [
+   "Why",
+   "How",
+   "What",
+   "Who"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Bạn đã ở đây bao lâu",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1373 (CK) & #12534031 (thanhcona40)"
+ },
+ {
+  "id": "18-690fbdc4",
+  "lesson": 18,
+  "text": "[...] long have you known him?",
+  "options": [
+   "Who",
+   "How",
+   "Why",
+   "What"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Bạn đã quen anh ấy được bao lâu rồi?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #284486 (CK) & #9010513 (dotheduyet1999)"
+ },
+ {
+  "id": "18-8c24745c",
+  "lesson": 18,
+  "text": "[...] much are they?",
+  "options": [
+   "Who",
+   "How",
+   "What",
+   "Why"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Chúng bao nhiêu tiền?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #436235 (lukaszpp) & #11277784 (chaule3)"
+ },
+ {
+  "id": "18-91e5b143",
+  "lesson": 18,
+  "text": "[...] long were you in prison?",
+  "options": [
+   "What",
+   "How",
+   "Who",
+   "Why"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Ngươi đã ở trong tù bao lâu?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4013660 (CK) & #12132340 (phongvu)"
+ },
+ {
+  "id": "18-a2a134d1",
+  "lesson": 18,
+  "text": "[...] old are you?",
+  "options": [
+   "How",
+   "Who",
+   "What",
+   "Why"
+  ],
+  "answer": 0,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Bạn bao nhiêu tuổi?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #436243 (lukaszpp) & #4950225 (ChinesePoster)"
+ },
+ {
+  "id": "18-a5654c7a",
+  "lesson": 18,
+  "text": "[...] many kids do you have?",
+  "options": [
+   "Who",
+   "Why",
+   "How",
+   "What"
+  ],
+  "answer": 2,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Bạn có mấy người con?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #245942 (CK) & #9734396 (dotheduyet1999)"
+ },
+ {
+  "id": "18-a7d92c4f",
+  "lesson": 18,
+  "text": "[...] many do you want?",
+  "options": [
+   "How",
+   "What",
+   "Why",
+   "Who"
+  ],
+  "answer": 0,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Bạn muốn bao nhiêu?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #880520 (CK) & #13173391 (leucammieuvu)"
+ },
+ {
+  "id": "18-b04b386e",
+  "lesson": 18,
+  "text": "[...] much is that?",
+  "options": [
+   "Who",
+   "Why",
+   "How",
+   "What"
+  ],
+  "answer": 2,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Cái đó bao nhiêu tiền?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1885879 (CK) & #11277713 (chaule3)"
+ },
+ {
+  "id": "18-b67b54b8",
+  "lesson": 18,
+  "text": "[...] many cars do you have?",
+  "options": [
+   "What",
+   "How",
+   "Who",
+   "Why"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Ngài có mấy chiếc xe ô tô?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #265601 (CK) & #8834872 (dotheduyet1999)"
+ },
+ {
+  "id": "18-ba55d200",
+  "lesson": 18,
+  "text": "[...] much are these sandals?",
+  "options": [
+   "How",
+   "Who",
+   "Why",
+   "What"
+  ],
+  "answer": 0,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11277780 (chaule3) & #11277781 (chaule3)"
+ },
+ {
+  "id": "18-bc108a36",
+  "lesson": 18,
+  "text": "[...] time is it over there?",
+  "options": [
+   "Who",
+   "Why",
+   "What",
+   "How"
+  ],
+  "answer": 2,
+  "explanation": "Hỏi giờ, màu hay loại thì bắt đầu bằng what.",
+  "translation": "Ở đó bây giờ là mấy giờ?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2105466 (Eldad) & #9015883 (dotheduyet1999)"
+ },
+ {
+  "id": "18-d063cdf7",
+  "lesson": 18,
+  "text": "[...] time is it there?",
+  "options": [
+   "Who",
+   "Why",
+   "What",
+   "How"
+  ],
+  "answer": 2,
+  "explanation": "Hỏi giờ, màu hay loại thì bắt đầu bằng what.",
+  "translation": "Ở đó bây giờ là mấy giờ?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1169543 (cruzedu73) & #9015883 (dotheduyet1999)"
+ },
+ {
+  "id": "18-d4c97861",
+  "lesson": 18,
+  "text": "[...] much is the rent?",
+  "options": [
+   "Why",
+   "How",
+   "Who",
+   "What"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Tiền thuê giá bao nhiêu?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2835770 (CK) & #5767683 (yippe)"
+ },
+ {
+  "id": "18-e2d8ecd3",
+  "lesson": 18,
+  "text": "[...] far is it?",
+  "options": [
+   "How",
+   "Who",
+   "Why",
+   "What"
+  ],
+  "answer": 0,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Nó cách bao xa?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #436123 (lukaszpp) & #11373357 (chaule3)"
+ },
+ {
+  "id": "18-fe545860",
+  "lesson": 18,
+  "text": "[...] kind of fish is that?",
+  "options": [
+   "Who",
+   "How",
+   "Why",
+   "What"
+  ],
+  "answer": 3,
+  "explanation": "Hỏi giờ, màu hay loại thì bắt đầu bằng what.",
+  "translation": "Đó là loại cá gì?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1858845 (LanguageExpert) & #3338589 (trieuho)"
+ }
+]

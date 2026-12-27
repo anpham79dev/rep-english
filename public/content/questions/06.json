@@ -1,0 +1,375 @@
+[
+ {
+  "id": "06-1626a8a1",
+  "lesson": 6,
+  "text": "Tom came home [...] midnight.",
+  "options": [
+   "to",
+   "on",
+   "in",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "Giờ đi với at.",
+  "translation": "Tom về nhà lúc nửa đêm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #10543884 (CK) & #13380103 (leucammieuvu)"
+ },
+ {
+  "id": "06-1fa64ec3",
+  "lesson": 6,
+  "text": "It didn't [...] today.",
+  "options": [
+   "rained",
+   "raining",
+   "rain",
+   "rains"
+  ],
+  "answer": 2,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Hôm nay trời không mưa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11325383 (CK) & #13379335 (leucammieuvu)"
+ },
+ {
+  "id": "06-21359633",
+  "lesson": 6,
+  "text": "I got up [...] 6:30.",
+  "options": [
+   "to",
+   "in",
+   "on",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "Giờ đi với at.",
+  "translation": "Tôi dậy lúc 6 rưỡi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5852766 (CK) & #8943436 (dotheduyet1999)"
+ },
+ {
+  "id": "06-3667db6d",
+  "lesson": 6,
+  "text": "We close [...] midnight.",
+  "options": [
+   "to",
+   "at",
+   "on",
+   "in"
+  ],
+  "answer": 1,
+  "explanation": "Giờ đi với at.",
+  "translation": "Chúng tôi đóng cửa lúc nửa đêm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6979871 (Eccles17) & #13380089 (leucammieuvu)"
+ },
+ {
+  "id": "06-4197fced",
+  "lesson": 6,
+  "text": "We close [...] five o'clock.",
+  "options": [
+   "in",
+   "to",
+   "on",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "Giờ đi với at.",
+  "translation": "Chúng tôi đóng cửa lúc năm giờ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11229428 (CK) & #11262220 (chaule3)"
+ },
+ {
+  "id": "06-557b553c",
+  "lesson": 6,
+  "text": "Tom didn't [...] homework.",
+  "options": [
+   "liking",
+   "like",
+   "liked",
+   "likes"
+  ],
+  "answer": 1,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tom không thích bài tập về nhà.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2545205 (CK) & #13426402 (leucammieuvu)"
+ },
+ {
+  "id": "06-56239051",
+  "lesson": 6,
+  "text": "Are you open [...] Saturday?",
+  "options": [
+   "at",
+   "to",
+   "in",
+   "on"
+  ],
+  "answer": 3,
+  "explanation": "Thứ và ngày đi với on.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2780830 (sharptoothed) & #9431928 (dotheduyet1999)"
+ },
+ {
+  "id": "06-5b0fe3f2",
+  "lesson": 6,
+  "text": "I didn't [...] he would come.",
+  "options": [
+   "thought",
+   "think",
+   "thinking",
+   "thinks"
+  ],
+  "answer": 1,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tôi đã không nghĩ anh ta sẽ tới.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #794405 (Shishir) & #12132263 (phongvu)"
+ },
+ {
+  "id": "06-64e4a3e4",
+  "lesson": 6,
+  "text": "Tom didn't [...] a camera.",
+  "options": [
+   "bring",
+   "brought",
+   "brings",
+   "bringing"
+  ],
+  "answer": 0,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tom không mang theo máy quay.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2276706 (CK) & #13271011 (leucammieuvu)"
+ },
+ {
+  "id": "06-6dc68096",
+  "lesson": 6,
+  "text": "Don't think I didn't [...].",
+  "options": [
+   "trying",
+   "tries",
+   "tried",
+   "try"
+  ],
+  "answer": 3,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Đừng nghĩ là tôi đã không thử.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2275339 (CK) & #4789668 (tucm)"
+ },
+ {
+  "id": "06-725de23e",
+  "lesson": 6,
+  "text": "Tom arrived [...] noon.",
+  "options": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "answer": 0,
+  "explanation": "Giờ đi với at.",
+  "translation": "Tom đã đến vào buổi trưa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7947445 (CK) & #13388952 (leucammieuvu)"
+ },
+ {
+  "id": "06-7ba12e72",
+  "lesson": 6,
+  "text": "Tom left [...] midnight.",
+  "options": [
+   "in",
+   "on",
+   "to",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "Giờ đi với at.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1024602 (CK) & #13380085 (leucammieuvu)"
+ },
+ {
+  "id": "06-7e98bbff",
+  "lesson": 6,
+  "text": "You didn't [...] to come.",
+  "options": [
+   "having",
+   "has",
+   "had",
+   "have"
+  ],
+  "answer": 3,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Bạn không đến cũng được mà.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3360322 (CK) & #8991837 (dotheduyet1999)"
+ },
+ {
+  "id": "06-80aceb51",
+  "lesson": 6,
+  "text": "I didn't [...] enough proof.",
+  "options": [
+   "has",
+   "having",
+   "had",
+   "have"
+  ],
+  "answer": 3,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tôi đã không có đủ bằng chứng.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2275858 (CK) & #5148647 (truongap)"
+ },
+ {
+  "id": "06-8b7a5a26",
+  "lesson": 6,
+  "text": "I didn't [...] to lose Tom.",
+  "options": [
+   "want",
+   "wanted",
+   "wanting",
+   "wants"
+  ],
+  "answer": 0,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tôi đã không muốn đánh mất Tom.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2033188 (CK) & #8995658 (dotheduyet1999)"
+ },
+ {
+  "id": "06-931e3506",
+  "lesson": 6,
+  "text": "Tom graduated [...] 2013.",
+  "options": [
+   "in",
+   "at",
+   "to",
+   "on"
+  ],
+  "answer": 0,
+  "explanation": "Tháng, năm và buổi trong ngày đi với in.",
+  "translation": "Tom đã tốt nghiệp vào năm 2013",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3598194 (Hybrid) & #9009617 (Kenbi93)"
+ },
+ {
+  "id": "06-9a78d14a",
+  "lesson": 6,
+  "text": "Tom arrived [...] midnight.",
+  "options": [
+   "on",
+   "to",
+   "in",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "Giờ đi với at.",
+  "translation": "Tom đã đến lúc nửa đêm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7464502 (CK) & #13380088 (leucammieuvu)"
+ },
+ {
+  "id": "06-9add3aea",
+  "lesson": 6,
+  "text": "Are you open [...] Sunday?",
+  "options": [
+   "to",
+   "in",
+   "on",
+   "at"
+  ],
+  "answer": 2,
+  "explanation": "Thứ và ngày đi với on.",
+  "translation": "Chủ Nhật quán có làm không?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4228344 (CK) & #9015818 (dotheduyet1999)"
+ },
+ {
+  "id": "06-9b1e486e",
+  "lesson": 6,
+  "text": "I left [...] midnight.",
+  "options": [
+   "to",
+   "at",
+   "on",
+   "in"
+  ],
+  "answer": 1,
+  "explanation": "Giờ đi với at.",
+  "translation": "Tôi rời đi lúc nửa đêm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5858220 (CK) & #13380094 (leucammieuvu)"
+ },
+ {
+  "id": "06-9d7b4736",
+  "lesson": 6,
+  "text": "I didn't [...] to interrupt.",
+  "options": [
+   "wanting",
+   "wanted",
+   "wants",
+   "want"
+  ],
+  "answer": 3,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tôi không muốn làm gián đoạn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2012628 (CK) & #10282136 (Alex_do)"
+ },
+ {
+  "id": "06-a4919658",
+  "lesson": 6,
+  "text": "I didn't [...] it.",
+  "options": [
+   "liking",
+   "like",
+   "liked",
+   "likes"
+  ],
+  "answer": 1,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "tôi không thích nó",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1386 (CK) & #9555107 (Alex_do)"
+ },
+ {
+  "id": "06-adf8398b",
+  "lesson": 6,
+  "text": "Tom got home [...] midnight.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "to"
+  ],
+  "answer": 1,
+  "explanation": "Giờ đi với at.",
+  "translation": "Tom đã về đến nhà vào lúc nửa đêm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6439898 (CK) & #9033846 (dotheduyet1999)"
+ },
+ {
+  "id": "06-c5aab69e",
+  "lesson": 6,
+  "text": "I think I didn't [...] that.",
+  "options": [
+   "doing",
+   "do",
+   "did",
+   "does"
+  ],
+  "answer": 1,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tôi nghĩ tôi đã không làm điều đó.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6355244 (CK) & #11409350 (chaule3)"
+ },
+ {
+  "id": "06-d4c66c54",
+  "lesson": 6,
+  "text": "Tom didn't [...] our calls.",
+  "options": [
+   "answers",
+   "answer",
+   "answering",
+   "answered"
+  ],
+  "answer": 1,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tom đã không trả lời các cuộc gọi của chúng tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2279320 (CK) & #5161362 (truongap)"
+ },
+ {
+  "id": "06-fb08d9c2",
+  "lesson": 6,
+  "text": "Where were you [...] Monday?",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "answer": 1,
+  "explanation": "Thứ và ngày đi với on.",
+  "translation": "Bạn đã ở đâu vào thứ Hai?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6439786 (CK) & #10703681 (quoctrong018)"
+ }
+]

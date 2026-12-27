@@ -1,0 +1,302 @@
+[
+ {
+  "id": "03-0cb1a3c2",
+  "lesson": 3,
+  "text": "There [...] a crowd of people on the street.",
+  "options": [
+   "has",
+   "have",
+   "are",
+   "is"
+  ],
+  "answer": 3,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Có một đám đông trên đường",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #278350 (CK) & #1541852 (Aomori)"
+ },
+ {
+  "id": "03-12225a7f",
+  "lesson": 3,
+  "text": "There [...] a melon on the table.",
+  "options": [
+   "is",
+   "are",
+   "have",
+   "has"
+  ],
+  "answer": 0,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Trên bàn có một quả dưa bở.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #379048 (MUIRIEL) & #9089514 (dotheduyet1999)"
+ },
+ {
+  "id": "03-1b110825",
+  "lesson": 3,
+  "text": "There [...] three students with the same name in that class.",
+  "options": [
+   "have",
+   "is",
+   "has",
+   "are"
+  ],
+  "answer": 3,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Trong lớp đó có ba học sinh trùng tên nhau.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3696790 (Lindoula) & #10540485 (dotheduyet1999)"
+ },
+ {
+  "id": "03-1e370e9e",
+  "lesson": 3,
+  "text": "There [...] a fork missing.",
+  "options": [
+   "are",
+   "have",
+   "is",
+   "has"
+  ],
+  "answer": 2,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Thiếu một cái nĩa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #34390 (autuno) & #510394 (autuno)"
+ },
+ {
+  "id": "03-27de3673",
+  "lesson": 3,
+  "text": "There [...] many trees in the forest.",
+  "options": [
+   "has",
+   "is",
+   "are",
+   "have"
+  ],
+  "answer": 2,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có nhiều cây trong rừng.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11303159 (chaule3) & #11303162 (chaule3)"
+ },
+ {
+  "id": "03-29454f80",
+  "lesson": 3,
+  "text": "There [...] three buttons.",
+  "options": [
+   "are",
+   "is",
+   "has",
+   "have"
+  ],
+  "answer": 0,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có ba cái nút.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4496210 (CK) & #12132321 (phongvu)"
+ },
+ {
+  "id": "03-31777bd8",
+  "lesson": 3,
+  "text": "There [...] three boys in the yard.",
+  "options": [
+   "have",
+   "has",
+   "is",
+   "are"
+  ],
+  "answer": 3,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có ba cậu bé trong sân.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11221874 (CK) & #11263706 (chaule3)"
+ },
+ {
+  "id": "03-5d6b094a",
+  "lesson": 3,
+  "text": "There [...] many words that I don't understand.",
+  "options": [
+   "are",
+   "is",
+   "has",
+   "have"
+  ],
+  "answer": 0,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có nhiều từ mà tôi không hiểu.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1414 (CK) & #8974701 (dotheduyet1999)"
+ },
+ {
+  "id": "03-62220886",
+  "lesson": 3,
+  "text": "There [...] seven days in a week.",
+  "options": [
+   "have",
+   "is",
+   "has",
+   "are"
+  ],
+  "answer": 3,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có bảy ngày trong một tuần.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #27727 (CM) & #11328605 (chaule3)"
+ },
+ {
+  "id": "03-681413a1",
+  "lesson": 3,
+  "text": "There [...] several customers in the restaurant.",
+  "options": [
+   "are",
+   "have",
+   "has",
+   "is"
+  ],
+  "answer": 0,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có nhiều khách đến ăn tại nhà hang.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #29511 (CK) & #4456399 (thuha0812)"
+ },
+ {
+  "id": "03-78c3257f",
+  "lesson": 3,
+  "text": "There [...] a castle in the background of the picture.",
+  "options": [
+   "is",
+   "have",
+   "has",
+   "are"
+  ],
+  "answer": 0,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Phần phông nền của bức tranh có một tòa lâu đài.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #49018 (CK) & #12054389 (dotheduyet1999)"
+ },
+ {
+  "id": "03-84412daf",
+  "lesson": 3,
+  "text": "There [...] many careers open to women.",
+  "options": [
+   "are",
+   "has",
+   "have",
+   "is"
+  ],
+  "answer": 0,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có rất nhiều công việc rộng mở dành cho phụ nữ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #318743 (CK) & #3309243 (trieuho)"
+ },
+ {
+  "id": "03-892b3f33",
+  "lesson": 3,
+  "text": "There [...] many things to see and visit here.",
+  "options": [
+   "is",
+   "has",
+   "are",
+   "have"
+  ],
+  "answer": 2,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có nhiều thứ để xem và ghé thăm ở đây.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #9444581 (sundown) & #11432306 (chaule3)"
+ },
+ {
+  "id": "03-8c542985",
+  "lesson": 3,
+  "text": "There [...] a big sofa in the living room.",
+  "options": [
+   "is",
+   "are",
+   "has",
+   "have"
+  ],
+  "answer": 0,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Có một chiếc ghế sofa lớn trong phòng khách.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11414524 (chaule3) & #11414533 (chaule3)"
+ },
+ {
+  "id": "03-8f101b0a",
+  "lesson": 3,
+  "text": "There [...] many craters on the moon.",
+  "options": [
+   "have",
+   "are",
+   "is",
+   "has"
+  ],
+  "answer": 1,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Trên mặt trăng có nhiều hố.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5318411 (Hybrid) & #13608474 (leucammieuvu)"
+ },
+ {
+  "id": "03-ae9dccae",
+  "lesson": 3,
+  "text": "There [...] a big park next to my house.",
+  "options": [
+   "has",
+   "have",
+   "is",
+   "are"
+  ],
+  "answer": 2,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Có một công viên lớn kế bên nhà tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11273468 (chaule3) & #11273469 (chaule3)"
+ },
+ {
+  "id": "03-b9b7bf00",
+  "lesson": 3,
+  "text": "There [...] many dangers ahead.",
+  "options": [
+   "are",
+   "have",
+   "has",
+   "is"
+  ],
+  "answer": 0,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có nhiều hiểm nguy phía trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7258132 (Hybrid) & #8834930 (dotheduyet1999)"
+ },
+ {
+  "id": "03-ceaf0651",
+  "lesson": 3,
+  "text": "There [...] a knife missing.",
+  "options": [
+   "is",
+   "have",
+   "are",
+   "has"
+  ],
+  "answer": 0,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Thiếu một con dao.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #36555 (CK) & #510399 (autuno)"
+ },
+ {
+  "id": "03-dde88431",
+  "lesson": 3,
+  "text": "There [...] a traffic jam on the highway.",
+  "options": [
+   "are",
+   "has",
+   "have",
+   "is"
+  ],
+  "answer": 3,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Trên đường cao tốc đang xảy ra tình trạng tắc đường.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #435623 (CK) & #8796369 (dotheduyet1999)"
+ },
+ {
+  "id": "03-e2b7ef64",
+  "lesson": 3,
+  "text": "There [...] three options.",
+  "options": [
+   "is",
+   "has",
+   "have",
+   "are"
+  ],
+  "answer": 3,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có ba tuỳ chọn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4013948 (CK) & #13271001 (leucammieuvu)"
+ }
+]

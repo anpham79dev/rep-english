@@ -1,7 +1,7 @@
 // Bước 4: khoét một chỗ trong câu Tatoeba, sinh 3 lựa chọn sai. Luật nào cũng cần dấu hiệu để chỉ một đáp án đúng.
 import { readFileSync } from 'node:fs'
 import nlp from 'compromise'
-import { hash, questionId } from '../../js/core.js'
+import { hash, questionId } from '../../src/lib/core.js'
 import { isMain, resolve, write } from './shared.mjs'
 
 // Chỉ nhận động từ trong danh sách này, để "barely" hay danh từ không bị nhầm thành động từ.
@@ -60,6 +60,18 @@ const RULES = [
     { lesson: 11, requires: /\b(for|since|yet|ever|never)\b/, pattern: /\b((?:have|has|haven't|hasn't|I've|We've|They've|You've) (?:never |ever |already )?)(\w+)\b/, forms: PP, options: (d) => [d.pp, d.base, d.ing, d.s], explain: () => 'Sau have, has là dạng thứ ba của động từ.' },
     { lesson: 14, requires: /\b(will|won't|'ll)\b/, pattern: /\b([Ii]f (?:I|you|we|they) )(\w+)\b/, forms: FORMS, skip: ['have'], options: (d) => [d.base, d.s, 'will ' + d.base, d.ing], explain: () => 'Sau if dùng hiện tại đơn, will nằm ở vế kia.' },
     { lesson: 14, requires: /\b(will|won't|'ll)\b/, pattern: /\b([Ii]f (?:he|she|it|Tom|Mary) )(\w+)\b/, forms: S, options: (d) => [d.s, d.base, 'will ' + d.base, d.ing], explain: () => 'Sau if dùng hiện tại đơn, will nằm ở vế kia.' },
+    { lesson: 1, pattern: /^((?:I|You|He|She|It|We|They) )(am|is|are)\b/, choices: ['am', 'is', 'are', 'be'], explain: (m) => `${m[1].trim()} đi với ${m[2]}.` },
+    { lesson: 7, requires: /\b(when|while)\b/i, pattern: /\b((?:was|were) )(\w+ing)\b/, forms: ING, options: (d) => [d.ing, d.base, d.s, 'to ' + d.base], explain: () => 'Việc đang diễn ra lúc đó thì dùng was, were + động từ thêm ing.' },
+    { lesson: 10, pattern: /\b((?:went|came|go|come|stopped) (?:\w+ ){1,4})(to \w+)\b/i, lookup: (x) => FORMS[x.slice(3)], options: (d) => ['to ' + d.base, d.s, 'for ' + d.base, d.past], explain: () => 'Nói mục đích thì dùng to + động từ gốc.' },
+    { lesson: 13, pattern: /\b((?:man|woman|boy|girl|person|people|someone|anyone|friend|friends) )(who)(?= \w)/, choices: ['who', 'which', 'what', 'where'], explain: () => 'Nói rõ về người thì dùng who.' },
+    { lesson: 15, pattern: /\b((?:was|were|is|are) )(\w+)(?= by\b)/, forms: PP, options: (d) => [d.pp, d.base, d.ing, d.s], explain: () => 'Câu bị động: be + dạng thứ ba của động từ. By cho biết ai làm.' },
+    { lesson: 17, pattern: /\b((?:to|with|for|at|of|about) )(me|us|them)(?=[.?!]$)/, choices: (x) => ({ me: ['me', 'I', 'my', "I'm"], us: ['us', 'we', 'our', "we're"], them: ['them', 'they', 'their', "they're"] })[x], explain: (m) => `Đứng sau ${m[1].trim()} là người nhận, nên dùng ${m[2]}.` },
+    { lesson: 18, pattern: /^()(How)(?= (?:old|long|far|often|tall|much|many)\b)/, choices: ['How', 'What', 'Who', 'Why'], explain: () => 'Hỏi mức độ, số lượng thì bắt đầu bằng how.' },
+    { lesson: 18, pattern: /^()(What)(?= (?:time|color|kind)\b)/, choices: ['What', 'How', 'Who', 'Why'], explain: () => 'Hỏi giờ, màu hay loại thì bắt đầu bằng what.' },
+    { lesson: 19, pattern: /\b([Hh]ow )(many|much)(?= \w+ (?:do|does|did|are|is|have|has|can|will|were|was)\b)/, choices: ['many', 'much', 'any', 'some'], explain: (m) => (m[2] === 'many' ? 'Danh từ đếm được số nhiều đi với many.' : 'Danh từ không đếm được đi với much.') },
+    { lesson: 21, pattern: /\b((?:I|You|He|She|It|We|They|Tom|Mary|There) )(used to)(?= \w)/, choices: ['used to', 'use to', 'using to', 'uses to'], explain: () => 'Việc trước đây hay làm, giờ không còn: used to + động từ gốc.' },
+    { lesson: 23, pattern: /\b((?:am|is|are|was|were|'s|'m|'re) )(too)(?= \w+ to \w)/, choices: ['too', 'enough', 'too much', 'many'], explain: () => 'Too đứng trước tính từ, nghĩa là quá mức.' },
+    { lesson: 23, pattern: /\b((?:old|tall|rich|strong|good|big|smart|warm|fast|kind|brave|hard|well|early|long) )(enough)\b/, choices: ['enough', 'too', 'very', 'much'], explain: () => 'Enough đứng sau tính từ hoặc trạng từ.' },
     { lesson: 3, pattern: /^(There )(is|are)(?= (a|an|two|three|four|five|six|seven|many|several)\b)(?! a (?:lot|few|couple|number))/, thereBe: true, explain: (m) => (m[2] === 'is' ? 'Một thứ thì dùng there is.' : 'Nhiều thứ thì dùng there are.') },
 ]
 
@@ -74,7 +86,8 @@ export function generateQuestions(en, translation, source) {
         if (!m || (l.requires && !l.requires.test(text))) continue
         const word = m[2]
         let options
-        if (l.preposition) options = [word, ...['in', 'on', 'at', 'to'].filter((x) => x !== word)]
+        if (l.choices) options = [word, ...(l.choices.call ? l.choices(word) : l.choices).filter((x) => x !== word)]
+        else if (l.preposition) options = [word, ...['in', 'on', 'at', 'to'].filter((x) => x !== word)]
         else if (l.thereBe) options = [word, ...['is', 'are', 'has', 'have'].filter((x) => x !== word)]
         else if (l.comparative) options = COMPARATIVES[word] && !/^more /.test(m[1]) && [word, COMPARATIVES[word], superlative(word), 'most ' + COMPARATIVES[word]]
         else {

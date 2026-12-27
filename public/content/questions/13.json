@@ -1,0 +1,195 @@
+[
+ {
+  "id": "13-0442f00d",
+  "lesson": 13,
+  "text": "I have a friend [...] works for NASA.",
+  "options": [
+   "where",
+   "who",
+   "which",
+   "what"
+  ],
+  "answer": 1,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #249772 (CK) & #5209018 (truongap)"
+ },
+ {
+  "id": "13-3974decd",
+  "lesson": 13,
+  "text": "I don't know anyone [...] doesn't like Christmas.",
+  "options": [
+   "where",
+   "what",
+   "who",
+   "which"
+  ],
+  "answer": 2,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tôi không biết ai lại không thích lễ Giáng Sinh.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7111866 (CK) & #12132265 (phongvu)"
+ },
+ {
+  "id": "13-433d7a46",
+  "lesson": 13,
+  "text": "I can't stand people [...] brag.",
+  "options": [
+   "what",
+   "where",
+   "which",
+   "who"
+  ],
+  "answer": 3,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tôi không ưa nổi mấy đứa thích khoe khoang.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7791655 (CK) & #11475579 (OneJanuary)"
+ },
+ {
+  "id": "13-47b7b352",
+  "lesson": 13,
+  "text": "Tom is the only person [...] can do that, I think.",
+  "options": [
+   "what",
+   "where",
+   "who",
+   "which"
+  ],
+  "answer": 2,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tôi nghĩ Tom là người duy nhất có thể làm điều đó.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4785931 (CK) & #4785949 (tucm)"
+ },
+ {
+  "id": "13-4a1c21c3",
+  "lesson": 13,
+  "text": "Tom is the only person [...] could've done it.",
+  "options": [
+   "what",
+   "where",
+   "which",
+   "who"
+  ],
+  "answer": 3,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tom là người duy nhất có thể làm điều đó.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #8115385 (CK) & #10282113 (Alex_do)"
+ },
+ {
+  "id": "13-5bee1740",
+  "lesson": 13,
+  "text": "The only person [...] can do that is Tom.",
+  "options": [
+   "which",
+   "who",
+   "where",
+   "what"
+  ],
+  "answer": 1,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Người duy nhất có thể làm thế là Tom.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6866354 (CK) & #13344036 (leucammieuvu)"
+ },
+ {
+  "id": "13-8af3b5d7",
+  "lesson": 13,
+  "text": "The boy [...] lives next door often comes home late.",
+  "options": [
+   "what",
+   "which",
+   "where",
+   "who"
+  ],
+  "answer": 3,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Cậu bé hàng xóm nhà tôi rất hay về muộn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #325937 (CK) & #8975305 (dotheduyet1999)"
+ },
+ {
+  "id": "13-abf90cbd",
+  "lesson": 13,
+  "text": "Tom isn't the type of man [...] would do something like that.",
+  "options": [
+   "who",
+   "where",
+   "which",
+   "what"
+  ],
+  "answer": 0,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tom không phải loại người sẽ làm việc đó.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7538991 (CK) & #12132286 (phongvu)"
+ },
+ {
+  "id": "13-b18e5d5e",
+  "lesson": 13,
+  "text": "I have a friend [...] works as a truck driver.",
+  "options": [
+   "where",
+   "who",
+   "what",
+   "which"
+  ],
+  "answer": 1,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tôi có một người bạn làm tài xế xe tải.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #8553826 (CK) & #12132383 (phongvu)"
+ },
+ {
+  "id": "13-b8b0e7e6",
+  "lesson": 13,
+  "text": "Tom isn't the only person [...] was arrested.",
+  "options": [
+   "who",
+   "which",
+   "what",
+   "where"
+  ],
+  "answer": 0,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tom không phải là người duy nhất bị bắt giữ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6342734 (CK) & #8956047 (dotheduyet1999)"
+ },
+ {
+  "id": "13-d1c83f4b",
+  "lesson": 13,
+  "text": "The girl [...] gave me beautiful flowers was your sister.",
+  "options": [
+   "what",
+   "who",
+   "where",
+   "which"
+  ],
+  "answer": 1,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Cô gái mà đã tặng cho tôi những bông hoa đẹp là chị gái bạn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #250173 (CK) & #8998220 (dotheduyet1999)"
+ },
+ {
+  "id": "13-fca1abf0",
+  "lesson": 13,
+  "text": "Tom told me there was someone [...] wanted to see me.",
+  "options": [
+   "what",
+   "who",
+   "which",
+   "where"
+  ],
+  "answer": 1,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tom nói là có người muốn gặp tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5403059 (CK) & #5404909 (Vienna)"
+ },
+ {
+  "id": "13-fef866b5",
+  "lesson": 13,
+  "text": "There seem to be few people [...] can solve that math problem.",
+  "options": [
+   "what",
+   "where",
+   "who",
+   "which"
+  ],
+  "answer": 2,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #45973 (CK) & #1550236 (trieuho)"
+ }
+]

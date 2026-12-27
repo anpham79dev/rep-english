@@ -1,0 +1,391 @@
+[
+ {
+  "id": "01-0025dc1c",
+  "lesson": 1,
+  "text": "He [...] making cookies.",
+  "options": [
+   "be",
+   "are",
+   "am",
+   "is"
+  ],
+  "answer": 3,
+  "explanation": "He đi với is.",
+  "translation": "Anh ta đang làm bánh quy.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #289712 (CK) & #4789688 (tucm)"
+ },
+ {
+  "id": "01-0c1e2fe7",
+  "lesson": 1,
+  "text": "It [...] still raining.",
+  "options": [
+   "be",
+   "is",
+   "am",
+   "are"
+  ],
+  "answer": 1,
+  "explanation": "It đi với is.",
+  "translation": "Trời vẫn đang mưa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11173309 (CK) & #13376832 (leucammieuvu)"
+ },
+ {
+  "id": "01-0e7ab782",
+  "lesson": 1,
+  "text": "She [...] a bad person.",
+  "options": [
+   "is",
+   "are",
+   "be",
+   "am"
+  ],
+  "answer": 0,
+  "explanation": "She đi với is.",
+  "translation": "Cô ta là người xấu.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1654062 (Spamster) & #13271070 (leucammieuvu)"
+ },
+ {
+  "id": "01-13110713",
+  "lesson": 1,
+  "text": "I [...] eating fruit.",
+  "options": [
+   "is",
+   "be",
+   "are",
+   "am"
+  ],
+  "answer": 3,
+  "explanation": "I đi với am.",
+  "translation": "Tôi đang ăn hoa quả.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1484061 (Citrine) & #5772436 (yippe)"
+ },
+ {
+  "id": "01-1718125d",
+  "lesson": 1,
+  "text": "She [...] always busy.",
+  "options": [
+   "is",
+   "am",
+   "are",
+   "be"
+  ],
+  "answer": 0,
+  "explanation": "She đi với is.",
+  "translation": "Chị ấy lúc nào cũng rất bận.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #310487 (CK) & #2979577 (khoaharp)"
+ },
+ {
+  "id": "01-1e043bd4",
+  "lesson": 1,
+  "text": "She [...] very healthy.",
+  "options": [
+   "am",
+   "are",
+   "is",
+   "be"
+  ],
+  "answer": 2,
+  "explanation": "She đi với is.",
+  "translation": "Cô ấy rất khoẻ mạnh.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1126614 (CK) & #5182877 (truongap)"
+ },
+ {
+  "id": "01-257d5f50",
+  "lesson": 1,
+  "text": "She [...] too weak.",
+  "options": [
+   "am",
+   "is",
+   "be",
+   "are"
+  ],
+  "answer": 1,
+  "explanation": "She đi với is.",
+  "translation": "Nó yếu quá.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1551163 (CK) & #1552010 (trieuho)"
+ },
+ {
+  "id": "01-383bacae",
+  "lesson": 1,
+  "text": "I [...] not leaving you.",
+  "options": [
+   "be",
+   "is",
+   "are",
+   "am"
+  ],
+  "answer": 3,
+  "explanation": "I đi với am.",
+  "translation": "Tôi không bỏ bạn mà đi đâu.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #852220 (piksea) & #1542934 (Aomori)"
+ },
+ {
+  "id": "01-3d2dbe09",
+  "lesson": 1,
+  "text": "He [...] five feet tall.",
+  "options": [
+   "be",
+   "am",
+   "is",
+   "are"
+  ],
+  "answer": 2,
+  "explanation": "He đi với is.",
+  "translation": "Anh ta cao mét rưỡi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #300084 (CK) & #5767751 (yippe)"
+ },
+ {
+  "id": "01-3e2bb364",
+  "lesson": 1,
+  "text": "It [...] under the chair.",
+  "options": [
+   "be",
+   "are",
+   "is",
+   "am"
+  ],
+  "answer": 2,
+  "explanation": "It đi với is.",
+  "translation": "Nó ở dưới cái ghế.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #28185 (CK) & #9393186 (dotheduyet1999)"
+ },
+ {
+  "id": "01-3ef978ae",
+  "lesson": 1,
+  "text": "We [...] watching TV.",
+  "options": [
+   "are",
+   "be",
+   "is",
+   "am"
+  ],
+  "answer": 0,
+  "explanation": "We đi với are.",
+  "translation": "Chúng tôi đang xem TV.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #248212 (CK) & #13608445 (leucammieuvu)"
+ },
+ {
+  "id": "01-47f0e4e4",
+  "lesson": 1,
+  "text": "She [...] really cute.",
+  "options": [
+   "am",
+   "are",
+   "be",
+   "is"
+  ],
+  "answer": 3,
+  "explanation": "She đi với is.",
+  "translation": "Cô ấy thực sự dễ thương.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #317044 (CK) & #5144994 (truongap)"
+ },
+ {
+  "id": "01-5a970ea8",
+  "lesson": 1,
+  "text": "They [...] the same age.",
+  "options": [
+   "am",
+   "be",
+   "are",
+   "is"
+  ],
+  "answer": 2,
+  "explanation": "They đi với are.",
+  "translation": "Họ cùng tuổi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #307243 (CK) & #624350 (autuno)"
+ },
+ {
+  "id": "01-6663f247",
+  "lesson": 1,
+  "text": "I [...] sure of success.",
+  "options": [
+   "is",
+   "are",
+   "be",
+   "am"
+  ],
+  "answer": 3,
+  "explanation": "I đi với am.",
+  "translation": "Tôi chắc chắn sẽ thành công.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #249934 (CK) & #4456412 (thuha0812)"
+ },
+ {
+  "id": "01-678bfe87",
+  "lesson": 1,
+  "text": "I [...] eating an apple.",
+  "options": [
+   "be",
+   "is",
+   "are",
+   "am"
+  ],
+  "answer": 3,
+  "explanation": "I đi với am.",
+  "translation": "Tôi đang ăn một quả táo.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #29612 (CK) & #8991260 (dotheduyet1999)"
+ },
+ {
+  "id": "01-72d1b558",
+  "lesson": 1,
+  "text": "It [...] already eleven.",
+  "options": [
+   "be",
+   "are",
+   "is",
+   "am"
+  ],
+  "answer": 2,
+  "explanation": "It đi với is.",
+  "translation": "Đã mười một giờ rồi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1618 (CK) & #5791 (trieuho)"
+ },
+ {
+  "id": "01-89b89ee5",
+  "lesson": 1,
+  "text": "I [...] a shy boy.",
+  "options": [
+   "am",
+   "are",
+   "is",
+   "be"
+  ],
+  "answer": 0,
+  "explanation": "I đi với am.",
+  "translation": "Tôi là một thằng nhóc hay mắc cỡ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #97592 (fcbond) & #1558455 (trieuho)"
+ },
+ {
+  "id": "01-9017ed07",
+  "lesson": 1,
+  "text": "He [...] always with me.",
+  "options": [
+   "are",
+   "is",
+   "be",
+   "am"
+  ],
+  "answer": 1,
+  "explanation": "He đi với is.",
+  "translation": "Anh ấy luôn ở bên tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #289132 (CK) & #13726720 (leucammieuvu)"
+ },
+ {
+  "id": "01-942b2109",
+  "lesson": 1,
+  "text": "You [...] a good cook.",
+  "options": [
+   "are",
+   "be",
+   "am",
+   "is"
+  ],
+  "answer": 0,
+  "explanation": "You đi với are.",
+  "translation": "Bạn giỏi nấu ăn nhỉ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #325767 (CK) & #9035418 (dotheduyet1999)"
+ },
+ {
+  "id": "01-b4ec348f",
+  "lesson": 1,
+  "text": "She [...] from France.",
+  "options": [
+   "be",
+   "is",
+   "are",
+   "am"
+  ],
+  "answer": 1,
+  "explanation": "She đi với is.",
+  "translation": "Cô ấy đến từ Pháp.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #456719 (lukaszpp) & #13249724 (leucammieuvu)"
+ },
+ {
+  "id": "01-b9d2009a",
+  "lesson": 1,
+  "text": "It [...] very hot today.",
+  "options": [
+   "be",
+   "am",
+   "are",
+   "is"
+  ],
+  "answer": 3,
+  "explanation": "It đi với is.",
+  "translation": "Hôm nay rất nóng.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1689 (blay_paul) & #9565224 (Alex_do)"
+ },
+ {
+  "id": "01-baf53994",
+  "lesson": 1,
+  "text": "I [...] at home.",
+  "options": [
+   "am",
+   "is",
+   "are",
+   "be"
+  ],
+  "answer": 0,
+  "explanation": "I đi với am.",
+  "translation": "Tôi đang ở nhà.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #29049 (CK) & #4786144 (tucm)"
+ },
+ {
+  "id": "01-c37967cc",
+  "lesson": 1,
+  "text": "She [...] about my age.",
+  "options": [
+   "are",
+   "am",
+   "be",
+   "is"
+  ],
+  "answer": 3,
+  "explanation": "She đi với is.",
+  "translation": "Cô ấy tầm tuổi tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #311507 (CK) & #9735858 (dotheduyet1999)"
+ },
+ {
+  "id": "01-c4f12c44",
+  "lesson": 1,
+  "text": "I [...] probably lost.",
+  "options": [
+   "be",
+   "is",
+   "am",
+   "are"
+  ],
+  "answer": 2,
+  "explanation": "I đi với am.",
+  "translation": "Có lẽ tôi bị lạc.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #873621 (CM) & #13173374 (leucammieuvu)"
+ },
+ {
+  "id": "01-e1a8c4d5",
+  "lesson": 1,
+  "text": "I [...] really sorry.",
+  "options": [
+   "am",
+   "be",
+   "are",
+   "is"
+  ],
+  "answer": 0,
+  "explanation": "I đi với am.",
+  "translation": "Tôi thật sự rất xin lỗi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #436425 (lukaszpp) & #8839473 (dotheduyet1999)"
+ },
+ {
+  "id": "01-f055b6ef",
+  "lesson": 1,
+  "text": "You [...] in my way.",
+  "options": [
+   "is",
+   "are",
+   "am",
+   "be"
+  ],
+  "answer": 1,
+  "explanation": "You đi với are.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1296 (CK) & #12528560 (thanhcona40)"
+ }
+]

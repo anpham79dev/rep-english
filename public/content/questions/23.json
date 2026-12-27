@@ -1,0 +1,272 @@
+[
+ {
+  "id": "23-00065bae",
+  "lesson": 23,
+  "text": "I was [...] surprised to speak.",
+  "options": [
+   "enough",
+   "too much",
+   "many",
+   "too"
+  ],
+  "answer": 3,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Tôi đã không thể nói nên lời vì quá ngạc nhiên.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #18882 (CK) & #8949939 (dotheduyet1999)"
+ },
+ {
+  "id": "23-1d6bb604",
+  "lesson": 23,
+  "text": "I was [...] astonished to speak.",
+  "options": [
+   "too",
+   "enough",
+   "too much",
+   "many"
+  ],
+  "answer": 0,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Vì quá ngạc nhiên, tôi đã không thể nói nên lời.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #18880 (CK) & #8949940 (dotheduyet1999)"
+ },
+ {
+  "id": "23-34ae93ea",
+  "lesson": 23,
+  "text": "It's [...] late to apologize.",
+  "options": [
+   "too",
+   "many",
+   "too much",
+   "enough"
+  ],
+  "answer": 0,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Bây giờ xin lỗi thì cũng đã quá muộn rồi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4844637 (pig8322) & #8993931 (dotheduyet1999)"
+ },
+ {
+  "id": "23-3610cb6d",
+  "lesson": 23,
+  "text": "He is [...] young to go swimming alone.",
+  "options": [
+   "too much",
+   "too",
+   "many",
+   "enough"
+  ],
+  "answer": 1,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Cháu nó còn nhỏ quá không đi bơi một mình được.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #299538 (CK) & #6275319 (moriole)"
+ },
+ {
+  "id": "23-3d6f8c91",
+  "lesson": 23,
+  "text": "Tom is rich [...] to buy anything he wants.",
+  "options": [
+   "very",
+   "enough",
+   "much",
+   "too"
+  ],
+  "answer": 1,
+  "explanation": "Enough đứng sau tính từ hoặc trạng từ.",
+  "translation": "Tom đủ giàu để mua bất kì thứ gì anh ấy muốn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2835564 (CK) & #10257879 (hothuyhien)"
+ },
+ {
+  "id": "23-57107041",
+  "lesson": 23,
+  "text": "You're not fast [...].",
+  "options": [
+   "too",
+   "much",
+   "enough",
+   "very"
+  ],
+  "answer": 2,
+  "explanation": "Enough đứng sau tính từ hoặc trạng từ.",
+  "translation": "Bạn không đủ nhanh.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1476 (CK) & #5740 (autuno)"
+ },
+ {
+  "id": "23-641ea198",
+  "lesson": 23,
+  "text": "It's [...] late to apologize now.",
+  "options": [
+   "enough",
+   "too much",
+   "many",
+   "too"
+  ],
+  "answer": 3,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Bây giờ xin lỗi thì cũng đã quá muộn rồi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #892470 (Scott) & #8993931 (dotheduyet1999)"
+ },
+ {
+  "id": "23-6562affd",
+  "lesson": 23,
+  "text": "Tom is [...] young to travel alone.",
+  "options": [
+   "enough",
+   "too much",
+   "many",
+   "too"
+  ],
+  "answer": 3,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Tom quá trẻ để du lịch một mình.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1024798 (CK) & #5159970 (truongap)"
+ },
+ {
+  "id": "23-66b085fc",
+  "lesson": 23,
+  "text": "I'm [...] lazy to do my homework.",
+  "options": [
+   "too",
+   "many",
+   "too much",
+   "enough"
+  ],
+  "answer": 0,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Tôi lười làm bài quá.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2155 (CK) & #5925 (khoaharp)"
+ },
+ {
+  "id": "23-88c9dba2",
+  "lesson": 23,
+  "text": "Tom is [...] old to live alone.",
+  "options": [
+   "too",
+   "too much",
+   "enough",
+   "many"
+  ],
+  "answer": 0,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Tom quá già nên khó sống một mình.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7732512 (CK) & #13342807 (leucammieuvu)"
+ },
+ {
+  "id": "23-9cc9826e",
+  "lesson": 23,
+  "text": "He is [...] tired to go any farther.",
+  "options": [
+   "too much",
+   "too",
+   "enough",
+   "many"
+  ],
+  "answer": 1,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Anh ta quá mệt đến nỗi không đi xa hôn được nữa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #302933 (CK) & #1541950 (Aomori)"
+ },
+ {
+  "id": "23-a303c192",
+  "lesson": 23,
+  "text": "I'm not old [...] to get a driver's license.",
+  "options": [
+   "very",
+   "much",
+   "enough",
+   "too"
+  ],
+  "answer": 2,
+  "explanation": "Enough đứng sau tính từ hoặc trạng từ.",
+  "translation": "Tớ chưa đủ tuổi lấy bằng lái xe.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1241202 (xellugis) & #6275389 (moriole)"
+ },
+ {
+  "id": "23-b4785fea",
+  "lesson": 23,
+  "text": "It's not big [...].",
+  "options": [
+   "very",
+   "enough",
+   "much",
+   "too"
+  ],
+  "answer": 1,
+  "explanation": "Enough đứng sau tính từ hoặc trạng từ.",
+  "translation": "Nó không đủ to.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6815351 (CK) & #8961808 (dotheduyet1999)"
+ },
+ {
+  "id": "23-bc9aba84",
+  "lesson": 23,
+  "text": "She is [...] young to go to school.",
+  "options": [
+   "enough",
+   "too much",
+   "too",
+   "many"
+  ],
+  "answer": 2,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Nó còn quá trẻ để đi học.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #317330 (CK) & #1543765 (Aomori)"
+ },
+ {
+  "id": "23-be1c280e",
+  "lesson": 23,
+  "text": "I'm strong [...] to do that now.",
+  "options": [
+   "much",
+   "enough",
+   "too",
+   "very"
+  ],
+  "answer": 1,
+  "explanation": "Enough đứng sau tính từ hoặc trạng từ.",
+  "translation": "Tôi bây giờ đủ mạnh mẽ để làm điều đó.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2540887 (CK) & #11265099 (chaule3)"
+ },
+ {
+  "id": "23-c0104ce0",
+  "lesson": 23,
+  "text": "My brother is big [...] to travel alone.",
+  "options": [
+   "enough",
+   "much",
+   "too",
+   "very"
+  ],
+  "answer": 0,
+  "explanation": "Enough đứng sau tính từ hoặc trạng từ.",
+  "translation": "Anh của tôi đủ lớn để đi du lịch một mình.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #250702 (CM) & #1570329 (trieuho)"
+ },
+ {
+  "id": "23-ceb1eb45",
+  "lesson": 23,
+  "text": "That isn't good [...] for you.",
+  "options": [
+   "much",
+   "very",
+   "enough",
+   "too"
+  ],
+  "answer": 2,
+  "explanation": "Enough đứng sau tính từ hoặc trạng từ.",
+  "translation": "Điều đó không đủ tốt cho bạn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #10038522 (CK) & #11412644 (chaule3)"
+ },
+ {
+  "id": "23-f5cb36f8",
+  "lesson": 23,
+  "text": "Tom is [...] old to do that.",
+  "options": [
+   "too",
+   "many",
+   "too much",
+   "enough"
+  ],
+  "answer": 0,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Tom đã quá già để làm điều đó",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3408873 (CK) & #4332930 (truongdathuong)"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "id": "07-04a5bcba",
+  "lesson": 7,
+  "text": "It was [...] when I woke up.",
+  "options": [
+   "to snow",
+   "snowing",
+   "snows",
+   "snow"
+  ],
+  "answer": 1,
+  "explanation": "Việc đang diễn ra lúc đó thì dùng was, were + động từ thêm ing.",
+  "translation": "Trời đang đổ tuyết khi tôi thức dậy.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #456163 (lukaszpp) & #13249710 (leucammieuvu)"
+ },
+ {
+  "id": "07-16796f94",
+  "lesson": 7,
+  "text": "I didn't have a bicycle when I was [...] up.",
+  "options": [
+   "growing",
+   "to grow",
+   "grows",
+   "grow"
+  ],
+  "answer": 0,
+  "explanation": "Việc đang diễn ra lúc đó thì dùng was, were + động từ thêm ing.",
+  "translation": "Hồi nhỏ tôi không có xe đạp.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6236531 (CK) & #9419168 (dotheduyet1999)"
+ },
+ {
+  "id": "07-e8617ece",
+  "lesson": 7,
+  "text": "I was [...] out, when the telephone rang.",
+  "options": [
+   "to go",
+   "goes",
+   "going",
+   "go"
+  ],
+  "answer": 2,
+  "explanation": "Việc đang diễn ra lúc đó thì dùng was, were + động từ thêm ing.",
+  "translation": "Tôi đang định ra ngoài thì chuông điện thoại reo lên.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #256631 (CK) & #9038122 (dotheduyet1999)"
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "id": "10-196ff5df",
+  "lesson": 10,
+  "text": "Perhaps we should go to Boston next week [...] Tom.",
+  "options": [
+   "visited",
+   "visits",
+   "to visit",
+   "for visit"
+  ],
+  "answer": 2,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Có lẽ chúng ta nên đến Boston vào tuần sau để thăm Tom",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3734672 (CK) & #10257463 (hothuyhien)"
+ },
+ {
+  "id": "10-45c9b8c6",
+  "lesson": 10,
+  "text": "Why don't we go out and get something [...]?",
+  "options": [
+   "for eat",
+   "to eat",
+   "eats",
+   "ate"
+  ],
+  "answer": 1,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Tại sao chúng ta không ra ngoài kiếm gì để ăn?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #954669 (CK) & #3486784 (tucm)"
+ },
+ {
+  "id": "10-6504e90a",
+  "lesson": 10,
+  "text": "I went to the post office [...] a package.",
+  "options": [
+   "sent",
+   "for send",
+   "to send",
+   "sends"
+  ],
+  "answer": 2,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Tôi đến bưu điện để gửi một bưu kiện.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #10157117 (ddnktr) & #13344111 (leucammieuvu)"
+ },
+ {
+  "id": "10-8f7d3273",
+  "lesson": 10,
+  "text": "I just came by [...] you that I'm moving to Boston.",
+  "options": [
+   "to tell",
+   "for tell",
+   "told",
+   "tells"
+  ],
+  "answer": 0,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Tôi chỉ ghé qua để cho bạn biết là tôi sẽ dọn đi Boston.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3148424 (CK) & #3484824 (tucm)"
+ },
+ {
+  "id": "10-926617ca",
+  "lesson": 10,
+  "text": "Tom went to Paris [...] French.",
+  "options": [
+   "studies",
+   "for study",
+   "to study",
+   "studied"
+  ],
+  "answer": 2,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Tom tới Paris để học tiếng Pháp.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4498975 (CK) & #6275558 (moriole)"
+ },
+ {
+  "id": "10-a63e2599",
+  "lesson": 10,
+  "text": "We came here [...].",
+  "options": [
+   "helped",
+   "to help",
+   "for help",
+   "helps"
+  ],
+  "answer": 1,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Chúng tôi đến đây để giúp đỡ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #9803101 (CK) & #13485406 (leucammieuvu)"
+ },
+ {
+  "id": "10-b3cea325",
+  "lesson": 10,
+  "text": "She came to Japan [...] Japanese.",
+  "options": [
+   "studies",
+   "for study",
+   "studied",
+   "to study"
+  ],
+  "answer": 3,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Cô ấy đến Nhật để học Nhật ngữ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1938952 (linguine) & #1838413 (dreznovk)"
+ },
+ {
+  "id": "10-d6ccd7fc",
+  "lesson": 10,
+  "text": "I went for a walk [...] some air.",
+  "options": [
+   "to get",
+   "got",
+   "gets",
+   "for get"
+  ],
+  "answer": 0,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Tôi đã đi dạo để có chút không khí.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #180285 (gabesilk) & #11378866 (chaule3)"
+ },
+ {
+  "id": "10-ebbc01b2",
+  "lesson": 10,
+  "text": "I went to the market [...] vegetables.",
+  "options": [
+   "bought",
+   "for buy",
+   "to buy",
+   "buys"
+  ],
+  "answer": 2,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Tôi đã đi chợ để mua rau.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11291324 (chaule3) & #11291326 (chaule3)"
+ },
+ {
+  "id": "10-f725e5cf",
+  "lesson": 10,
+  "text": "I would like to go to Austria in order [...] music.",
+  "options": [
+   "studied",
+   "to study",
+   "for study",
+   "studies"
+  ],
+  "answer": 1,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Tôi muốn đi Áo để học âm nhạc.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #256333 (CK) & #1541844 (Aomori)"
+ }
+]

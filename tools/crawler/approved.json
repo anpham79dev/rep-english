@@ -1,5 +1,420 @@
 [
  {
+  "id": "01-0025dc1c",
+  "lesson": 1,
+  "text": "He [...] making cookies.",
+  "options": [
+   "be",
+   "are",
+   "am",
+   "is"
+  ],
+  "answer": 3,
+  "explanation": "He đi với is.",
+  "translation": "Anh ta đang làm bánh quy.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #289712 (CK) & #4789688 (tucm)",
+  "word": "is"
+ },
+ {
+  "id": "01-0c1e2fe7",
+  "lesson": 1,
+  "text": "It [...] still raining.",
+  "options": [
+   "be",
+   "is",
+   "am",
+   "are"
+  ],
+  "answer": 1,
+  "explanation": "It đi với is.",
+  "translation": "Trời vẫn đang mưa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11173309 (CK) & #13376832 (leucammieuvu)",
+  "word": "is"
+ },
+ {
+  "id": "01-0e7ab782",
+  "lesson": 1,
+  "text": "She [...] a bad person.",
+  "options": [
+   "is",
+   "are",
+   "be",
+   "am"
+  ],
+  "answer": 0,
+  "explanation": "She đi với is.",
+  "translation": "Cô ta là người xấu.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1654062 (Spamster) & #13271070 (leucammieuvu)",
+  "word": "is"
+ },
+ {
+  "id": "01-13110713",
+  "lesson": 1,
+  "text": "I [...] eating fruit.",
+  "options": [
+   "is",
+   "be",
+   "are",
+   "am"
+  ],
+  "answer": 3,
+  "explanation": "I đi với am.",
+  "translation": "Tôi đang ăn hoa quả.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1484061 (Citrine) & #5772436 (yippe)",
+  "word": "am"
+ },
+ {
+  "id": "01-1718125d",
+  "lesson": 1,
+  "text": "She [...] always busy.",
+  "options": [
+   "is",
+   "am",
+   "are",
+   "be"
+  ],
+  "answer": 0,
+  "explanation": "She đi với is.",
+  "translation": "Chị ấy lúc nào cũng rất bận.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #310487 (CK) & #2979577 (khoaharp)",
+  "word": "is"
+ },
+ {
+  "id": "01-1e043bd4",
+  "lesson": 1,
+  "text": "She [...] very healthy.",
+  "options": [
+   "am",
+   "are",
+   "is",
+   "be"
+  ],
+  "answer": 2,
+  "explanation": "She đi với is.",
+  "translation": "Cô ấy rất khoẻ mạnh.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1126614 (CK) & #5182877 (truongap)",
+  "word": "is"
+ },
+ {
+  "id": "01-257d5f50",
+  "lesson": 1,
+  "text": "She [...] too weak.",
+  "options": [
+   "am",
+   "is",
+   "be",
+   "are"
+  ],
+  "answer": 1,
+  "explanation": "She đi với is.",
+  "translation": "Nó yếu quá.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1551163 (CK) & #1552010 (trieuho)",
+  "word": "is"
+ },
+ {
+  "id": "01-383bacae",
+  "lesson": 1,
+  "text": "I [...] not leaving you.",
+  "options": [
+   "be",
+   "is",
+   "are",
+   "am"
+  ],
+  "answer": 3,
+  "explanation": "I đi với am.",
+  "translation": "Tôi không bỏ bạn mà đi đâu.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #852220 (piksea) & #1542934 (Aomori)",
+  "word": "am"
+ },
+ {
+  "id": "01-3d2dbe09",
+  "lesson": 1,
+  "text": "He [...] five feet tall.",
+  "options": [
+   "be",
+   "am",
+   "is",
+   "are"
+  ],
+  "answer": 2,
+  "explanation": "He đi với is.",
+  "translation": "Anh ta cao mét rưỡi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #300084 (CK) & #5767751 (yippe)",
+  "word": "is"
+ },
+ {
+  "id": "01-3e2bb364",
+  "lesson": 1,
+  "text": "It [...] under the chair.",
+  "options": [
+   "be",
+   "are",
+   "is",
+   "am"
+  ],
+  "answer": 2,
+  "explanation": "It đi với is.",
+  "translation": "Nó ở dưới cái ghế.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #28185 (CK) & #9393186 (dotheduyet1999)",
+  "word": "is"
+ },
+ {
+  "id": "01-3ef978ae",
+  "lesson": 1,
+  "text": "We [...] watching TV.",
+  "options": [
+   "are",
+   "be",
+   "is",
+   "am"
+  ],
+  "answer": 0,
+  "explanation": "We đi với are.",
+  "translation": "Chúng tôi đang xem TV.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #248212 (CK) & #13608445 (leucammieuvu)",
+  "word": "are"
+ },
+ {
+  "id": "01-47f0e4e4",
+  "lesson": 1,
+  "text": "She [...] really cute.",
+  "options": [
+   "am",
+   "are",
+   "be",
+   "is"
+  ],
+  "answer": 3,
+  "explanation": "She đi với is.",
+  "translation": "Cô ấy thực sự dễ thương.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #317044 (CK) & #5144994 (truongap)",
+  "word": "is"
+ },
+ {
+  "id": "01-5a970ea8",
+  "lesson": 1,
+  "text": "They [...] the same age.",
+  "options": [
+   "am",
+   "be",
+   "are",
+   "is"
+  ],
+  "answer": 2,
+  "explanation": "They đi với are.",
+  "translation": "Họ cùng tuổi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #307243 (CK) & #624350 (autuno)",
+  "word": "are"
+ },
+ {
+  "id": "01-6663f247",
+  "lesson": 1,
+  "text": "I [...] sure of success.",
+  "options": [
+   "is",
+   "are",
+   "be",
+   "am"
+  ],
+  "answer": 3,
+  "explanation": "I đi với am.",
+  "translation": "Tôi chắc chắn sẽ thành công.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #249934 (CK) & #4456412 (thuha0812)",
+  "word": "am"
+ },
+ {
+  "id": "01-678bfe87",
+  "lesson": 1,
+  "text": "I [...] eating an apple.",
+  "options": [
+   "be",
+   "is",
+   "are",
+   "am"
+  ],
+  "answer": 3,
+  "explanation": "I đi với am.",
+  "translation": "Tôi đang ăn một quả táo.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #29612 (CK) & #8991260 (dotheduyet1999)",
+  "word": "am"
+ },
+ {
+  "id": "01-72d1b558",
+  "lesson": 1,
+  "text": "It [...] already eleven.",
+  "options": [
+   "be",
+   "are",
+   "is",
+   "am"
+  ],
+  "answer": 2,
+  "explanation": "It đi với is.",
+  "translation": "Đã mười một giờ rồi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1618 (CK) & #5791 (trieuho)",
+  "word": "is"
+ },
+ {
+  "id": "01-89b89ee5",
+  "lesson": 1,
+  "text": "I [...] a shy boy.",
+  "options": [
+   "am",
+   "are",
+   "is",
+   "be"
+  ],
+  "answer": 0,
+  "explanation": "I đi với am.",
+  "translation": "Tôi là một thằng nhóc hay mắc cỡ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #97592 (fcbond) & #1558455 (trieuho)",
+  "word": "am"
+ },
+ {
+  "id": "01-9017ed07",
+  "lesson": 1,
+  "text": "He [...] always with me.",
+  "options": [
+   "are",
+   "is",
+   "be",
+   "am"
+  ],
+  "answer": 1,
+  "explanation": "He đi với is.",
+  "translation": "Anh ấy luôn ở bên tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #289132 (CK) & #13726720 (leucammieuvu)",
+  "word": "is"
+ },
+ {
+  "id": "01-942b2109",
+  "lesson": 1,
+  "text": "You [...] a good cook.",
+  "options": [
+   "are",
+   "be",
+   "am",
+   "is"
+  ],
+  "answer": 0,
+  "explanation": "You đi với are.",
+  "translation": "Bạn giỏi nấu ăn nhỉ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #325767 (CK) & #9035418 (dotheduyet1999)",
+  "word": "are"
+ },
+ {
+  "id": "01-b4ec348f",
+  "lesson": 1,
+  "text": "She [...] from France.",
+  "options": [
+   "be",
+   "is",
+   "are",
+   "am"
+  ],
+  "answer": 1,
+  "explanation": "She đi với is.",
+  "translation": "Cô ấy đến từ Pháp.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #456719 (lukaszpp) & #13249724 (leucammieuvu)",
+  "word": "is"
+ },
+ {
+  "id": "01-b9d2009a",
+  "lesson": 1,
+  "text": "It [...] very hot today.",
+  "options": [
+   "be",
+   "am",
+   "are",
+   "is"
+  ],
+  "answer": 3,
+  "explanation": "It đi với is.",
+  "translation": "Hôm nay rất nóng.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1689 (blay_paul) & #9565224 (Alex_do)",
+  "word": "is"
+ },
+ {
+  "id": "01-baf53994",
+  "lesson": 1,
+  "text": "I [...] at home.",
+  "options": [
+   "am",
+   "is",
+   "are",
+   "be"
+  ],
+  "answer": 0,
+  "explanation": "I đi với am.",
+  "translation": "Tôi đang ở nhà.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #29049 (CK) & #4786144 (tucm)",
+  "word": "am"
+ },
+ {
+  "id": "01-c37967cc",
+  "lesson": 1,
+  "text": "She [...] about my age.",
+  "options": [
+   "are",
+   "am",
+   "be",
+   "is"
+  ],
+  "answer": 3,
+  "explanation": "She đi với is.",
+  "translation": "Cô ấy tầm tuổi tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #311507 (CK) & #9735858 (dotheduyet1999)",
+  "word": "is"
+ },
+ {
+  "id": "01-c4f12c44",
+  "lesson": 1,
+  "text": "I [...] probably lost.",
+  "options": [
+   "be",
+   "is",
+   "am",
+   "are"
+  ],
+  "answer": 2,
+  "explanation": "I đi với am.",
+  "translation": "Có lẽ tôi bị lạc.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #873621 (CM) & #13173374 (leucammieuvu)",
+  "word": "am"
+ },
+ {
+  "id": "01-e1a8c4d5",
+  "lesson": 1,
+  "text": "I [...] really sorry.",
+  "options": [
+   "am",
+   "be",
+   "are",
+   "is"
+  ],
+  "answer": 0,
+  "explanation": "I đi với am.",
+  "translation": "Tôi thật sự rất xin lỗi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #436425 (lukaszpp) & #8839473 (dotheduyet1999)",
+  "word": "am"
+ },
+ {
+  "id": "01-f055b6ef",
+  "lesson": 1,
+  "text": "You [...] in my way.",
+  "options": [
+   "is",
+   "are",
+   "am",
+   "be"
+  ],
+  "answer": 1,
+  "explanation": "You đi với are.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1296 (CK) & #12528560 (thanhcona40)",
+  "word": "are"
+ },
+ {
   "id": "02-10740a7c",
   "lesson": 2,
   "text": "Tom [...] a lot.",
@@ -413,6 +828,326 @@
   "translation": "Tom cần phải đi cắt tóc.",
   "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1164401 (CK) & #9035527 (dotheduyet1999)",
   "word": "needs"
+ },
+ {
+  "id": "03-0cb1a3c2",
+  "lesson": 3,
+  "text": "There [...] a crowd of people on the street.",
+  "options": [
+   "has",
+   "have",
+   "are",
+   "is"
+  ],
+  "answer": 3,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Có một đám đông trên đường",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #278350 (CK) & #1541852 (Aomori)",
+  "word": "is"
+ },
+ {
+  "id": "03-12225a7f",
+  "lesson": 3,
+  "text": "There [...] a melon on the table.",
+  "options": [
+   "is",
+   "are",
+   "have",
+   "has"
+  ],
+  "answer": 0,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Trên bàn có một quả dưa bở.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #379048 (MUIRIEL) & #9089514 (dotheduyet1999)",
+  "word": "is"
+ },
+ {
+  "id": "03-1b110825",
+  "lesson": 3,
+  "text": "There [...] three students with the same name in that class.",
+  "options": [
+   "have",
+   "is",
+   "has",
+   "are"
+  ],
+  "answer": 3,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Trong lớp đó có ba học sinh trùng tên nhau.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3696790 (Lindoula) & #10540485 (dotheduyet1999)",
+  "word": "are"
+ },
+ {
+  "id": "03-1e370e9e",
+  "lesson": 3,
+  "text": "There [...] a fork missing.",
+  "options": [
+   "are",
+   "have",
+   "is",
+   "has"
+  ],
+  "answer": 2,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Thiếu một cái nĩa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #34390 (autuno) & #510394 (autuno)",
+  "word": "is"
+ },
+ {
+  "id": "03-27de3673",
+  "lesson": 3,
+  "text": "There [...] many trees in the forest.",
+  "options": [
+   "has",
+   "is",
+   "are",
+   "have"
+  ],
+  "answer": 2,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có nhiều cây trong rừng.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11303159 (chaule3) & #11303162 (chaule3)",
+  "word": "are"
+ },
+ {
+  "id": "03-29454f80",
+  "lesson": 3,
+  "text": "There [...] three buttons.",
+  "options": [
+   "are",
+   "is",
+   "has",
+   "have"
+  ],
+  "answer": 0,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có ba cái nút.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4496210 (CK) & #12132321 (phongvu)",
+  "word": "are"
+ },
+ {
+  "id": "03-31777bd8",
+  "lesson": 3,
+  "text": "There [...] three boys in the yard.",
+  "options": [
+   "have",
+   "has",
+   "is",
+   "are"
+  ],
+  "answer": 3,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có ba cậu bé trong sân.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11221874 (CK) & #11263706 (chaule3)",
+  "word": "are"
+ },
+ {
+  "id": "03-5d6b094a",
+  "lesson": 3,
+  "text": "There [...] many words that I don't understand.",
+  "options": [
+   "are",
+   "is",
+   "has",
+   "have"
+  ],
+  "answer": 0,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có nhiều từ mà tôi không hiểu.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1414 (CK) & #8974701 (dotheduyet1999)",
+  "word": "are"
+ },
+ {
+  "id": "03-62220886",
+  "lesson": 3,
+  "text": "There [...] seven days in a week.",
+  "options": [
+   "have",
+   "is",
+   "has",
+   "are"
+  ],
+  "answer": 3,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có bảy ngày trong một tuần.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #27727 (CM) & #11328605 (chaule3)",
+  "word": "are"
+ },
+ {
+  "id": "03-681413a1",
+  "lesson": 3,
+  "text": "There [...] several customers in the restaurant.",
+  "options": [
+   "are",
+   "have",
+   "has",
+   "is"
+  ],
+  "answer": 0,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có nhiều khách đến ăn tại nhà hang.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #29511 (CK) & #4456399 (thuha0812)",
+  "word": "are"
+ },
+ {
+  "id": "03-78c3257f",
+  "lesson": 3,
+  "text": "There [...] a castle in the background of the picture.",
+  "options": [
+   "is",
+   "have",
+   "has",
+   "are"
+  ],
+  "answer": 0,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Phần phông nền của bức tranh có một tòa lâu đài.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #49018 (CK) & #12054389 (dotheduyet1999)",
+  "word": "is"
+ },
+ {
+  "id": "03-84412daf",
+  "lesson": 3,
+  "text": "There [...] many careers open to women.",
+  "options": [
+   "are",
+   "has",
+   "have",
+   "is"
+  ],
+  "answer": 0,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có rất nhiều công việc rộng mở dành cho phụ nữ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #318743 (CK) & #3309243 (trieuho)",
+  "word": "are"
+ },
+ {
+  "id": "03-892b3f33",
+  "lesson": 3,
+  "text": "There [...] many things to see and visit here.",
+  "options": [
+   "is",
+   "has",
+   "are",
+   "have"
+  ],
+  "answer": 2,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có nhiều thứ để xem và ghé thăm ở đây.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #9444581 (sundown) & #11432306 (chaule3)",
+  "word": "are"
+ },
+ {
+  "id": "03-8c542985",
+  "lesson": 3,
+  "text": "There [...] a big sofa in the living room.",
+  "options": [
+   "is",
+   "are",
+   "has",
+   "have"
+  ],
+  "answer": 0,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Có một chiếc ghế sofa lớn trong phòng khách.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11414524 (chaule3) & #11414533 (chaule3)",
+  "word": "is"
+ },
+ {
+  "id": "03-8f101b0a",
+  "lesson": 3,
+  "text": "There [...] many craters on the moon.",
+  "options": [
+   "have",
+   "are",
+   "is",
+   "has"
+  ],
+  "answer": 1,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Trên mặt trăng có nhiều hố.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5318411 (Hybrid) & #13608474 (leucammieuvu)",
+  "word": "are"
+ },
+ {
+  "id": "03-ae9dccae",
+  "lesson": 3,
+  "text": "There [...] a big park next to my house.",
+  "options": [
+   "has",
+   "have",
+   "is",
+   "are"
+  ],
+  "answer": 2,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Có một công viên lớn kế bên nhà tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11273468 (chaule3) & #11273469 (chaule3)",
+  "word": "is"
+ },
+ {
+  "id": "03-b9b7bf00",
+  "lesson": 3,
+  "text": "There [...] many dangers ahead.",
+  "options": [
+   "are",
+   "have",
+   "has",
+   "is"
+  ],
+  "answer": 0,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có nhiều hiểm nguy phía trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7258132 (Hybrid) & #8834930 (dotheduyet1999)",
+  "word": "are"
+ },
+ {
+  "id": "03-ceaf0651",
+  "lesson": 3,
+  "text": "There [...] a knife missing.",
+  "options": [
+   "is",
+   "have",
+   "are",
+   "has"
+  ],
+  "answer": 0,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Thiếu một con dao.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #36555 (CK) & #510399 (autuno)",
+  "word": "is"
+ },
+ {
+  "id": "03-dde88431",
+  "lesson": 3,
+  "text": "There [...] a traffic jam on the highway.",
+  "options": [
+   "are",
+   "has",
+   "have",
+   "is"
+  ],
+  "answer": 3,
+  "explanation": "Một thứ thì dùng there is.",
+  "translation": "Trên đường cao tốc đang xảy ra tình trạng tắc đường.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #435623 (CK) & #8796369 (dotheduyet1999)",
+  "word": "is"
+ },
+ {
+  "id": "03-e2b7ef64",
+  "lesson": 3,
+  "text": "There [...] three options.",
+  "options": [
+   "is",
+   "has",
+   "have",
+   "are"
+  ],
+  "answer": 3,
+  "explanation": "Nhiều thứ thì dùng there are.",
+  "translation": "Có ba tuỳ chọn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4013948 (CK) & #13271001 (leucammieuvu)",
+  "word": "are"
  },
  {
   "id": "04-05f77b1c",
@@ -829,6 +1564,867 @@
   "word": "to go"
  },
  {
+  "id": "05-11b9116a",
+  "lesson": 5,
+  "text": "She [...] him three years ago.",
+  "options": [
+   "meet",
+   "met",
+   "meeting",
+   "meets"
+  ],
+  "answer": 1,
+  "explanation": "Có mốc “ago” nên dùng quá khứ đơn.",
+  "translation": "Cô ấy đã gặp anh ấy cách đây ba năm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #316256 (CK) & #11409739 (chaule3)",
+  "word": "met"
+ },
+ {
+  "id": "05-202ad825",
+  "lesson": 5,
+  "text": "Tom [...] a race yesterday.",
+  "options": [
+   "run",
+   "ran",
+   "running",
+   "runs"
+  ],
+  "answer": 1,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Tom đã chạy đua vào ngày hôm qua.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11221880 (CK) & #11263689 (chaule3)",
+  "word": "ran"
+ },
+ {
+  "id": "05-292d0390",
+  "lesson": 5,
+  "text": "Tom [...] that just a month ago.",
+  "options": [
+   "does",
+   "do",
+   "doing",
+   "did"
+  ],
+  "answer": 3,
+  "explanation": "Có mốc “ago” nên dùng quá khứ đơn.",
+  "translation": "Tom vừa làm việc đó một tháng trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7134754 (CK) & #13342790 (leucammieuvu)",
+  "word": "did"
+ },
+ {
+  "id": "05-2f3fac99",
+  "lesson": 5,
+  "text": "Tom [...] to me last night, too.",
+  "options": [
+   "speaking",
+   "spoke",
+   "speak",
+   "speaks"
+  ],
+  "answer": 1,
+  "explanation": "Có mốc “last night” nên dùng quá khứ đơn.",
+  "translation": "Tom cũng đã nói chuyện với tôi tối hôm qua.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3819153 (CK) & #4789683 (tucm)",
+  "word": "spoke"
+ },
+ {
+  "id": "05-2fc8abc7",
+  "lesson": 5,
+  "text": "I [...] my homework yesterday.",
+  "options": [
+   "did",
+   "do",
+   "doing",
+   "does"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Tôi đã làm bài tập về nhà hôm qua rồi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2611764 (CM) & #13426403 (leucammieuvu)",
+  "word": "did"
+ },
+ {
+  "id": "05-3eed58aa",
+  "lesson": 5,
+  "text": "I [...] to Boston last month.",
+  "options": [
+   "comes",
+   "come",
+   "coming",
+   "came"
+  ],
+  "answer": 3,
+  "explanation": "Có mốc “last month” nên dùng quá khứ đơn.",
+  "translation": "Tôi đã đến Boston tháng trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3024359 (CK) & #10257818 (hothuyhien)",
+  "word": "came"
+ },
+ {
+  "id": "05-4294585e",
+  "lesson": 5,
+  "text": "Tom [...] in sick yesterday.",
+  "options": [
+   "calling",
+   "call",
+   "calls",
+   "called"
+  ],
+  "answer": 3,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Tom đã gọi điện xin nghỉ ốm vào ngày hôm qua.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11229444 (CK) & #11263659 (chaule3)",
+  "word": "called"
+ },
+ {
+  "id": "05-4db2c669",
+  "lesson": 5,
+  "text": "Tom [...] a letter yesterday.",
+  "options": [
+   "writing",
+   "wrote",
+   "write",
+   "writes"
+  ],
+  "answer": 1,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Ngày hôm qua Tom đã viết một bức thư.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #8380617 (CK) & #11037797 (quoctrong018)",
+  "word": "wrote"
+ },
+ {
+  "id": "05-5d0b1665",
+  "lesson": 5,
+  "text": "Tom [...] to Boston in 2003.",
+  "options": [
+   "go",
+   "goes",
+   "went",
+   "going"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “in 2003” nên dùng quá khứ đơn.",
+  "translation": "Tom tới Boston năm 2003.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3023276 (CK) & #6275461 (moriole)",
+  "word": "went"
+ },
+ {
+  "id": "05-5ffca605",
+  "lesson": 5,
+  "text": "I [...] in Boston last year.",
+  "options": [
+   "lived",
+   "lives",
+   "live",
+   "living"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “last year” nên dùng quá khứ đơn.",
+  "translation": "Năm ngoái tôi sống ở Boston.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3024302 (CK) & #9064468 (dotheduyet1999)",
+  "word": "lived"
+ },
+ {
+  "id": "05-73e4c4e7",
+  "lesson": 5,
+  "text": "It [...] last Monday.",
+  "options": [
+   "rain",
+   "raining",
+   "rained",
+   "rains"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “last Monday” nên dùng quá khứ đơn.",
+  "translation": "Trời mưa hôm thứ Hai tuần trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6440344 (CK) & #13376852 (leucammieuvu)",
+  "word": "rained"
+ },
+ {
+  "id": "05-75dbc401",
+  "lesson": 5,
+  "text": "Tom [...] college last year.",
+  "options": [
+   "finish",
+   "finishing",
+   "finished",
+   "finishes"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “last year” nên dùng quá khứ đơn.",
+  "translation": "Tom đã học xong đại học vào năm ngoái.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4664972 (CK) & #11432320 (chaule3)",
+  "word": "finished"
+ },
+ {
+  "id": "05-81ebf5c4",
+  "lesson": 5,
+  "text": "Tom [...] to Boston yesterday.",
+  "options": [
+   "got",
+   "get",
+   "gets",
+   "getting"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Tom đã đi Boston hồi hôm qua.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1025638 (CK) & #3537906 (trieuho)",
+  "word": "got"
+ },
+ {
+  "id": "05-8327d0bd",
+  "lesson": 5,
+  "text": "I [...] this book yesterday.",
+  "options": [
+   "buy",
+   "buying",
+   "bought",
+   "buys"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Tôi mua cuốn sách này ngày hôm qua.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #253749 (CK) & #5159013 (truongap)",
+  "word": "bought"
+ },
+ {
+  "id": "05-834a9449",
+  "lesson": 5,
+  "text": "I [...] fish yesterday.",
+  "options": [
+   "eat",
+   "eating",
+   "ate",
+   "eats"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Hôm qua tôi ăn cá.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1840564 (Amastan) & #13342809 (leucammieuvu)",
+  "word": "ate"
+ },
+ {
+  "id": "05-9961a367",
+  "lesson": 5,
+  "text": "Tom [...] here three years ago.",
+  "options": [
+   "lived",
+   "live",
+   "living",
+   "lives"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “ago” nên dùng quá khứ đơn.",
+  "translation": "Tom từng sống ở đây 3 năm về trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1024559 (CK) & #4604727 (khoaharp)",
+  "word": "lived"
+ },
+ {
+  "id": "05-9a5d511b",
+  "lesson": 5,
+  "text": "I [...] here three days ago, too.",
+  "options": [
+   "came",
+   "comes",
+   "coming",
+   "come"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “ago” nên dùng quá khứ đơn.",
+  "translation": "Tôi cũng đến đây ba ngày trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2951950 (CK) & #5159531 (truongap)",
+  "word": "came"
+ },
+ {
+  "id": "05-a3664f78",
+  "lesson": 5,
+  "text": "I [...] Tom at a party last week.",
+  "options": [
+   "met",
+   "meet",
+   "meets",
+   "meeting"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “last week” nên dùng quá khứ đơn.",
+  "translation": "Tuần trước tôi đã gặp Tom ở một bữa tiệc.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6530615 (CK) & #9736724 (dotheduyet1999)",
+  "word": "met"
+ },
+ {
+  "id": "05-a3804e8e",
+  "lesson": 5,
+  "text": "It [...] one year ago.",
+  "options": [
+   "happens",
+   "happen",
+   "happening",
+   "happened"
+  ],
+  "answer": 3,
+  "explanation": "Có mốc “ago” nên dùng quá khứ đơn.",
+  "translation": "Nó đã xảy ra một năm trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1203169 (CK) & #10670211 (quoctrong018)",
+  "word": "happened"
+ },
+ {
+  "id": "05-a5b965ad",
+  "lesson": 5,
+  "text": "We [...] them last night.",
+  "options": [
+   "saw",
+   "seeing",
+   "sees",
+   "see"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “last night” nên dùng quá khứ đơn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #881600 (CK) & #13173400 (leucammieuvu)",
+  "word": "saw"
+ },
+ {
+  "id": "05-ca306374",
+  "lesson": 5,
+  "text": "I [...] well last night.",
+  "options": [
+   "slept",
+   "sleeping",
+   "sleep",
+   "sleeps"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “last night” nên dùng quá khứ đơn.",
+  "translation": "Tối qua tôi ngủ ngon.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #244854 (CK) & #4948528 (trieuho)",
+  "word": "slept"
+ },
+ {
+  "id": "05-d8e79479",
+  "lesson": 5,
+  "text": "I [...] Mary yesterday.",
+  "options": [
+   "met",
+   "meeting",
+   "meets",
+   "meet"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Hôm qua tôi gặp Marie.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #257749 (CK) & #5767753 (yippe)",
+  "word": "met"
+ },
+ {
+  "id": "05-d9689891",
+  "lesson": 5,
+  "text": "It [...] last week.",
+  "options": [
+   "raining",
+   "rain",
+   "rains",
+   "rained"
+  ],
+  "answer": 3,
+  "explanation": "Có mốc “last week” nên dùng quá khứ đơn.",
+  "translation": "Trời mưa tuần trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5466727 (CK) & #13379295 (leucammieuvu)",
+  "word": "rained"
+ },
+ {
+  "id": "05-e3bb5360",
+  "lesson": 5,
+  "text": "I [...] to the zoo yesterday.",
+  "options": [
+   "goes",
+   "go",
+   "went",
+   "going"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Tôi đã đi sở thú hôm qua",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1876 (Swift) & #12560381 (thanhcona40)",
+  "word": "went"
+ },
+ {
+  "id": "05-e3f2fd1e",
+  "lesson": 5,
+  "text": "It [...] three days ago.",
+  "options": [
+   "rain",
+   "raining",
+   "rained",
+   "rains"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “ago” nên dùng quá khứ đơn.",
+  "translation": "Trời mưa vào ba ngày trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6439925 (CK) & #13379358 (leucammieuvu)",
+  "word": "rained"
+ },
+ {
+  "id": "05-ff287540",
+  "lesson": 5,
+  "text": "I [...] my address last month.",
+  "options": [
+   "changes",
+   "changing",
+   "changed",
+   "change"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “last month” nên dùng quá khứ đơn.",
+  "translation": "Tôi đã thay đổi địa chỉ của tôi vào tháng trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #259043 (CK) & #655539 (autuno)",
+  "word": "changed"
+ },
+ {
+  "id": "06-1626a8a1",
+  "lesson": 6,
+  "text": "Tom came home [...] midnight.",
+  "options": [
+   "to",
+   "on",
+   "in",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "Giờ đi với at.",
+  "translation": "Tom về nhà lúc nửa đêm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #10543884 (CK) & #13380103 (leucammieuvu)",
+  "word": "at"
+ },
+ {
+  "id": "06-1fa64ec3",
+  "lesson": 6,
+  "text": "It didn't [...] today.",
+  "options": [
+   "rained",
+   "raining",
+   "rain",
+   "rains"
+  ],
+  "answer": 2,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Hôm nay trời không mưa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11325383 (CK) & #13379335 (leucammieuvu)",
+  "word": "rain"
+ },
+ {
+  "id": "06-21359633",
+  "lesson": 6,
+  "text": "I got up [...] 6:30.",
+  "options": [
+   "to",
+   "in",
+   "on",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "Giờ đi với at.",
+  "translation": "Tôi dậy lúc 6 rưỡi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5852766 (CK) & #8943436 (dotheduyet1999)",
+  "word": "at"
+ },
+ {
+  "id": "06-3667db6d",
+  "lesson": 6,
+  "text": "We close [...] midnight.",
+  "options": [
+   "to",
+   "at",
+   "on",
+   "in"
+  ],
+  "answer": 1,
+  "explanation": "Giờ đi với at.",
+  "translation": "Chúng tôi đóng cửa lúc nửa đêm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6979871 (Eccles17) & #13380089 (leucammieuvu)",
+  "word": "at"
+ },
+ {
+  "id": "06-4197fced",
+  "lesson": 6,
+  "text": "We close [...] five o'clock.",
+  "options": [
+   "in",
+   "to",
+   "on",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "Giờ đi với at.",
+  "translation": "Chúng tôi đóng cửa lúc năm giờ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11229428 (CK) & #11262220 (chaule3)",
+  "word": "at"
+ },
+ {
+  "id": "06-557b553c",
+  "lesson": 6,
+  "text": "Tom didn't [...] homework.",
+  "options": [
+   "liking",
+   "like",
+   "liked",
+   "likes"
+  ],
+  "answer": 1,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tom không thích bài tập về nhà.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2545205 (CK) & #13426402 (leucammieuvu)",
+  "word": "like"
+ },
+ {
+  "id": "06-56239051",
+  "lesson": 6,
+  "text": "Are you open [...] Saturday?",
+  "options": [
+   "at",
+   "to",
+   "in",
+   "on"
+  ],
+  "answer": 3,
+  "explanation": "Thứ và ngày đi với on.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2780830 (sharptoothed) & #9431928 (dotheduyet1999)",
+  "word": "on"
+ },
+ {
+  "id": "06-5b0fe3f2",
+  "lesson": 6,
+  "text": "I didn't [...] he would come.",
+  "options": [
+   "thought",
+   "think",
+   "thinking",
+   "thinks"
+  ],
+  "answer": 1,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tôi đã không nghĩ anh ta sẽ tới.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #794405 (Shishir) & #12132263 (phongvu)",
+  "word": "think"
+ },
+ {
+  "id": "06-64e4a3e4",
+  "lesson": 6,
+  "text": "Tom didn't [...] a camera.",
+  "options": [
+   "bring",
+   "brought",
+   "brings",
+   "bringing"
+  ],
+  "answer": 0,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tom không mang theo máy quay.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2276706 (CK) & #13271011 (leucammieuvu)",
+  "word": "bring"
+ },
+ {
+  "id": "06-6dc68096",
+  "lesson": 6,
+  "text": "Don't think I didn't [...].",
+  "options": [
+   "trying",
+   "tries",
+   "tried",
+   "try"
+  ],
+  "answer": 3,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Đừng nghĩ là tôi đã không thử.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2275339 (CK) & #4789668 (tucm)",
+  "word": "try"
+ },
+ {
+  "id": "06-725de23e",
+  "lesson": 6,
+  "text": "Tom arrived [...] noon.",
+  "options": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "answer": 0,
+  "explanation": "Giờ đi với at.",
+  "translation": "Tom đã đến vào buổi trưa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7947445 (CK) & #13388952 (leucammieuvu)",
+  "word": "at"
+ },
+ {
+  "id": "06-7ba12e72",
+  "lesson": 6,
+  "text": "Tom left [...] midnight.",
+  "options": [
+   "in",
+   "on",
+   "to",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "Giờ đi với at.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1024602 (CK) & #13380085 (leucammieuvu)",
+  "word": "at"
+ },
+ {
+  "id": "06-7e98bbff",
+  "lesson": 6,
+  "text": "You didn't [...] to come.",
+  "options": [
+   "having",
+   "has",
+   "had",
+   "have"
+  ],
+  "answer": 3,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Bạn không đến cũng được mà.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3360322 (CK) & #8991837 (dotheduyet1999)",
+  "word": "have"
+ },
+ {
+  "id": "06-80aceb51",
+  "lesson": 6,
+  "text": "I didn't [...] enough proof.",
+  "options": [
+   "has",
+   "having",
+   "had",
+   "have"
+  ],
+  "answer": 3,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tôi đã không có đủ bằng chứng.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2275858 (CK) & #5148647 (truongap)",
+  "word": "have"
+ },
+ {
+  "id": "06-8b7a5a26",
+  "lesson": 6,
+  "text": "I didn't [...] to lose Tom.",
+  "options": [
+   "want",
+   "wanted",
+   "wanting",
+   "wants"
+  ],
+  "answer": 0,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tôi đã không muốn đánh mất Tom.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2033188 (CK) & #8995658 (dotheduyet1999)",
+  "word": "want"
+ },
+ {
+  "id": "06-931e3506",
+  "lesson": 6,
+  "text": "Tom graduated [...] 2013.",
+  "options": [
+   "in",
+   "at",
+   "to",
+   "on"
+  ],
+  "answer": 0,
+  "explanation": "Tháng, năm và buổi trong ngày đi với in.",
+  "translation": "Tom đã tốt nghiệp vào năm 2013",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3598194 (Hybrid) & #9009617 (Kenbi93)",
+  "word": "in"
+ },
+ {
+  "id": "06-9a78d14a",
+  "lesson": 6,
+  "text": "Tom arrived [...] midnight.",
+  "options": [
+   "on",
+   "to",
+   "in",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "Giờ đi với at.",
+  "translation": "Tom đã đến lúc nửa đêm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7464502 (CK) & #13380088 (leucammieuvu)",
+  "word": "at"
+ },
+ {
+  "id": "06-9add3aea",
+  "lesson": 6,
+  "text": "Are you open [...] Sunday?",
+  "options": [
+   "to",
+   "in",
+   "on",
+   "at"
+  ],
+  "answer": 2,
+  "explanation": "Thứ và ngày đi với on.",
+  "translation": "Chủ Nhật quán có làm không?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4228344 (CK) & #9015818 (dotheduyet1999)",
+  "word": "on"
+ },
+ {
+  "id": "06-9b1e486e",
+  "lesson": 6,
+  "text": "I left [...] midnight.",
+  "options": [
+   "to",
+   "at",
+   "on",
+   "in"
+  ],
+  "answer": 1,
+  "explanation": "Giờ đi với at.",
+  "translation": "Tôi rời đi lúc nửa đêm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5858220 (CK) & #13380094 (leucammieuvu)",
+  "word": "at"
+ },
+ {
+  "id": "06-9d7b4736",
+  "lesson": 6,
+  "text": "I didn't [...] to interrupt.",
+  "options": [
+   "wanting",
+   "wanted",
+   "wants",
+   "want"
+  ],
+  "answer": 3,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tôi không muốn làm gián đoạn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2012628 (CK) & #10282136 (Alex_do)",
+  "word": "want"
+ },
+ {
+  "id": "06-a4919658",
+  "lesson": 6,
+  "text": "I didn't [...] it.",
+  "options": [
+   "liking",
+   "like",
+   "liked",
+   "likes"
+  ],
+  "answer": 1,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "tôi không thích nó",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1386 (CK) & #9555107 (Alex_do)",
+  "word": "like"
+ },
+ {
+  "id": "06-adf8398b",
+  "lesson": 6,
+  "text": "Tom got home [...] midnight.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "to"
+  ],
+  "answer": 1,
+  "explanation": "Giờ đi với at.",
+  "translation": "Tom đã về đến nhà vào lúc nửa đêm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6439898 (CK) & #9033846 (dotheduyet1999)",
+  "word": "at"
+ },
+ {
+  "id": "06-c5aab69e",
+  "lesson": 6,
+  "text": "I think I didn't [...] that.",
+  "options": [
+   "doing",
+   "do",
+   "did",
+   "does"
+  ],
+  "answer": 1,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tôi nghĩ tôi đã không làm điều đó.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6355244 (CK) & #11409350 (chaule3)",
+  "word": "do"
+ },
+ {
+  "id": "06-d4c66c54",
+  "lesson": 6,
+  "text": "Tom didn't [...] our calls.",
+  "options": [
+   "answers",
+   "answer",
+   "answering",
+   "answered"
+  ],
+  "answer": 1,
+  "explanation": "Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.",
+  "translation": "Tom đã không trả lời các cuộc gọi của chúng tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2279320 (CK) & #5161362 (truongap)",
+  "word": "answer"
+ },
+ {
+  "id": "06-fb08d9c2",
+  "lesson": 6,
+  "text": "Where were you [...] Monday?",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "answer": 1,
+  "explanation": "Thứ và ngày đi với on.",
+  "translation": "Bạn đã ở đâu vào thứ Hai?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6439786 (CK) & #10703681 (quoctrong018)",
+  "word": "on"
+ },
+ {
+  "id": "07-04a5bcba",
+  "lesson": 7,
+  "text": "It was [...] when I woke up.",
+  "options": [
+   "to snow",
+   "snowing",
+   "snows",
+   "snow"
+  ],
+  "answer": 1,
+  "explanation": "Việc đang diễn ra lúc đó thì dùng was, were + động từ thêm ing.",
+  "translation": "Trời đang đổ tuyết khi tôi thức dậy.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #456163 (lukaszpp) & #13249710 (leucammieuvu)",
+  "word": "snowing"
+ },
+ {
+  "id": "07-16796f94",
+  "lesson": 7,
+  "text": "I didn't have a bicycle when I was [...] up.",
+  "options": [
+   "growing",
+   "to grow",
+   "grows",
+   "grow"
+  ],
+  "answer": 0,
+  "explanation": "Việc đang diễn ra lúc đó thì dùng was, were + động từ thêm ing.",
+  "translation": "Hồi nhỏ tôi không có xe đạp.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6236531 (CK) & #9419168 (dotheduyet1999)",
+  "word": "growing"
+ },
+ {
+  "id": "07-e8617ece",
+  "lesson": 7,
+  "text": "I was [...] out, when the telephone rang.",
+  "options": [
+   "to go",
+   "goes",
+   "going",
+   "go"
+  ],
+  "answer": 2,
+  "explanation": "Việc đang diễn ra lúc đó thì dùng was, were + động từ thêm ing.",
+  "translation": "Tôi đang định ra ngoài thì chuông điện thoại reo lên.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #256631 (CK) & #9038122 (dotheduyet1999)",
+  "word": "going"
+ },
+ {
   "id": "08-22a05681",
   "lesson": 8,
   "text": "I'm [...] my weight.",
@@ -1019,6 +2615,22 @@
   "word": "writing"
  },
  {
+  "id": "08-6af4c59c",
+  "lesson": 8,
+  "text": "It was [...] hard.",
+  "options": [
+   "will rain",
+   "raining",
+   "rains",
+   "rain"
+  ],
+  "answer": 1,
+  "explanation": "Có be đứng trước, việc đang diễn ra nên động từ thêm ing.",
+  "translation": "Trời đang mưa to.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11000423 (CK) & #1556568 (trieuho)",
+  "word": "raining"
+ },
+ {
   "id": "08-75ca2083",
   "lesson": 8,
   "text": "Tom is [...] bananas.",
@@ -1129,6 +2741,22 @@
   "translation": "Tom đang chơi golf.",
   "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5583090 (CK) & #13666146 (leucammieuvu)",
   "word": "playing"
+ },
+ {
+  "id": "08-a1cfc3c8",
+  "lesson": 8,
+  "text": "It isn't [...] yet.",
+  "options": [
+   "raining",
+   "rain",
+   "will rain",
+   "rains"
+  ],
+  "answer": 0,
+  "explanation": "Có be đứng trước, việc đang diễn ra nên động từ thêm ing.",
+  "translation": "Trời chưa mưa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7197488 (CK) & #13379344 (leucammieuvu)",
+  "word": "raining"
  },
  {
   "id": "08-a69cf51b",
@@ -1656,5 +3284,3086 @@
   "translation": "Tôi sẽ không ăn thịt đâu.",
   "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #8412505 (CK) & #12543119 (leucammieuvu)",
   "word": "eat"
+ },
+ {
+  "id": "10-196ff5df",
+  "lesson": 10,
+  "text": "Perhaps we should go to Boston next week [...] Tom.",
+  "options": [
+   "visited",
+   "visits",
+   "to visit",
+   "for visit"
+  ],
+  "answer": 2,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Có lẽ chúng ta nên đến Boston vào tuần sau để thăm Tom",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3734672 (CK) & #10257463 (hothuyhien)",
+  "word": "to visit"
+ },
+ {
+  "id": "10-45c9b8c6",
+  "lesson": 10,
+  "text": "Why don't we go out and get something [...]?",
+  "options": [
+   "for eat",
+   "to eat",
+   "eats",
+   "ate"
+  ],
+  "answer": 1,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Tại sao chúng ta không ra ngoài kiếm gì để ăn?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #954669 (CK) & #3486784 (tucm)",
+  "word": "to eat"
+ },
+ {
+  "id": "10-6504e90a",
+  "lesson": 10,
+  "text": "I went to the post office [...] a package.",
+  "options": [
+   "sent",
+   "for send",
+   "to send",
+   "sends"
+  ],
+  "answer": 2,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Tôi đến bưu điện để gửi một bưu kiện.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #10157117 (ddnktr) & #13344111 (leucammieuvu)",
+  "word": "to send"
+ },
+ {
+  "id": "10-8f7d3273",
+  "lesson": 10,
+  "text": "I just came by [...] you that I'm moving to Boston.",
+  "options": [
+   "to tell",
+   "for tell",
+   "told",
+   "tells"
+  ],
+  "answer": 0,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Tôi chỉ ghé qua để cho bạn biết là tôi sẽ dọn đi Boston.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3148424 (CK) & #3484824 (tucm)",
+  "word": "to tell"
+ },
+ {
+  "id": "10-926617ca",
+  "lesson": 10,
+  "text": "Tom went to Paris [...] French.",
+  "options": [
+   "studies",
+   "for study",
+   "to study",
+   "studied"
+  ],
+  "answer": 2,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Tom tới Paris để học tiếng Pháp.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4498975 (CK) & #6275558 (moriole)",
+  "word": "to study"
+ },
+ {
+  "id": "10-a63e2599",
+  "lesson": 10,
+  "text": "We came here [...].",
+  "options": [
+   "helped",
+   "to help",
+   "for help",
+   "helps"
+  ],
+  "answer": 1,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Chúng tôi đến đây để giúp đỡ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #9803101 (CK) & #13485406 (leucammieuvu)",
+  "word": "to help"
+ },
+ {
+  "id": "10-b3cea325",
+  "lesson": 10,
+  "text": "She came to Japan [...] Japanese.",
+  "options": [
+   "studies",
+   "for study",
+   "studied",
+   "to study"
+  ],
+  "answer": 3,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Cô ấy đến Nhật để học Nhật ngữ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1938952 (linguine) & #1838413 (dreznovk)",
+  "word": "to study"
+ },
+ {
+  "id": "10-d6ccd7fc",
+  "lesson": 10,
+  "text": "I went for a walk [...] some air.",
+  "options": [
+   "to get",
+   "got",
+   "gets",
+   "for get"
+  ],
+  "answer": 0,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Tôi đã đi dạo để có chút không khí.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #180285 (gabesilk) & #11378866 (chaule3)",
+  "word": "to get"
+ },
+ {
+  "id": "10-ebbc01b2",
+  "lesson": 10,
+  "text": "I went to the market [...] vegetables.",
+  "options": [
+   "bought",
+   "for buy",
+   "to buy",
+   "buys"
+  ],
+  "answer": 2,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Tôi đã đi chợ để mua rau.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11291324 (chaule3) & #11291326 (chaule3)",
+  "word": "to buy"
+ },
+ {
+  "id": "10-f725e5cf",
+  "lesson": 10,
+  "text": "I would like to go to Austria in order [...] music.",
+  "options": [
+   "studied",
+   "to study",
+   "for study",
+   "studies"
+  ],
+  "answer": 1,
+  "explanation": "Nói mục đích thì dùng to + động từ gốc.",
+  "translation": "Tôi muốn đi Áo để học âm nhạc.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #256333 (CK) & #1541844 (Aomori)",
+  "word": "to study"
+ },
+ {
+  "id": "11-16acbe9a",
+  "lesson": 11,
+  "text": "I've [...] this for a long time.",
+  "options": [
+   "had",
+   "have",
+   "has",
+   "having"
+  ],
+  "answer": 0,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "tôi có cái này lâu rồi",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5238198 (CK) & #13070631 (David145634)",
+  "word": "had"
+ },
+ {
+  "id": "11-19aa216a",
+  "lesson": 11,
+  "text": "I've never [...] her.",
+  "options": [
+   "meeting",
+   "met",
+   "meets",
+   "meet"
+  ],
+  "answer": 1,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tôi chưa từng gặp cô ấy.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #394821 (CK) & #11452016 (chaule3)",
+  "word": "met"
+ },
+ {
+  "id": "11-206be6b9",
+  "lesson": 11,
+  "text": "I'm sorry for what I have [...].",
+  "options": [
+   "done",
+   "do",
+   "doing",
+   "does"
+  ],
+  "answer": 0,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tôi xin lỗi vì những gì tôi đã làm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #258246 (CK) & #11406887 (chaule3)",
+  "word": "done"
+ },
+ {
+  "id": "11-25a76119",
+  "lesson": 11,
+  "text": "Tom has [...] in Boston since he was born.",
+  "options": [
+   "live",
+   "living",
+   "lived",
+   "lives"
+  ],
+  "answer": 2,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tom sinh ra và lớn lên ở Boston.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1093657 (CK) & #8948200 (dotheduyet1999)",
+  "word": "lived"
+ },
+ {
+  "id": "11-3181a16f",
+  "lesson": 11,
+  "text": "Tom has never [...] in our pool.",
+  "options": [
+   "swum",
+   "swim",
+   "swims",
+   "swimming"
+  ],
+  "answer": 0,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tom chưa bao giờ bơi tại bể bơi của chúng tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3474594 (CK) & #9010330 (Kenbi93)",
+  "word": "swum"
+ },
+ {
+  "id": "11-31b42efd",
+  "lesson": 11,
+  "text": "I've never [...] to Boston by bus.",
+  "options": [
+   "goes",
+   "go",
+   "gone",
+   "going"
+  ],
+  "answer": 2,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tôi chưa bao giờ đến Boston bằng xe bus.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #8403568 (CK) & #10362086 (Alex_do)",
+  "word": "gone"
+ },
+ {
+  "id": "11-4066fa37",
+  "lesson": 11,
+  "text": "Tom has [...] a lot since high school.",
+  "options": [
+   "changes",
+   "changing",
+   "changed",
+   "change"
+  ],
+  "answer": 2,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tom đã thay đổi rất nhiều kể từ trung học.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1093677 (CK) & #5758906 (yippe)",
+  "word": "changed"
+ },
+ {
+  "id": "11-4ca8034c",
+  "lesson": 11,
+  "text": "Tom has never [...] Mary sing.",
+  "options": [
+   "heard",
+   "hears",
+   "hear",
+   "hearing"
+  ],
+  "answer": 0,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tom chưa từng nghe Mary hát.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1028725 (CK) & #5172053 (truongap)",
+  "word": "heard"
+ },
+ {
+  "id": "11-4d337099",
+  "lesson": 11,
+  "text": "I have never [...] with chopsticks.",
+  "options": [
+   "eats",
+   "eaten",
+   "eat",
+   "eating"
+  ],
+  "answer": 1,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tôi chưa bao giờ ăn bằng đũa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1847817 (CK) & #13381889 (leucammieuvu)",
+  "word": "eaten"
+ },
+ {
+  "id": "11-53db6408",
+  "lesson": 11,
+  "text": "Tom hasn't [...] yet.",
+  "options": [
+   "arrive",
+   "arrives",
+   "arriving",
+   "arrived"
+  ],
+  "answer": 3,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tom vẫn chưa đến.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2261063 (CK) & #9002416 (dotheduyet1999)",
+  "word": "arrived"
+ },
+ {
+  "id": "11-5713ec98",
+  "lesson": 11,
+  "text": "I've never [...] him in jeans.",
+  "options": [
+   "seeing",
+   "seen",
+   "see",
+   "sees"
+  ],
+  "answer": 1,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tôi chưa thấy anh ấy mặc quần jean bao giờ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #388710 (CK) & #9056917 (dotheduyet1999)",
+  "word": "seen"
+ },
+ {
+  "id": "11-7223b4d7",
+  "lesson": 11,
+  "text": "Tom has never [...] with chopsticks.",
+  "options": [
+   "eaten",
+   "eats",
+   "eat",
+   "eating"
+  ],
+  "answer": 0,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tom chưa bao giờ ăn bằng đũa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6254074 (CK) & #13381886 (leucammieuvu)",
+  "word": "eaten"
+ },
+ {
+  "id": "11-781874a3",
+  "lesson": 11,
+  "text": "Tom has [...] Mary for over three years.",
+  "options": [
+   "known",
+   "knows",
+   "know",
+   "knowing"
+  ],
+  "answer": 0,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tom đã biết Mary được 3 năm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1028736 (CK) & #9024231 (dotheduyet1999)",
+  "word": "known"
+ },
+ {
+  "id": "11-835a2f6b",
+  "lesson": 11,
+  "text": "I've [...] two tickets for the concert.",
+  "options": [
+   "bought",
+   "buy",
+   "buys",
+   "buying"
+  ],
+  "answer": 0,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tôi đã mua hai vé cho buổi hòa nhạc.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11311482 (chaule3) & #11311484 (chaule3)",
+  "word": "bought"
+ },
+ {
+  "id": "11-8de69ecc",
+  "lesson": 11,
+  "text": "Tom has [...] Mary for years.",
+  "options": [
+   "know",
+   "known",
+   "knowing",
+   "knows"
+  ],
+  "answer": 1,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tom quen Mary nhiều năm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1028735 (CK) & #5911233 (khoaharp)",
+  "word": "known"
+ },
+ {
+  "id": "11-91f2f03d",
+  "lesson": 11,
+  "text": "There's so much I haven't [...] you yet.",
+  "options": [
+   "tells",
+   "tell",
+   "telling",
+   "told"
+  ],
+  "answer": 3,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Có rất nhiều điều tôi chưa nói với bạn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3203724 (CK) & #11449346 (chaule3)",
+  "word": "told"
+ },
+ {
+  "id": "11-ada3987d",
+  "lesson": 11,
+  "text": "I've [...] abroad for ten years.",
+  "options": [
+   "lived",
+   "live",
+   "lives",
+   "living"
+  ],
+  "answer": 0,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tôi sống ở nước ngoài được 10 năm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1939809 (linguine) & #1833204 (dreznovk)",
+  "word": "lived"
+ },
+ {
+  "id": "11-b8b352c8",
+  "lesson": 11,
+  "text": "I've [...] enough for now.",
+  "options": [
+   "seen",
+   "seeing",
+   "sees",
+   "see"
+  ],
+  "answer": 0,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Bây giờ tôi xem thế này là đủ rồi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4983576 (CK) & #12006958 (dotheduyet1999)",
+  "word": "seen"
+ },
+ {
+  "id": "11-bb2eef1d",
+  "lesson": 11,
+  "text": "They have [...] in London for ten years.",
+  "options": [
+   "lives",
+   "lived",
+   "live",
+   "living"
+  ],
+  "answer": 1,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Họ đã sống ở London được 10 năm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #306130 (CK) & #8943949 (dotheduyet1999)",
+  "word": "lived"
+ },
+ {
+  "id": "11-cbdafb53",
+  "lesson": 11,
+  "text": "I've never [...] Tom so busy.",
+  "options": [
+   "see",
+   "seen",
+   "seeing",
+   "sees"
+  ],
+  "answer": 1,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tôi chưa từng thấy Tom bận như thế.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2643728 (CK) & #5142825 (truongap)",
+  "word": "seen"
+ },
+ {
+  "id": "11-d1372c2b",
+  "lesson": 11,
+  "text": "Thank you very much for all you have [...].",
+  "options": [
+   "done",
+   "do",
+   "does",
+   "doing"
+  ],
+  "answer": 0,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Cảm ơn bạn vì đã giúp đỡ tôi rất nhiều.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #275963 (CK) & #9006355 (dotheduyet1999)",
+  "word": "done"
+ },
+ {
+  "id": "11-d5162421",
+  "lesson": 11,
+  "text": "Tom has [...] for Mary's trap.",
+  "options": [
+   "falls",
+   "fall",
+   "falling",
+   "fallen"
+  ],
+  "answer": 3,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tom đã rơi vào cái bẫy của Mary.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1641897 (Spamster) & #9250892 (dotheduyet1999)",
+  "word": "fallen"
+ },
+ {
+  "id": "11-db49eac8",
+  "lesson": 11,
+  "text": "You've [...] me for a while.",
+  "options": [
+   "knowing",
+   "known",
+   "knows",
+   "know"
+  ],
+  "answer": 1,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Bạn đã biết tôi được một thời gian rồi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #10181096 (sundown) & #11370214 (chaule3)",
+  "word": "known"
+ },
+ {
+  "id": "11-eb922af1",
+  "lesson": 11,
+  "text": "I would never have [...] to do that.",
+  "options": [
+   "agree",
+   "agrees",
+   "agreed",
+   "agreeing"
+  ],
+  "answer": 2,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Mình sẽ không bao giờ đồng ý làm việc đó.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5937085 (CK) & #6275392 (moriole)",
+  "word": "agreed"
+ },
+ {
+  "id": "11-ec33abb6",
+  "lesson": 11,
+  "text": "He hasn't [...] a bit since I saw him.",
+  "options": [
+   "changes",
+   "changing",
+   "changed",
+   "change"
+  ],
+  "answer": 2,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Anh ta không thay đổi chút nào kể từ lần trước tôi gặp.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2258387 (_undertoad) & #3470004 (tucm)",
+  "word": "changed"
+ },
+ {
+  "id": "11-f8ec3820",
+  "lesson": 11,
+  "text": "Tom hasn't [...] anything publicly yet.",
+  "options": [
+   "says",
+   "said",
+   "say",
+   "saying"
+  ],
+  "answer": 1,
+  "explanation": "Sau have, has là dạng thứ ba của động từ.",
+  "translation": "Tom chưa nói gì công khai cả.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6223682 (CK) & #11432357 (chaule3)",
+  "word": "said"
+ },
+ {
+  "id": "12-0bc9628a",
+  "lesson": 12,
+  "text": "One boy is [...] than the other.",
+  "options": [
+   "tallest",
+   "tall",
+   "taller",
+   "most tall"
+  ],
+  "answer": 2,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Một cậu bé cao hơn người còn lại.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1116327 (CM) & #8998849 (dotheduyet1999)",
+  "word": "taller"
+ },
+ {
+  "id": "12-178f8cad",
+  "lesson": 12,
+  "text": "My girlfriend is five years [...] than I am.",
+  "options": [
+   "most young",
+   "youngest",
+   "younger",
+   "young"
+  ],
+  "answer": 2,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Bạn gái tôi nhỏ hơn tôi năm tuổi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11427622 (CK) & #12543131 (leucammieuvu)",
+  "word": "younger"
+ },
+ {
+  "id": "12-1e65bdde",
+  "lesson": 12,
+  "text": "I thought that you were [...] than that.",
+  "options": [
+   "most smart",
+   "smartest",
+   "smarter",
+   "smart"
+  ],
+  "answer": 2,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tôi tưởng rằng bạn thông minh hơn thế.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7172075 (CK) & #11449236 (chaule3)",
+  "word": "smarter"
+ },
+ {
+  "id": "12-2c3303e5",
+  "lesson": 12,
+  "text": "Do you think you're [...] than me?",
+  "options": [
+   "smart",
+   "most smart",
+   "smartest",
+   "smarter"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Cậu nghĩ mình thông minh hơn tớ á?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2539908 (CK) & #6275380 (moriole)",
+  "word": "smarter"
+ },
+ {
+  "id": "12-2ff4487a",
+  "lesson": 12,
+  "text": "She's two years [...] than I am.",
+  "options": [
+   "older",
+   "oldest",
+   "most old",
+   "old"
+  ],
+  "answer": 0,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Nó lớn hơn tôi 2 tuổi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1408623 (CK) & #1564026 (trieuho)",
+  "word": "older"
+ },
+ {
+  "id": "12-3208efdd",
+  "lesson": 12,
+  "text": "Tom is [...] than average.",
+  "options": [
+   "most short",
+   "short",
+   "shorter",
+   "shortest"
+  ],
+  "answer": 2,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tom thấp hơn mức trung bình.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2453028 (sharptoothed) & #3304628 (trieuho)",
+  "word": "shorter"
+ },
+ {
+  "id": "12-46ba903a",
+  "lesson": 12,
+  "text": "Tom is much [...] than Mary is.",
+  "options": [
+   "young",
+   "most young",
+   "youngest",
+   "younger"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tom nhỏ tuổi hơn Mary nhiều.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5916366 (CK) & #13249784 (leucammieuvu)",
+  "word": "younger"
+ },
+ {
+  "id": "12-4eea0508",
+  "lesson": 12,
+  "text": "They're all [...] than you.",
+  "options": [
+   "oldest",
+   "most old",
+   "old",
+   "older"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Họ đều lớn tuổi hơn bạn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3402429 (CK) & #11449317 (chaule3)",
+  "word": "older"
+ },
+ {
+  "id": "12-5a849331",
+  "lesson": 12,
+  "text": "I woke up [...] than usual today.",
+  "options": [
+   "earlier",
+   "earliest",
+   "early",
+   "most early"
+  ],
+  "answer": 0,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Hôm nay tôi dậy sớm hơn so với thông thường.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #13724157 (CK) & #13726642 (leucammieuvu)",
+  "word": "earlier"
+ },
+ {
+  "id": "12-62298bd6",
+  "lesson": 12,
+  "text": "The population of Japan is [...] than that of Canada.",
+  "options": [
+   "most large",
+   "large",
+   "largest",
+   "larger"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Dân số Nhật Bản nhiều hơn dân số Canada.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #528513 (fanty) & #8973833 (dotheduyet1999)",
+  "word": "larger"
+ },
+ {
+  "id": "12-71c77e9c",
+  "lesson": 12,
+  "text": "He came home [...] than usual.",
+  "options": [
+   "late",
+   "latest",
+   "most late",
+   "later"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Anh ấy đã về nhà muộn hơn mọi khi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #289080 (CK) & #9028705 (dotheduyet1999)",
+  "word": "later"
+ },
+ {
+  "id": "12-8d7882b4",
+  "lesson": 12,
+  "text": "Tom does that [...] than me.",
+  "options": [
+   "fast",
+   "fastest",
+   "most fast",
+   "faster"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tom làm điều đó nhanh hơn tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6268213 (CK) & #8961999 (dotheduyet1999)",
+  "word": "faster"
+ },
+ {
+  "id": "12-9a982441",
+  "lesson": 12,
+  "text": "I'm [...] than Tom.",
+  "options": [
+   "taller",
+   "tall",
+   "most tall",
+   "tallest"
+  ],
+  "answer": 0,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tôi cao hơn Tom.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2713684 (CK) & #3304649 (trieuho)",
+  "word": "taller"
+ },
+ {
+  "id": "12-a72783df",
+  "lesson": 12,
+  "text": "You're much [...] than me, aren't you?",
+  "options": [
+   "fastest",
+   "faster",
+   "fast",
+   "most fast"
+  ],
+  "answer": 1,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Bạn nhanh hơn tôi nhiều, phải không?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6898960 (CK) & #11266531 (chaule3)",
+  "word": "faster"
+ },
+ {
+  "id": "12-b06a13f7",
+  "lesson": 12,
+  "text": "My feet are [...] than yours.",
+  "options": [
+   "smaller",
+   "most small",
+   "small",
+   "smallest"
+  ],
+  "answer": 0,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Chân tôi nhỏ hơn chân bạn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3665511 (_undertoad) & #9713050 (dotheduyet1999)",
+  "word": "smaller"
+ },
+ {
+  "id": "12-b16f5a0b",
+  "lesson": 12,
+  "text": "Tom has to be [...] than me.",
+  "options": [
+   "tall",
+   "taller",
+   "most tall",
+   "tallest"
+  ],
+  "answer": 1,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tom phải cao hơn tôi chứ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5737306 (CM) & #5772352 (yippe)",
+  "word": "taller"
+ },
+ {
+  "id": "12-ce2fddd0",
+  "lesson": 12,
+  "text": "Tom is [...] than me, too.",
+  "options": [
+   "old",
+   "oldest",
+   "most old",
+   "older"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tom cũng nhiều tuổi hơn tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7990139 (CK) & #9070965 (dotheduyet1999)",
+  "word": "older"
+ },
+ {
+  "id": "12-d620244c",
+  "lesson": 12,
+  "text": "Japanese is [...] than English.",
+  "options": [
+   "most hard",
+   "hard",
+   "hardest",
+   "harder"
+  ],
+  "answer": 3,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tiếng Nhật khó hơn tiếng Anh.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1542458 (Aomori) & #1542441 (Aomori)",
+  "word": "harder"
+ },
+ {
+  "id": "12-ea9177b0",
+  "lesson": 12,
+  "text": "I know that Tom is a few pounds [...] than Mary.",
+  "options": [
+   "heavier",
+   "heavy",
+   "heaviest",
+   "most heavy"
+  ],
+  "answer": 0,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tôi biết là Tom nặng hơn Mary vài pound.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7507939 (CK) & #9075721 (dotheduyet1999)",
+  "word": "heavier"
+ },
+ {
+  "id": "12-ee67366a",
+  "lesson": 12,
+  "text": "A car is [...] than a bicycle.",
+  "options": [
+   "fastest",
+   "most fast",
+   "faster",
+   "fast"
+  ],
+  "answer": 2,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Xe hơi thì nhanh hơn xe đạp.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1550977 (FiRez) & #1552376 (trieuho)",
+  "word": "faster"
+ },
+ {
+  "id": "12-f28f2152",
+  "lesson": 12,
+  "text": "Tom is three years [...] than Mary.",
+  "options": [
+   "younger",
+   "most young",
+   "youngest",
+   "young"
+  ],
+  "answer": 0,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Tom nhỏ hơn Mary 3 tuổi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1028477 (CK) & #1554962 (trieuho)",
+  "word": "younger"
+ },
+ {
+  "id": "12-fedfa32b",
+  "lesson": 12,
+  "text": "Don't you have anything [...] than that?",
+  "options": [
+   "smaller",
+   "small",
+   "smallest",
+   "most small"
+  ],
+  "answer": 0,
+  "explanation": "Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.",
+  "translation": "Bạn có cái nào nhỏ hơn cái đó không?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #824823 (Zifre) & #9016108 (dotheduyet1999)",
+  "word": "smaller"
+ },
+ {
+  "id": "13-0442f00d",
+  "lesson": 13,
+  "text": "I have a friend [...] works for NASA.",
+  "options": [
+   "where",
+   "who",
+   "which",
+   "what"
+  ],
+  "answer": 1,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #249772 (CK) & #5209018 (truongap)",
+  "word": "who"
+ },
+ {
+  "id": "13-3974decd",
+  "lesson": 13,
+  "text": "I don't know anyone [...] doesn't like Christmas.",
+  "options": [
+   "where",
+   "what",
+   "who",
+   "which"
+  ],
+  "answer": 2,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tôi không biết ai lại không thích lễ Giáng Sinh.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7111866 (CK) & #12132265 (phongvu)",
+  "word": "who"
+ },
+ {
+  "id": "13-433d7a46",
+  "lesson": 13,
+  "text": "I can't stand people [...] brag.",
+  "options": [
+   "what",
+   "where",
+   "which",
+   "who"
+  ],
+  "answer": 3,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tôi không ưa nổi mấy đứa thích khoe khoang.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7791655 (CK) & #11475579 (OneJanuary)",
+  "word": "who"
+ },
+ {
+  "id": "13-47b7b352",
+  "lesson": 13,
+  "text": "Tom is the only person [...] can do that, I think.",
+  "options": [
+   "what",
+   "where",
+   "who",
+   "which"
+  ],
+  "answer": 2,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tôi nghĩ Tom là người duy nhất có thể làm điều đó.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4785931 (CK) & #4785949 (tucm)",
+  "word": "who"
+ },
+ {
+  "id": "13-4a1c21c3",
+  "lesson": 13,
+  "text": "Tom is the only person [...] could've done it.",
+  "options": [
+   "what",
+   "where",
+   "which",
+   "who"
+  ],
+  "answer": 3,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tom là người duy nhất có thể làm điều đó.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #8115385 (CK) & #10282113 (Alex_do)",
+  "word": "who"
+ },
+ {
+  "id": "13-5bee1740",
+  "lesson": 13,
+  "text": "The only person [...] can do that is Tom.",
+  "options": [
+   "which",
+   "who",
+   "where",
+   "what"
+  ],
+  "answer": 1,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Người duy nhất có thể làm thế là Tom.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6866354 (CK) & #13344036 (leucammieuvu)",
+  "word": "who"
+ },
+ {
+  "id": "13-8af3b5d7",
+  "lesson": 13,
+  "text": "The boy [...] lives next door often comes home late.",
+  "options": [
+   "what",
+   "which",
+   "where",
+   "who"
+  ],
+  "answer": 3,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Cậu bé hàng xóm nhà tôi rất hay về muộn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #325937 (CK) & #8975305 (dotheduyet1999)",
+  "word": "who"
+ },
+ {
+  "id": "13-abf90cbd",
+  "lesson": 13,
+  "text": "Tom isn't the type of man [...] would do something like that.",
+  "options": [
+   "who",
+   "where",
+   "which",
+   "what"
+  ],
+  "answer": 0,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tom không phải loại người sẽ làm việc đó.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7538991 (CK) & #12132286 (phongvu)",
+  "word": "who"
+ },
+ {
+  "id": "13-b18e5d5e",
+  "lesson": 13,
+  "text": "I have a friend [...] works as a truck driver.",
+  "options": [
+   "where",
+   "who",
+   "what",
+   "which"
+  ],
+  "answer": 1,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tôi có một người bạn làm tài xế xe tải.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #8553826 (CK) & #12132383 (phongvu)",
+  "word": "who"
+ },
+ {
+  "id": "13-b8b0e7e6",
+  "lesson": 13,
+  "text": "Tom isn't the only person [...] was arrested.",
+  "options": [
+   "who",
+   "which",
+   "what",
+   "where"
+  ],
+  "answer": 0,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tom không phải là người duy nhất bị bắt giữ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6342734 (CK) & #8956047 (dotheduyet1999)",
+  "word": "who"
+ },
+ {
+  "id": "13-d1c83f4b",
+  "lesson": 13,
+  "text": "The girl [...] gave me beautiful flowers was your sister.",
+  "options": [
+   "what",
+   "who",
+   "where",
+   "which"
+  ],
+  "answer": 1,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Cô gái mà đã tặng cho tôi những bông hoa đẹp là chị gái bạn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #250173 (CK) & #8998220 (dotheduyet1999)",
+  "word": "who"
+ },
+ {
+  "id": "13-fca1abf0",
+  "lesson": 13,
+  "text": "Tom told me there was someone [...] wanted to see me.",
+  "options": [
+   "what",
+   "who",
+   "which",
+   "where"
+  ],
+  "answer": 1,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "translation": "Tom nói là có người muốn gặp tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5403059 (CK) & #5404909 (Vienna)",
+  "word": "who"
+ },
+ {
+  "id": "13-fef866b5",
+  "lesson": 13,
+  "text": "There seem to be few people [...] can solve that math problem.",
+  "options": [
+   "what",
+   "where",
+   "who",
+   "which"
+  ],
+  "answer": 2,
+  "explanation": "Nói rõ về người thì dùng who.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #45973 (CK) & #1550236 (trieuho)",
+  "word": "who"
+ },
+ {
+  "id": "14-068808f9",
+  "lesson": 14,
+  "text": "I'll be outside if you [...] me.",
+  "options": [
+   "needing",
+   "needs",
+   "will need",
+   "need"
+  ],
+  "answer": 3,
+  "explanation": "Sau if dùng hiện tại đơn, will nằm ở vế kia.",
+  "translation": "Tôi sẽ ở bên ngoài nếu cậu cần tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2541974 (CK) & #10257840 (hothuyhien)",
+  "word": "need"
+ },
+ {
+  "id": "14-07db00cf",
+  "lesson": 14,
+  "text": "I will go there even if it [...].",
+  "options": [
+   "raining",
+   "rains",
+   "will rain",
+   "rain"
+  ],
+  "answer": 1,
+  "explanation": "Sau if dùng hiện tại đơn, will nằm ở vế kia.",
+  "translation": "Tôi sẽ đi tới đó ngay cả khi trời mưa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #40760 (CK) & #1637038 (trieuho)",
+  "word": "rains"
+ },
+ {
+  "id": "14-3044b82a",
+  "lesson": 14,
+  "text": "He will come if you [...] him.",
+  "options": [
+   "call",
+   "calls",
+   "will call",
+   "calling"
+  ],
+  "answer": 0,
+  "explanation": "Sau if dùng hiện tại đơn, will nằm ở vế kia.",
+  "translation": "Anh ấy sẽ đến nếu bạn gọi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #71459 (CK) & #8949110 (dotheduyet1999)",
+  "word": "call"
+ },
+ {
+  "id": "14-3dd671a5",
+  "lesson": 14,
+  "text": "I will go cycling even if it [...].",
+  "options": [
+   "raining",
+   "rain",
+   "rains",
+   "will rain"
+  ],
+  "answer": 2,
+  "explanation": "Sau if dùng hiện tại đơn, will nằm ở vế kia.",
+  "translation": "Cho dù trời mưa tôi vẫn sẽ đạp xe.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #40757 (CK) & #8853632 (dotheduyet1999)",
+  "word": "rains"
+ },
+ {
+  "id": "14-469245cb",
+  "lesson": 14,
+  "text": "I'll stay at home if it [...] tomorrow.",
+  "options": [
+   "will rain",
+   "rain",
+   "raining",
+   "rains"
+  ],
+  "answer": 3,
+  "explanation": "Sau if dùng hiện tại đơn, will nằm ở vế kia.",
+  "translation": "Tôi sẽ ở nhà nếu mai trời mưa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #9089304 (CK) & #13600518 (leucammieuvu)",
+  "word": "rains"
+ },
+ {
+  "id": "14-56bdd3e3",
+  "lesson": 14,
+  "text": "If you [...] too much, you'll become fat.",
+  "options": [
+   "eats",
+   "eat",
+   "will eat",
+   "eating"
+  ],
+  "answer": 1,
+  "explanation": "Sau if dùng hiện tại đơn, will nằm ở vế kia.",
+  "translation": "Nếu bạn ăn quá nhiều, bạn sẽ béo lên.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2396 (shortiiboy) & #8961942 (dotheduyet1999)",
+  "word": "eat"
+ },
+ {
+  "id": "14-707c6304",
+  "lesson": 14,
+  "text": "We will miss you terribly if you [...] Japan.",
+  "options": [
+   "will leave",
+   "leaves",
+   "leaving",
+   "leave"
+  ],
+  "answer": 3,
+  "explanation": "Sau if dùng hiện tại đơn, will nằm ở vế kia.",
+  "translation": "Chúng tôi sẽ rất nhớ bạn nếu bạn rời Nhật bản.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #71337 (CM) & #4611367 (khoaharp)",
+  "word": "leave"
+ },
+ {
+  "id": "14-70d40c74",
+  "lesson": 14,
+  "text": "If you [...] too much, you'll go bald.",
+  "options": [
+   "worrying",
+   "will worry",
+   "worries",
+   "worry"
+  ],
+  "answer": 3,
+  "explanation": "Sau if dùng hiện tại đơn, will nằm ở vế kia.",
+  "translation": "Lo lắng nhiều quá thì sẽ bị hói đầu đấy.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4717964 (CK) & #8956453 (dotheduyet1999)",
+  "word": "worry"
+ },
+ {
+  "id": "14-afd00008",
+  "lesson": 14,
+  "text": "I'll walk your dog for you if you [...].",
+  "options": [
+   "will like",
+   "liking",
+   "like",
+   "likes"
+  ],
+  "answer": 2,
+  "explanation": "Sau if dùng hiện tại đơn, will nằm ở vế kia.",
+  "translation": "Tôi sẽ dắt chó của bạn đi dạo nếu bạn muốn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2538945 (CK) & #5147645 (truongap)",
+  "word": "like"
+ },
+ {
+  "id": "14-e5e94059",
+  "lesson": 14,
+  "text": "We'll finish the work even if it [...] us all day.",
+  "options": [
+   "will take",
+   "takes",
+   "take",
+   "taking"
+  ],
+  "answer": 1,
+  "explanation": "Sau if dùng hiện tại đơn, will nằm ở vế kia.",
+  "translation": "Chúng tôi sẽ hoàn thành công việc ngay cả nếu chúng tôi mất cả ngày.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #23320 (Swift) & #11371097 (chaule3)",
+  "word": "takes"
+ },
+ {
+  "id": "15-27fc59b6",
+  "lesson": 15,
+  "text": "Tom was [...] by everybody.",
+  "options": [
+   "loved",
+   "loving",
+   "loves",
+   "love"
+  ],
+  "answer": 0,
+  "explanation": "Câu bị động: be + dạng thứ ba của động từ. By cho biết ai làm.",
+  "translation": "Tom được mọi người quý mến.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5741243 (CM) & #13344020 (leucammieuvu)",
+  "word": "loved"
+ },
+ {
+  "id": "15-589d954a",
+  "lesson": 15,
+  "text": "A tree is [...] by its fruit.",
+  "options": [
+   "know",
+   "knows",
+   "knowing",
+   "known"
+  ],
+  "answer": 3,
+  "explanation": "Câu bị động: be + dạng thứ ba của động từ. By cho biết ai làm.",
+  "translation": "Trông quả biết cây.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #245644 (CM) & #8994391 (dotheduyet1999)",
+  "word": "known"
+ },
+ {
+  "id": "15-e5e89726",
+  "lesson": 15,
+  "text": "The letter was [...] by Tom.",
+  "options": [
+   "writing",
+   "write",
+   "writes",
+   "written"
+  ],
+  "answer": 3,
+  "explanation": "Câu bị động: be + dạng thứ ba của động từ. By cho biết ai làm.",
+  "translation": "Lá thư được viết bởi Tom.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1027319 (CK) & #5161368 (truongap)",
+  "word": "written"
+ },
+ {
+  "id": "17-07d0b41f",
+  "lesson": 17,
+  "text": "She is no match for [...].",
+  "options": [
+   "I'm",
+   "my",
+   "I",
+   "me"
+  ],
+  "answer": 3,
+  "explanation": "Đứng sau for là người nhận, nên dùng me.",
+  "translation": "Nó không bì được với tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #308351 (CK) & #1552424 (trieuho)",
+  "word": "me"
+ },
+ {
+  "id": "17-0ce1dc67",
+  "lesson": 17,
+  "text": "It's all over for [...].",
+  "options": [
+   "us",
+   "our",
+   "we're",
+   "we"
+  ],
+  "answer": 0,
+  "explanation": "Đứng sau for là người nhận, nên dùng us.",
+  "translation": "Với chúng tôi tất cả đã kết thúc.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1286499 (CK) & #4787883 (tucm)",
+  "word": "us"
+ },
+ {
+  "id": "17-0d717eb3",
+  "lesson": 17,
+  "text": "Don't forget about [...]!",
+  "options": [
+   "our",
+   "we",
+   "us",
+   "we're"
+  ],
+  "answer": 2,
+  "explanation": "Đứng sau about là người nhận, nên dùng us.",
+  "translation": "Đừng quên chúng tôi",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2216 (CK) & #12590922 (thanhcona40)",
+  "word": "us"
+ },
+ {
+  "id": "17-0fd9ee43",
+  "lesson": 17,
+  "text": "Hold that for [...].",
+  "options": [
+   "I'm",
+   "I",
+   "my",
+   "me"
+  ],
+  "answer": 3,
+  "explanation": "Đứng sau for là người nhận, nên dùng me.",
+  "translation": "Cầm nó hộ mình.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2648824 (CK) & #6285764 (moriole)",
+  "word": "me"
+ },
+ {
+  "id": "17-1ef63416",
+  "lesson": 17,
+  "text": "You can talk to [...].",
+  "options": [
+   "my",
+   "I",
+   "I'm",
+   "me"
+  ],
+  "answer": 3,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Anh có thể nói với tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3181120 (CK) & #3320937 (trieuho)",
+  "word": "me"
+ },
+ {
+  "id": "17-300b8ef3",
+  "lesson": 17,
+  "text": "Can you save a seat for [...]?",
+  "options": [
+   "my",
+   "I'm",
+   "me",
+   "I"
+  ],
+  "answer": 2,
+  "explanation": "Đứng sau for là người nhận, nên dùng me.",
+  "translation": "Bạn có thể để dành một chỗ ngồi cho tôi không?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3321167 (CK) & #3333608 (trieuho)",
+  "word": "me"
+ },
+ {
+  "id": "17-4519a5d0",
+  "lesson": 17,
+  "text": "Were you talking to [...]?",
+  "options": [
+   "me",
+   "my",
+   "I'm",
+   "I"
+  ],
+  "answer": 0,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Bạn đã nói với tôi à?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3181200 (CK) & #3481669 (tucm)",
+  "word": "me"
+ },
+ {
+  "id": "17-6dd3fedb",
+  "lesson": 17,
+  "text": "You should be proud of [...].",
+  "options": [
+   "my",
+   "I",
+   "I'm",
+   "me"
+  ],
+  "answer": 3,
+  "explanation": "Đứng sau of là người nhận, nên dùng me.",
+  "translation": "Bạn nên tự hào về tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2954732 (CK) & #11265043 (chaule3)",
+  "word": "me"
+ },
+ {
+  "id": "17-7a9fb319",
+  "lesson": 17,
+  "text": "Give that to [...].",
+  "options": [
+   "my",
+   "I'm",
+   "I",
+   "me"
+  ],
+  "answer": 3,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Đưa nó cho tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2649035 (CK) & #5161411 (truongap)",
+  "word": "me"
+ },
+ {
+  "id": "17-95d43918",
+  "lesson": 17,
+  "text": "Don't lie to [...].",
+  "options": [
+   "I",
+   "I'm",
+   "me",
+   "my"
+  ],
+  "answer": 2,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Đừng nói dối tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #452256 (enwilson) & #8963743 (dotheduyet1999)",
+  "word": "me"
+ },
+ {
+  "id": "17-98ce5c3f",
+  "lesson": 17,
+  "text": "Tom won't go with [...].",
+  "options": [
+   "us",
+   "we",
+   "we're",
+   "our"
+  ],
+  "answer": 0,
+  "explanation": "Đứng sau with là người nhận, nên dùng us.",
+  "translation": "Tom sẽ không đi với chúng tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6440376 (CK) & #10273004 (Alex_do)",
+  "word": "us"
+ },
+ {
+  "id": "17-a27b09fa",
+  "lesson": 17,
+  "text": "A stranger spoke to [...].",
+  "options": [
+   "I'm",
+   "me",
+   "I",
+   "my"
+  ],
+  "answer": 1,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Một người lạ đã bắt chuyện với tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #239335 (CK) & #9012854 (dotheduyet1999)",
+  "word": "me"
+ },
+ {
+  "id": "17-a62e7812",
+  "lesson": 17,
+  "text": "Don't you agree with [...]?",
+  "options": [
+   "I",
+   "my",
+   "me",
+   "I'm"
+  ],
+  "answer": 2,
+  "explanation": "Đứng sau with là người nhận, nên dùng me.",
+  "translation": "Bạn không đồng ý với tôi sao?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5466476 (CK) & #11445053 (chaule3)",
+  "word": "me"
+ },
+ {
+  "id": "17-b32af46f",
+  "lesson": 17,
+  "text": "Have a drink with [...].",
+  "options": [
+   "I'm",
+   "I",
+   "my",
+   "me"
+  ],
+  "answer": 3,
+  "explanation": "Đứng sau with là người nhận, nên dùng me.",
+  "translation": "Uống một ly với tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2547947 (CK) & #5148039 (truongap)",
+  "word": "me"
+ },
+ {
+  "id": "17-b57b0f03",
+  "lesson": 17,
+  "text": "You lied to [...].",
+  "options": [
+   "us",
+   "our",
+   "we",
+   "we're"
+  ],
+  "answer": 0,
+  "explanation": "Đứng sau to là người nhận, nên dùng us.",
+  "translation": "Bạn đã nói dối chúng tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2549580 (CK) & #4785973 (tucm)",
+  "word": "us"
+ },
+ {
+  "id": "17-babd5fa3",
+  "lesson": 17,
+  "text": "Give that back to [...].",
+  "options": [
+   "my",
+   "I",
+   "me",
+   "I'm"
+  ],
+  "answer": 2,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Trả cái đó lại cho tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3151435 (CK) & #5150263 (truongap)",
+  "word": "me"
+ },
+ {
+  "id": "17-bb493c86",
+  "lesson": 17,
+  "text": "Now it's all clear to [...].",
+  "options": [
+   "me",
+   "I'm",
+   "my",
+   "I"
+  ],
+  "answer": 0,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3822647 (CK) & #12864301 (thanhcona40)",
+  "word": "me"
+ },
+ {
+  "id": "17-bee417e5",
+  "lesson": 17,
+  "text": "Are you referring to [...]?",
+  "options": [
+   "I'm",
+   "me",
+   "I",
+   "my"
+  ],
+  "answer": 1,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Bạn đang nói về tôi à?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1499 (CK) & #3481620 (tucm)",
+  "word": "me"
+ },
+ {
+  "id": "17-c82bedc8",
+  "lesson": 17,
+  "text": "Tom stayed with [...].",
+  "options": [
+   "me",
+   "I'm",
+   "I",
+   "my"
+  ],
+  "answer": 0,
+  "explanation": "Đứng sau with là người nhận, nên dùng me.",
+  "translation": "Tom ở lại với tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3184901 (CK) & #3839317 (letuananh)",
+  "word": "me"
+ },
+ {
+  "id": "17-d05245c3",
+  "lesson": 17,
+  "text": "You never listened to [...].",
+  "options": [
+   "my",
+   "I'm",
+   "me",
+   "I"
+  ],
+  "answer": 2,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Bạn chưa bao giờ lắng nghe tôi cả.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #8958526 (CK) & #8961536 (dotheduyet1999)",
+  "word": "me"
+ },
+ {
+  "id": "17-d26d09f7",
+  "lesson": 17,
+  "text": "This was too much for [...].",
+  "options": [
+   "my",
+   "me",
+   "I'm",
+   "I"
+  ],
+  "answer": 1,
+  "explanation": "Đứng sau for là người nhận, nên dùng me.",
+  "translation": "Điều này đã là quá nhiều đối với tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3533828 (adamtrousers) & #11446590 (chaule3)",
+  "word": "me"
+ },
+ {
+  "id": "17-d64dfd25",
+  "lesson": 17,
+  "text": "I have no money with [...].",
+  "options": [
+   "me",
+   "I",
+   "my",
+   "I'm"
+  ],
+  "answer": 0,
+  "explanation": "Đứng sau with là người nhận, nên dùng me.",
+  "translation": "Bây giờ tôi không mang theo tiền.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #249885 (CK) & #9764554 (dotheduyet1999)",
+  "word": "me"
+ },
+ {
+  "id": "17-d9bee74c",
+  "lesson": 17,
+  "text": "We gave it to [...].",
+  "options": [
+   "they're",
+   "them",
+   "their",
+   "they"
+  ],
+  "answer": 1,
+  "explanation": "Đứng sau to là người nhận, nên dùng them.",
+  "translation": "Bọn tớ đưa nó cho họ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5756779 (CM) & #6275455 (moriole)",
+  "word": "them"
+ },
+ {
+  "id": "17-dfe97b0e",
+  "lesson": 17,
+  "text": "Tom held a seat for [...].",
+  "options": [
+   "I'm",
+   "me",
+   "I",
+   "my"
+  ],
+  "answer": 1,
+  "explanation": "Đứng sau for là người nhận, nên dùng me.",
+  "translation": "Tom giữ ghế cho tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #37112 (CK) & #5758797 (yippe)",
+  "word": "me"
+ },
+ {
+  "id": "17-e3e0719a",
+  "lesson": 17,
+  "text": "I don't like either of [...].",
+  "options": [
+   "their",
+   "they",
+   "they're",
+   "them"
+  ],
+  "answer": 3,
+  "explanation": "Đứng sau of là người nhận, nên dùng them.",
+  "translation": "Tôi không thích cả hai.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #44647 (CK) & #3486753 (tucm)",
+  "word": "them"
+ },
+ {
+  "id": "17-ef01c9fe",
+  "lesson": 17,
+  "text": "He is always with [...].",
+  "options": [
+   "my",
+   "I'm",
+   "me",
+   "I"
+  ],
+  "answer": 2,
+  "explanation": "Đứng sau with là người nhận, nên dùng me.",
+  "translation": "Anh ấy luôn ở bên tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #289132 (CK) & #13726720 (leucammieuvu)",
+  "word": "me"
+ },
+ {
+  "id": "18-06c0837d",
+  "lesson": 18,
+  "text": "[...] much money is left?",
+  "options": [
+   "How",
+   "Who",
+   "What",
+   "Why"
+  ],
+  "answer": 0,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Còn lại bao nhiêu tiền?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3823069 (CK) & #5767684 (yippe)",
+  "word": "How"
+ },
+ {
+  "id": "18-07769d6d",
+  "lesson": 18,
+  "text": "[...] much are these trousers?",
+  "options": [
+   "How",
+   "Who",
+   "What",
+   "Why"
+  ],
+  "answer": 0,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Chiếc quần tây này giá bao nhiêu?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11277689 (chaule3) & #11277690 (chaule3)",
+  "word": "How"
+ },
+ {
+  "id": "18-0e5950e3",
+  "lesson": 18,
+  "text": "[...] long have you owned it?",
+  "options": [
+   "Why",
+   "How",
+   "Who",
+   "What"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Cậu sở hữu nó được bao lâu rồi?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3378685 (CK) & #5161417 (truongap)",
+  "word": "How"
+ },
+ {
+  "id": "18-124adecb",
+  "lesson": 18,
+  "text": "[...] old are your sisters?",
+  "options": [
+   "Why",
+   "How",
+   "Who",
+   "What"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Chị em trong nhà bạn bao nhiêu tuổi?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6691872 (CK) & #12054429 (dotheduyet1999)",
+  "word": "How"
+ },
+ {
+  "id": "18-2280beb0",
+  "lesson": 18,
+  "text": "[...] old is your dog?",
+  "options": [
+   "What",
+   "Who",
+   "How",
+   "Why"
+  ],
+  "answer": 2,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Con chó của bạn bao nhiêu tuổi?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2556286 (Hybrid) & #9016716 (dotheduyet1999)",
+  "word": "How"
+ },
+ {
+  "id": "18-32e717dc",
+  "lesson": 18,
+  "text": "[...] much are those?",
+  "options": [
+   "How",
+   "Who",
+   "What",
+   "Why"
+  ],
+  "answer": 0,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Những cái đó bao nhiêu tiền?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11277716 (chaule3) & #11277719 (chaule3)",
+  "word": "How"
+ },
+ {
+  "id": "18-3451709a",
+  "lesson": 18,
+  "text": "[...] much will it be?",
+  "options": [
+   "Who",
+   "Why",
+   "What",
+   "How"
+  ],
+  "answer": 3,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Cái này bao nhiêu?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #880528 (CK) & #13173392 (leucammieuvu)",
+  "word": "How"
+ },
+ {
+  "id": "18-36ad0da6",
+  "lesson": 18,
+  "text": "[...] old is that painting?",
+  "options": [
+   "What",
+   "Who",
+   "How",
+   "Why"
+  ],
+  "answer": 2,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Bức họa này bao nhiêu năm rồi?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #436247 (lukaszpp) & #1574473 (trieuho)",
+  "word": "How"
+ },
+ {
+  "id": "18-3c47b5ae",
+  "lesson": 18,
+  "text": "[...] much is this ring?",
+  "options": [
+   "Who",
+   "How",
+   "What",
+   "Why"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Cái nhẫn này bao nhiêu tiền?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4356239 (CK) & #9013926 (dotheduyet1999)",
+  "word": "How"
+ },
+ {
+  "id": "18-462f452d",
+  "lesson": 18,
+  "text": "[...] time is it there now?",
+  "options": [
+   "How",
+   "Why",
+   "Who",
+   "What"
+  ],
+  "answer": 3,
+  "explanation": "Hỏi giờ, màu hay loại thì bắt đầu bằng what.",
+  "translation": "Ở đó bây giờ là mấy giờ?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2182820 (CK) & #9015883 (dotheduyet1999)",
+  "word": "What"
+ },
+ {
+  "id": "18-55bec000",
+  "lesson": 18,
+  "text": "[...] long did you stay?",
+  "options": [
+   "Why",
+   "How",
+   "What",
+   "Who"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Bạn đã ở đây bao lâu",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1373 (CK) & #12534031 (thanhcona40)",
+  "word": "How"
+ },
+ {
+  "id": "18-690fbdc4",
+  "lesson": 18,
+  "text": "[...] long have you known him?",
+  "options": [
+   "Who",
+   "How",
+   "Why",
+   "What"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Bạn đã quen anh ấy được bao lâu rồi?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #284486 (CK) & #9010513 (dotheduyet1999)",
+  "word": "How"
+ },
+ {
+  "id": "18-8c24745c",
+  "lesson": 18,
+  "text": "[...] much are they?",
+  "options": [
+   "Who",
+   "How",
+   "What",
+   "Why"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Chúng bao nhiêu tiền?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #436235 (lukaszpp) & #11277784 (chaule3)",
+  "word": "How"
+ },
+ {
+  "id": "18-91e5b143",
+  "lesson": 18,
+  "text": "[...] long were you in prison?",
+  "options": [
+   "What",
+   "How",
+   "Who",
+   "Why"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Ngươi đã ở trong tù bao lâu?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4013660 (CK) & #12132340 (phongvu)",
+  "word": "How"
+ },
+ {
+  "id": "18-a2a134d1",
+  "lesson": 18,
+  "text": "[...] old are you?",
+  "options": [
+   "How",
+   "Who",
+   "What",
+   "Why"
+  ],
+  "answer": 0,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Bạn bao nhiêu tuổi?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #436243 (lukaszpp) & #4950225 (ChinesePoster)",
+  "word": "How"
+ },
+ {
+  "id": "18-a5654c7a",
+  "lesson": 18,
+  "text": "[...] many kids do you have?",
+  "options": [
+   "Who",
+   "Why",
+   "How",
+   "What"
+  ],
+  "answer": 2,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Bạn có mấy người con?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #245942 (CK) & #9734396 (dotheduyet1999)",
+  "word": "How"
+ },
+ {
+  "id": "18-a7d92c4f",
+  "lesson": 18,
+  "text": "[...] many do you want?",
+  "options": [
+   "How",
+   "What",
+   "Why",
+   "Who"
+  ],
+  "answer": 0,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Bạn muốn bao nhiêu?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #880520 (CK) & #13173391 (leucammieuvu)",
+  "word": "How"
+ },
+ {
+  "id": "18-b04b386e",
+  "lesson": 18,
+  "text": "[...] much is that?",
+  "options": [
+   "Who",
+   "Why",
+   "How",
+   "What"
+  ],
+  "answer": 2,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Cái đó bao nhiêu tiền?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1885879 (CK) & #11277713 (chaule3)",
+  "word": "How"
+ },
+ {
+  "id": "18-b67b54b8",
+  "lesson": 18,
+  "text": "[...] many cars do you have?",
+  "options": [
+   "What",
+   "How",
+   "Who",
+   "Why"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Ngài có mấy chiếc xe ô tô?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #265601 (CK) & #8834872 (dotheduyet1999)",
+  "word": "How"
+ },
+ {
+  "id": "18-ba55d200",
+  "lesson": 18,
+  "text": "[...] much are these sandals?",
+  "options": [
+   "How",
+   "Who",
+   "Why",
+   "What"
+  ],
+  "answer": 0,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11277780 (chaule3) & #11277781 (chaule3)",
+  "word": "How"
+ },
+ {
+  "id": "18-bc108a36",
+  "lesson": 18,
+  "text": "[...] time is it over there?",
+  "options": [
+   "Who",
+   "Why",
+   "What",
+   "How"
+  ],
+  "answer": 2,
+  "explanation": "Hỏi giờ, màu hay loại thì bắt đầu bằng what.",
+  "translation": "Ở đó bây giờ là mấy giờ?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2105466 (Eldad) & #9015883 (dotheduyet1999)",
+  "word": "What"
+ },
+ {
+  "id": "18-d063cdf7",
+  "lesson": 18,
+  "text": "[...] time is it there?",
+  "options": [
+   "Who",
+   "Why",
+   "What",
+   "How"
+  ],
+  "answer": 2,
+  "explanation": "Hỏi giờ, màu hay loại thì bắt đầu bằng what.",
+  "translation": "Ở đó bây giờ là mấy giờ?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1169543 (cruzedu73) & #9015883 (dotheduyet1999)",
+  "word": "What"
+ },
+ {
+  "id": "18-d4c97861",
+  "lesson": 18,
+  "text": "[...] much is the rent?",
+  "options": [
+   "Why",
+   "How",
+   "Who",
+   "What"
+  ],
+  "answer": 1,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Tiền thuê giá bao nhiêu?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2835770 (CK) & #5767683 (yippe)",
+  "word": "How"
+ },
+ {
+  "id": "18-e2d8ecd3",
+  "lesson": 18,
+  "text": "[...] far is it?",
+  "options": [
+   "How",
+   "Who",
+   "Why",
+   "What"
+  ],
+  "answer": 0,
+  "explanation": "Hỏi mức độ, số lượng thì bắt đầu bằng how.",
+  "translation": "Nó cách bao xa?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #436123 (lukaszpp) & #11373357 (chaule3)",
+  "word": "How"
+ },
+ {
+  "id": "18-fe545860",
+  "lesson": 18,
+  "text": "[...] kind of fish is that?",
+  "options": [
+   "Who",
+   "How",
+   "Why",
+   "What"
+  ],
+  "answer": 3,
+  "explanation": "Hỏi giờ, màu hay loại thì bắt đầu bằng what.",
+  "translation": "Đó là loại cá gì?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1858845 (LanguageExpert) & #3338589 (trieuho)",
+  "word": "What"
+ },
+ {
+  "id": "19-259b5c90",
+  "lesson": 19,
+  "text": "I wonder how [...] students are in Tom's class.",
+  "options": [
+   "many",
+   "some",
+   "much",
+   "any"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Tôi tự hỏi liệu lớp của Tom có bao nhiêu học sinh.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2537905 (CK) & #9010043 (Kenbi93)",
+  "word": "many"
+ },
+ {
+  "id": "19-38b2f439",
+  "lesson": 19,
+  "text": "How [...] money is left?",
+  "options": [
+   "much",
+   "any",
+   "some",
+   "many"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ không đếm được đi với much.",
+  "translation": "Còn lại bao nhiêu tiền?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3823069 (CK) & #5767684 (yippe)",
+  "word": "much"
+ },
+ {
+  "id": "19-45e951eb",
+  "lesson": 19,
+  "text": "How [...] moons does Jupiter have?",
+  "options": [
+   "much",
+   "many",
+   "any",
+   "some"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Sao Mộc có mấy mặt trăng?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1820916 (Amastan) & #9793931 (dotheduyet1999)",
+  "word": "many"
+ },
+ {
+  "id": "19-70fd170f",
+  "lesson": 19,
+  "text": "How [...] children do you have?",
+  "options": [
+   "much",
+   "any",
+   "some",
+   "many"
+  ],
+  "answer": 3,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Bạn có mấy người con?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #24512 (CK) & #9734396 (dotheduyet1999)",
+  "word": "many"
+ },
+ {
+  "id": "19-7466027c",
+  "lesson": 19,
+  "text": "How [...] people do you know named Tom?",
+  "options": [
+   "much",
+   "many",
+   "any",
+   "some"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Có bao nhiêu người mà bạn biết tên là Tom?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5903484 (CK) & #13249749 (leucammieuvu)",
+  "word": "many"
+ },
+ {
+  "id": "19-78f54e65",
+  "lesson": 19,
+  "text": "How [...] kids do you have?",
+  "options": [
+   "much",
+   "many",
+   "any",
+   "some"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Bạn có mấy người con?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #245942 (CK) & #9734396 (dotheduyet1999)",
+  "word": "many"
+ },
+ {
+  "id": "19-8b906f9f",
+  "lesson": 19,
+  "text": "How [...] times do I need to repeat it?",
+  "options": [
+   "much",
+   "some",
+   "any",
+   "many"
+  ],
+  "answer": 3,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Tôi cần phải lặp lại điều này bao nhiêu lần nữa?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4943621 (AlanF_US) & #4950204 (ChinesePoster)",
+  "word": "many"
+ },
+ {
+  "id": "19-919bb779",
+  "lesson": 19,
+  "text": "How [...] sandwiches are there left?",
+  "options": [
+   "much",
+   "many",
+   "any",
+   "some"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2042 (Swift) & #12562909 (thanhcona40)",
+  "word": "many"
+ },
+ {
+  "id": "19-99304792",
+  "lesson": 19,
+  "text": "How [...] work do you have to do today?",
+  "options": [
+   "some",
+   "many",
+   "much",
+   "any"
+  ],
+  "answer": 2,
+  "explanation": "Danh từ không đếm được đi với much.",
+  "translation": "Bạn phải làm bao nhiêu việc trong hôm nay?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6435786 (CK) & #10291522 (Alex_do)",
+  "word": "much"
+ },
+ {
+  "id": "19-b25314c4",
+  "lesson": 19,
+  "text": "How [...] people are there in your family?",
+  "options": [
+   "many",
+   "some",
+   "any",
+   "much"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Nhà bạn có mấy người?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #387554 (Mouseneb) & #13480577 (leucammieuvu)",
+  "word": "many"
+ },
+ {
+  "id": "19-ba34d91e",
+  "lesson": 19,
+  "text": "How [...] years were you in Boston?",
+  "options": [
+   "many",
+   "any",
+   "some",
+   "much"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Bạn đã ở Boston bao nhiêu năm?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6348190 (CK) & #11445027 (chaule3)",
+  "word": "many"
+ },
+ {
+  "id": "19-bc37d952",
+  "lesson": 19,
+  "text": "How [...] floors does that building have?",
+  "options": [
+   "any",
+   "many",
+   "some",
+   "much"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Cái tòa nhà kia có bao nhiêu tầng?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #68629 (CK) & #9715115 (dotheduyet1999)",
+  "word": "many"
+ },
+ {
+  "id": "19-c8c7e279",
+  "lesson": 19,
+  "text": "How [...] sisters do you have?",
+  "options": [
+   "many",
+   "any",
+   "some",
+   "much"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Nhà bạn có mấy chị em gái?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #69563 (CK) & #9012875 (dotheduyet1999)",
+  "word": "many"
+ },
+ {
+  "id": "19-ce0bac29",
+  "lesson": 19,
+  "text": "How [...] time do you think you need to do that?",
+  "options": [
+   "any",
+   "much",
+   "some",
+   "many"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ không đếm được đi với much.",
+  "translation": "Bạn nghĩ bạn cần bao nhiêu thời gian để làm điều đó?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6235607 (CK) & #11412650 (chaule3)",
+  "word": "much"
+ },
+ {
+  "id": "19-d90105fa",
+  "lesson": 19,
+  "text": "How [...] pictures did you take on your trip?",
+  "options": [
+   "any",
+   "many",
+   "some",
+   "much"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Hôm bữa đi chơi chụp được bao nhiêu tấm hình vậy?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3819087 (CK) & #4623062 (khoaharp)",
+  "word": "many"
+ },
+ {
+  "id": "19-da015848",
+  "lesson": 19,
+  "text": "How [...] money does Tom make a month?",
+  "options": [
+   "much",
+   "any",
+   "some",
+   "many"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ không đếm được đi với much.",
+  "translation": "Tom kiếm được bao nhiêu tiền trong một tháng?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2912623 (CK) & #5147345 (truongap)",
+  "word": "much"
+ },
+ {
+  "id": "19-de0e841f",
+  "lesson": 19,
+  "text": "How [...] cars do you have?",
+  "options": [
+   "many",
+   "much",
+   "any",
+   "some"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Ngài có mấy chiếc xe ô tô?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #265601 (CK) & #8834872 (dotheduyet1999)",
+  "word": "many"
+ },
+ {
+  "id": "19-e5057443",
+  "lesson": 19,
+  "text": "How [...] times have you seen this movie?",
+  "options": [
+   "many",
+   "much",
+   "some",
+   "any"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Bạn đã xem bộ phim này mấy lần?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2538790 (CK) & #10658597 (broombroom)",
+  "word": "many"
+ },
+ {
+  "id": "19-ecbda37c",
+  "lesson": 19,
+  "text": "How [...] liters does it take to fill a hot tub?",
+  "options": [
+   "much",
+   "some",
+   "many",
+   "any"
+  ],
+  "answer": 2,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Cần bao nhiêu lít để đổ đầy bồn tắm nóng?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3087409 (Hybrid) & #5144912 (truongap)",
+  "word": "many"
+ },
+ {
+  "id": "19-ed33a62d",
+  "lesson": 19,
+  "text": "How [...] boys are there in your class?",
+  "options": [
+   "much",
+   "many",
+   "any",
+   "some"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Trong lớp bạn có bao nhiêu con trai?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #70931 (CK) & #9003251 (dotheduyet1999)",
+  "word": "many"
+ },
+ {
+  "id": "19-f5e880a9",
+  "lesson": 19,
+  "text": "How [...] instruments do you know how to play?",
+  "options": [
+   "much",
+   "some",
+   "any",
+   "many"
+  ],
+  "answer": 3,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Bạn biết chơi bao nhiêu nhạc cụ?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4208065 (CK) & #10257824 (hothuyhien)",
+  "word": "many"
+ },
+ {
+  "id": "19-fbea5002",
+  "lesson": 19,
+  "text": "How [...] rackets do you have?",
+  "options": [
+   "many",
+   "much",
+   "any",
+   "some"
+  ],
+  "answer": 0,
+  "explanation": "Danh từ đếm được số nhiều đi với many.",
+  "translation": "Mày có mấy cây vợt?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #69711 (CK) & #1550266 (trieuho)",
+  "word": "many"
+ },
+ {
+  "id": "21-089cff81",
+  "lesson": 21,
+  "text": "He [...] live here.",
+  "options": [
+   "use to",
+   "using to",
+   "uses to",
+   "used to"
+  ],
+  "answer": 3,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Anh ấy đã từng sống ở đây.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #293512 (CK) & #10266666 (Alex_do)",
+  "word": "used to"
+ },
+ {
+  "id": "21-1452ad7e",
+  "lesson": 21,
+  "text": "Tom [...] take a walk every morning before breakfast.",
+  "options": [
+   "used to",
+   "use to",
+   "uses to",
+   "using to"
+  ],
+  "answer": 0,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11118229 (CK) & #13344169 (leucammieuvu)",
+  "word": "used to"
+ },
+ {
+  "id": "21-14f44cdd",
+  "lesson": 21,
+  "text": "Mary [...] dream about marrying Tom.",
+  "options": [
+   "use to",
+   "using to",
+   "uses to",
+   "used to"
+  ],
+  "answer": 3,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Mary từng mơ thấy việc kết hôn với Tom.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1030046 (CK) & #1550432 (trieuho)",
+  "word": "used to"
+ },
+ {
+  "id": "21-27447581",
+  "lesson": 21,
+  "text": "I'm not as afraid of heights as I [...] be.",
+  "options": [
+   "used to",
+   "use to",
+   "using to",
+   "uses to"
+  ],
+  "answer": 0,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Tôi không còn sợ độ cao như trước nữa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6876022 (CK) & #9132148 (dotheduyet1999)",
+  "word": "used to"
+ },
+ {
+  "id": "21-3205c102",
+  "lesson": 21,
+  "text": "Tom [...] enjoy being with Mary.",
+  "options": [
+   "using to",
+   "used to",
+   "use to",
+   "uses to"
+  ],
+  "answer": 1,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Tom từng rất thích ở cạnh Mary.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1027844 (CK) & #10257831 (hothuyhien)",
+  "word": "used to"
+ },
+ {
+  "id": "21-398ab12a",
+  "lesson": 21,
+  "text": "I [...] smoke.",
+  "options": [
+   "using to",
+   "use to",
+   "used to",
+   "uses to"
+  ],
+  "answer": 2,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Tôi đã từng hút thuốc.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5189387 (CK) & #13666218 (leucammieuvu)",
+  "word": "used to"
+ },
+ {
+  "id": "21-44266479",
+  "lesson": 21,
+  "text": "I didn't know that Tom [...] do that.",
+  "options": [
+   "use to",
+   "using to",
+   "uses to",
+   "used to"
+  ],
+  "answer": 3,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Tôi không biết là Tom đã từng làm điều đó.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6242457 (CK) & #8960064 (dotheduyet1999)",
+  "word": "used to"
+ },
+ {
+  "id": "21-46cdd267",
+  "lesson": 21,
+  "text": "She [...] live with him.",
+  "options": [
+   "use to",
+   "using to",
+   "used to",
+   "uses to"
+  ],
+  "answer": 2,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Cô ấy đã từng sống với hắn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #887490 (CK) & #1573866 (trieuho)",
+  "word": "used to"
+ },
+ {
+  "id": "21-53e7ba9d",
+  "lesson": 21,
+  "text": "I [...] respect Tom.",
+  "options": [
+   "use to",
+   "using to",
+   "uses to",
+   "used to"
+  ],
+  "answer": 3,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Tôi đã từng tôn trọng Tom.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5189376 (CK) & #11380304 (chaule3)",
+  "word": "used to"
+ },
+ {
+  "id": "21-74731a22",
+  "lesson": 21,
+  "text": "When I was a child, I [...] swim in that pond.",
+  "options": [
+   "using to",
+   "uses to",
+   "use to",
+   "used to"
+  ],
+  "answer": 3,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Hồi nhỏ, tôi rất hay bơi ở cái ao đó.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #404101 (CK) & #9034874 (dotheduyet1999)",
+  "word": "used to"
+ },
+ {
+  "id": "21-79722596",
+  "lesson": 21,
+  "text": "We [...] have airplanes, but we had to sell them.",
+  "options": [
+   "uses to",
+   "used to",
+   "use to",
+   "using to"
+  ],
+  "answer": 1,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Chúng tôi đã từng có vài chiếc máy bay, nhưng chúng tôi đã phải bán chúng đi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1341713 (Eldad) & #8994526 (dotheduyet1999)",
+  "word": "used to"
+ },
+ {
+  "id": "21-8c2ebd5d",
+  "lesson": 21,
+  "text": "Tom [...] get advice from Mary.",
+  "options": [
+   "uses to",
+   "used to",
+   "using to",
+   "use to"
+  ],
+  "answer": 1,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Tom từng nhận lời khuyên từ Mary.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5851722 (CK) & #10268505 (Alex_do)",
+  "word": "used to"
+ },
+ {
+  "id": "21-94e6fa70",
+  "lesson": 21,
+  "text": "We [...] fight.",
+  "options": [
+   "uses to",
+   "use to",
+   "used to",
+   "using to"
+  ],
+  "answer": 2,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Chúng tôi từng đánh nhau.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4498631 (CK) & #5758975 (yippe)",
+  "word": "used to"
+ },
+ {
+  "id": "21-960a2faa",
+  "lesson": 21,
+  "text": "I [...] often go skiing in the winter.",
+  "options": [
+   "use to",
+   "uses to",
+   "using to",
+   "used to"
+  ],
+  "answer": 3,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3316850 (CK) & #3316856 (autuno)",
+  "word": "used to"
+ },
+ {
+  "id": "21-a63fbc4a",
+  "lesson": 21,
+  "text": "Tom [...] work at a convenience store.",
+  "options": [
+   "using to",
+   "use to",
+   "used to",
+   "uses to"
+  ],
+  "answer": 2,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Tom từng làm việc tại một cửa hàng tiện lợi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #10607124 (CK) & #10703647 (quoctrong018)",
+  "word": "used to"
+ },
+ {
+  "id": "21-c7273e2b",
+  "lesson": 21,
+  "text": "That is the shop where I [...] work.",
+  "options": [
+   "uses to",
+   "using to",
+   "used to",
+   "use to"
+  ],
+  "answer": 2,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Đó là cửa hàng nơi mà tôi đã từng làm việc.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #67062 (CK) & #9132098 (dotheduyet1999)",
+  "word": "used to"
+ },
+ {
+  "id": "21-d013f855",
+  "lesson": 21,
+  "text": "I [...] hate Tom.",
+  "options": [
+   "using to",
+   "uses to",
+   "use to",
+   "used to"
+  ],
+  "answer": 3,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Tôi từng ghét Tom.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2548857 (CK) & #13726741 (leucammieuvu)",
+  "word": "used to"
+ },
+ {
+  "id": "21-e932319f",
+  "lesson": 21,
+  "text": "He [...] get up early.",
+  "options": [
+   "using to",
+   "used to",
+   "use to",
+   "uses to"
+  ],
+  "answer": 1,
+  "explanation": "Việc trước đây hay làm, giờ không còn: used to + động từ gốc.",
+  "translation": "Trước đây, anh ấy từng là một người hay dậy sớm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #293537 (CK) & #9203581 (dotheduyet1999)",
+  "word": "used to"
+ },
+ {
+  "id": "23-00065bae",
+  "lesson": 23,
+  "text": "I was [...] surprised to speak.",
+  "options": [
+   "enough",
+   "too much",
+   "many",
+   "too"
+  ],
+  "answer": 3,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Tôi đã không thể nói nên lời vì quá ngạc nhiên.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #18882 (CK) & #8949939 (dotheduyet1999)",
+  "word": "too"
+ },
+ {
+  "id": "23-1d6bb604",
+  "lesson": 23,
+  "text": "I was [...] astonished to speak.",
+  "options": [
+   "too",
+   "enough",
+   "too much",
+   "many"
+  ],
+  "answer": 0,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Vì quá ngạc nhiên, tôi đã không thể nói nên lời.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #18880 (CK) & #8949940 (dotheduyet1999)",
+  "word": "too"
+ },
+ {
+  "id": "23-34ae93ea",
+  "lesson": 23,
+  "text": "It's [...] late to apologize.",
+  "options": [
+   "too",
+   "many",
+   "too much",
+   "enough"
+  ],
+  "answer": 0,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Bây giờ xin lỗi thì cũng đã quá muộn rồi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4844637 (pig8322) & #8993931 (dotheduyet1999)",
+  "word": "too"
+ },
+ {
+  "id": "23-3610cb6d",
+  "lesson": 23,
+  "text": "He is [...] young to go swimming alone.",
+  "options": [
+   "too much",
+   "too",
+   "many",
+   "enough"
+  ],
+  "answer": 1,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Cháu nó còn nhỏ quá không đi bơi một mình được.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #299538 (CK) & #6275319 (moriole)",
+  "word": "too"
+ },
+ {
+  "id": "23-3d6f8c91",
+  "lesson": 23,
+  "text": "Tom is rich [...] to buy anything he wants.",
+  "options": [
+   "very",
+   "enough",
+   "much",
+   "too"
+  ],
+  "answer": 1,
+  "explanation": "Enough đứng sau tính từ hoặc trạng từ.",
+  "translation": "Tom đủ giàu để mua bất kì thứ gì anh ấy muốn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2835564 (CK) & #10257879 (hothuyhien)",
+  "word": "enough"
+ },
+ {
+  "id": "23-57107041",
+  "lesson": 23,
+  "text": "You're not fast [...].",
+  "options": [
+   "too",
+   "much",
+   "enough",
+   "very"
+  ],
+  "answer": 2,
+  "explanation": "Enough đứng sau tính từ hoặc trạng từ.",
+  "translation": "Bạn không đủ nhanh.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1476 (CK) & #5740 (autuno)",
+  "word": "enough"
+ },
+ {
+  "id": "23-641ea198",
+  "lesson": 23,
+  "text": "It's [...] late to apologize now.",
+  "options": [
+   "enough",
+   "too much",
+   "many",
+   "too"
+  ],
+  "answer": 3,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Bây giờ xin lỗi thì cũng đã quá muộn rồi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #892470 (Scott) & #8993931 (dotheduyet1999)",
+  "word": "too"
+ },
+ {
+  "id": "23-6562affd",
+  "lesson": 23,
+  "text": "Tom is [...] young to travel alone.",
+  "options": [
+   "enough",
+   "too much",
+   "many",
+   "too"
+  ],
+  "answer": 3,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Tom quá trẻ để du lịch một mình.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1024798 (CK) & #5159970 (truongap)",
+  "word": "too"
+ },
+ {
+  "id": "23-66b085fc",
+  "lesson": 23,
+  "text": "I'm [...] lazy to do my homework.",
+  "options": [
+   "too",
+   "many",
+   "too much",
+   "enough"
+  ],
+  "answer": 0,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Tôi lười làm bài quá.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2155 (CK) & #5925 (khoaharp)",
+  "word": "too"
+ },
+ {
+  "id": "23-88c9dba2",
+  "lesson": 23,
+  "text": "Tom is [...] old to live alone.",
+  "options": [
+   "too",
+   "too much",
+   "enough",
+   "many"
+  ],
+  "answer": 0,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Tom quá già nên khó sống một mình.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7732512 (CK) & #13342807 (leucammieuvu)",
+  "word": "too"
+ },
+ {
+  "id": "23-9cc9826e",
+  "lesson": 23,
+  "text": "He is [...] tired to go any farther.",
+  "options": [
+   "too much",
+   "too",
+   "enough",
+   "many"
+  ],
+  "answer": 1,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Anh ta quá mệt đến nỗi không đi xa hôn được nữa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #302933 (CK) & #1541950 (Aomori)",
+  "word": "too"
+ },
+ {
+  "id": "23-a303c192",
+  "lesson": 23,
+  "text": "I'm not old [...] to get a driver's license.",
+  "options": [
+   "very",
+   "much",
+   "enough",
+   "too"
+  ],
+  "answer": 2,
+  "explanation": "Enough đứng sau tính từ hoặc trạng từ.",
+  "translation": "Tớ chưa đủ tuổi lấy bằng lái xe.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1241202 (xellugis) & #6275389 (moriole)",
+  "word": "enough"
+ },
+ {
+  "id": "23-b4785fea",
+  "lesson": 23,
+  "text": "It's not big [...].",
+  "options": [
+   "very",
+   "enough",
+   "much",
+   "too"
+  ],
+  "answer": 1,
+  "explanation": "Enough đứng sau tính từ hoặc trạng từ.",
+  "translation": "Nó không đủ to.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6815351 (CK) & #8961808 (dotheduyet1999)",
+  "word": "enough"
+ },
+ {
+  "id": "23-bc9aba84",
+  "lesson": 23,
+  "text": "She is [...] young to go to school.",
+  "options": [
+   "enough",
+   "too much",
+   "too",
+   "many"
+  ],
+  "answer": 2,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Nó còn quá trẻ để đi học.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #317330 (CK) & #1543765 (Aomori)",
+  "word": "too"
+ },
+ {
+  "id": "23-be1c280e",
+  "lesson": 23,
+  "text": "I'm strong [...] to do that now.",
+  "options": [
+   "much",
+   "enough",
+   "too",
+   "very"
+  ],
+  "answer": 1,
+  "explanation": "Enough đứng sau tính từ hoặc trạng từ.",
+  "translation": "Tôi bây giờ đủ mạnh mẽ để làm điều đó.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2540887 (CK) & #11265099 (chaule3)",
+  "word": "enough"
+ },
+ {
+  "id": "23-c0104ce0",
+  "lesson": 23,
+  "text": "My brother is big [...] to travel alone.",
+  "options": [
+   "enough",
+   "much",
+   "too",
+   "very"
+  ],
+  "answer": 0,
+  "explanation": "Enough đứng sau tính từ hoặc trạng từ.",
+  "translation": "Anh của tôi đủ lớn để đi du lịch một mình.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #250702 (CM) & #1570329 (trieuho)",
+  "word": "enough"
+ },
+ {
+  "id": "23-ceb1eb45",
+  "lesson": 23,
+  "text": "That isn't good [...] for you.",
+  "options": [
+   "much",
+   "very",
+   "enough",
+   "too"
+  ],
+  "answer": 2,
+  "explanation": "Enough đứng sau tính từ hoặc trạng từ.",
+  "translation": "Điều đó không đủ tốt cho bạn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #10038522 (CK) & #11412644 (chaule3)",
+  "word": "enough"
+ },
+ {
+  "id": "23-f5cb36f8",
+  "lesson": 23,
+  "text": "Tom is [...] old to do that.",
+  "options": [
+   "too",
+   "many",
+   "too much",
+   "enough"
+  ],
+  "answer": 0,
+  "explanation": "Too đứng trước tính từ, nghĩa là quá mức.",
+  "translation": "Tom đã quá già để làm điều đó",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3408873 (CK) & #4332930 (truongdathuong)",
+  "word": "too"
  }
 ]

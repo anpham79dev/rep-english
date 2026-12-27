@@ -15,8 +15,8 @@ export function filterQuestions(questions) {
         if (words.length < 4 || words.length > 12 || words.some((t) => t.replace(/\W/g, '').length > 11)) continue
         if (new Set(c.options).size !== 4 || seen.has(c.id)) continue
         if (BANNED.test(full) || BANNED_VI.test(c.translation)) continue
-        // Bài 3 và giới từ chỉ có vài đáp án, nên không giới hạn số lần lặp.
-        const repeatable = /^(is|are|in|on|at)$/.test(c.word)
+        // Vài bài chỉ có một nhúm đáp án, nên không giới hạn số lần lặp.
+        const repeatable = /^(am|is|are|in|on|at|who|how|what|me|us|them|many|much|used to|too|enough)$/i.test(c.word)
         if ((!repeatable && counts[key] >= 3) || result[c.lesson]?.length >= 40) continue
         seen.add(c.id)
         counts[key] = (counts[key] ?? 0) + 1

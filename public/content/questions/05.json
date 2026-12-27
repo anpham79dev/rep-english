@@ -1,0 +1,391 @@
+[
+ {
+  "id": "05-11b9116a",
+  "lesson": 5,
+  "text": "She [...] him three years ago.",
+  "options": [
+   "meet",
+   "met",
+   "meeting",
+   "meets"
+  ],
+  "answer": 1,
+  "explanation": "Có mốc “ago” nên dùng quá khứ đơn.",
+  "translation": "Cô ấy đã gặp anh ấy cách đây ba năm.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #316256 (CK) & #11409739 (chaule3)"
+ },
+ {
+  "id": "05-202ad825",
+  "lesson": 5,
+  "text": "Tom [...] a race yesterday.",
+  "options": [
+   "run",
+   "ran",
+   "running",
+   "runs"
+  ],
+  "answer": 1,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Tom đã chạy đua vào ngày hôm qua.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11221880 (CK) & #11263689 (chaule3)"
+ },
+ {
+  "id": "05-292d0390",
+  "lesson": 5,
+  "text": "Tom [...] that just a month ago.",
+  "options": [
+   "does",
+   "do",
+   "doing",
+   "did"
+  ],
+  "answer": 3,
+  "explanation": "Có mốc “ago” nên dùng quá khứ đơn.",
+  "translation": "Tom vừa làm việc đó một tháng trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7134754 (CK) & #13342790 (leucammieuvu)"
+ },
+ {
+  "id": "05-2f3fac99",
+  "lesson": 5,
+  "text": "Tom [...] to me last night, too.",
+  "options": [
+   "speaking",
+   "spoke",
+   "speak",
+   "speaks"
+  ],
+  "answer": 1,
+  "explanation": "Có mốc “last night” nên dùng quá khứ đơn.",
+  "translation": "Tom cũng đã nói chuyện với tôi tối hôm qua.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3819153 (CK) & #4789683 (tucm)"
+ },
+ {
+  "id": "05-2fc8abc7",
+  "lesson": 5,
+  "text": "I [...] my homework yesterday.",
+  "options": [
+   "did",
+   "do",
+   "doing",
+   "does"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Tôi đã làm bài tập về nhà hôm qua rồi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2611764 (CM) & #13426403 (leucammieuvu)"
+ },
+ {
+  "id": "05-3eed58aa",
+  "lesson": 5,
+  "text": "I [...] to Boston last month.",
+  "options": [
+   "comes",
+   "come",
+   "coming",
+   "came"
+  ],
+  "answer": 3,
+  "explanation": "Có mốc “last month” nên dùng quá khứ đơn.",
+  "translation": "Tôi đã đến Boston tháng trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3024359 (CK) & #10257818 (hothuyhien)"
+ },
+ {
+  "id": "05-4294585e",
+  "lesson": 5,
+  "text": "Tom [...] in sick yesterday.",
+  "options": [
+   "calling",
+   "call",
+   "calls",
+   "called"
+  ],
+  "answer": 3,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Tom đã gọi điện xin nghỉ ốm vào ngày hôm qua.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11229444 (CK) & #11263659 (chaule3)"
+ },
+ {
+  "id": "05-4db2c669",
+  "lesson": 5,
+  "text": "Tom [...] a letter yesterday.",
+  "options": [
+   "writing",
+   "wrote",
+   "write",
+   "writes"
+  ],
+  "answer": 1,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Ngày hôm qua Tom đã viết một bức thư.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #8380617 (CK) & #11037797 (quoctrong018)"
+ },
+ {
+  "id": "05-5d0b1665",
+  "lesson": 5,
+  "text": "Tom [...] to Boston in 2003.",
+  "options": [
+   "go",
+   "goes",
+   "went",
+   "going"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “in 2003” nên dùng quá khứ đơn.",
+  "translation": "Tom tới Boston năm 2003.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3023276 (CK) & #6275461 (moriole)"
+ },
+ {
+  "id": "05-5ffca605",
+  "lesson": 5,
+  "text": "I [...] in Boston last year.",
+  "options": [
+   "lived",
+   "lives",
+   "live",
+   "living"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “last year” nên dùng quá khứ đơn.",
+  "translation": "Năm ngoái tôi sống ở Boston.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3024302 (CK) & #9064468 (dotheduyet1999)"
+ },
+ {
+  "id": "05-73e4c4e7",
+  "lesson": 5,
+  "text": "It [...] last Monday.",
+  "options": [
+   "rain",
+   "raining",
+   "rained",
+   "rains"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “last Monday” nên dùng quá khứ đơn.",
+  "translation": "Trời mưa hôm thứ Hai tuần trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6440344 (CK) & #13376852 (leucammieuvu)"
+ },
+ {
+  "id": "05-75dbc401",
+  "lesson": 5,
+  "text": "Tom [...] college last year.",
+  "options": [
+   "finish",
+   "finishing",
+   "finished",
+   "finishes"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “last year” nên dùng quá khứ đơn.",
+  "translation": "Tom đã học xong đại học vào năm ngoái.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #4664972 (CK) & #11432320 (chaule3)"
+ },
+ {
+  "id": "05-81ebf5c4",
+  "lesson": 5,
+  "text": "Tom [...] to Boston yesterday.",
+  "options": [
+   "got",
+   "get",
+   "gets",
+   "getting"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Tom đã đi Boston hồi hôm qua.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1025638 (CK) & #3537906 (trieuho)"
+ },
+ {
+  "id": "05-8327d0bd",
+  "lesson": 5,
+  "text": "I [...] this book yesterday.",
+  "options": [
+   "buy",
+   "buying",
+   "bought",
+   "buys"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Tôi mua cuốn sách này ngày hôm qua.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #253749 (CK) & #5159013 (truongap)"
+ },
+ {
+  "id": "05-834a9449",
+  "lesson": 5,
+  "text": "I [...] fish yesterday.",
+  "options": [
+   "eat",
+   "eating",
+   "ate",
+   "eats"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Hôm qua tôi ăn cá.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1840564 (Amastan) & #13342809 (leucammieuvu)"
+ },
+ {
+  "id": "05-9961a367",
+  "lesson": 5,
+  "text": "Tom [...] here three years ago.",
+  "options": [
+   "lived",
+   "live",
+   "living",
+   "lives"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “ago” nên dùng quá khứ đơn.",
+  "translation": "Tom từng sống ở đây 3 năm về trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1024559 (CK) & #4604727 (khoaharp)"
+ },
+ {
+  "id": "05-9a5d511b",
+  "lesson": 5,
+  "text": "I [...] here three days ago, too.",
+  "options": [
+   "came",
+   "comes",
+   "coming",
+   "come"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “ago” nên dùng quá khứ đơn.",
+  "translation": "Tôi cũng đến đây ba ngày trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2951950 (CK) & #5159531 (truongap)"
+ },
+ {
+  "id": "05-a3664f78",
+  "lesson": 5,
+  "text": "I [...] Tom at a party last week.",
+  "options": [
+   "met",
+   "meet",
+   "meets",
+   "meeting"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “last week” nên dùng quá khứ đơn.",
+  "translation": "Tuần trước tôi đã gặp Tom ở một bữa tiệc.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6530615 (CK) & #9736724 (dotheduyet1999)"
+ },
+ {
+  "id": "05-a3804e8e",
+  "lesson": 5,
+  "text": "It [...] one year ago.",
+  "options": [
+   "happens",
+   "happen",
+   "happening",
+   "happened"
+  ],
+  "answer": 3,
+  "explanation": "Có mốc “ago” nên dùng quá khứ đơn.",
+  "translation": "Nó đã xảy ra một năm trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1203169 (CK) & #10670211 (quoctrong018)"
+ },
+ {
+  "id": "05-a5b965ad",
+  "lesson": 5,
+  "text": "We [...] them last night.",
+  "options": [
+   "saw",
+   "seeing",
+   "sees",
+   "see"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “last night” nên dùng quá khứ đơn.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #881600 (CK) & #13173400 (leucammieuvu)"
+ },
+ {
+  "id": "05-ca306374",
+  "lesson": 5,
+  "text": "I [...] well last night.",
+  "options": [
+   "slept",
+   "sleeping",
+   "sleep",
+   "sleeps"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “last night” nên dùng quá khứ đơn.",
+  "translation": "Tối qua tôi ngủ ngon.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #244854 (CK) & #4948528 (trieuho)"
+ },
+ {
+  "id": "05-d8e79479",
+  "lesson": 5,
+  "text": "I [...] Mary yesterday.",
+  "options": [
+   "met",
+   "meeting",
+   "meets",
+   "meet"
+  ],
+  "answer": 0,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Hôm qua tôi gặp Marie.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #257749 (CK) & #5767753 (yippe)"
+ },
+ {
+  "id": "05-d9689891",
+  "lesson": 5,
+  "text": "It [...] last week.",
+  "options": [
+   "raining",
+   "rain",
+   "rains",
+   "rained"
+  ],
+  "answer": 3,
+  "explanation": "Có mốc “last week” nên dùng quá khứ đơn.",
+  "translation": "Trời mưa tuần trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5466727 (CK) & #13379295 (leucammieuvu)"
+ },
+ {
+  "id": "05-e3bb5360",
+  "lesson": 5,
+  "text": "I [...] to the zoo yesterday.",
+  "options": [
+   "goes",
+   "go",
+   "went",
+   "going"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “yesterday” nên dùng quá khứ đơn.",
+  "translation": "Tôi đã đi sở thú hôm qua",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1876 (Swift) & #12560381 (thanhcona40)"
+ },
+ {
+  "id": "05-e3f2fd1e",
+  "lesson": 5,
+  "text": "It [...] three days ago.",
+  "options": [
+   "rain",
+   "raining",
+   "rained",
+   "rains"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “ago” nên dùng quá khứ đơn.",
+  "translation": "Trời mưa vào ba ngày trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6439925 (CK) & #13379358 (leucammieuvu)"
+ },
+ {
+  "id": "05-ff287540",
+  "lesson": 5,
+  "text": "I [...] my address last month.",
+  "options": [
+   "changes",
+   "changing",
+   "changed",
+   "change"
+  ],
+  "answer": 2,
+  "explanation": "Có mốc “last month” nên dùng quá khứ đơn.",
+  "translation": "Tôi đã thay đổi địa chỉ của tôi vào tháng trước.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #259043 (CK) & #655539 (autuno)"
+ }
+]

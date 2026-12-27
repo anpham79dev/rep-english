@@ -178,6 +178,21 @@
   "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #258458 (CK) & #8981764 (dotheduyet1999)"
  },
  {
+  "id": "08-6af4c59c",
+  "lesson": 8,
+  "text": "It was [...] hard.",
+  "options": [
+   "will rain",
+   "raining",
+   "rains",
+   "rain"
+  ],
+  "answer": 1,
+  "explanation": "Có be đứng trước, việc đang diễn ra nên động từ thêm ing.",
+  "translation": "Trời đang mưa to.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #11000423 (CK) & #1556568 (trieuho)"
+ },
+ {
   "id": "08-75ca2083",
   "lesson": 8,
   "text": "Tom is [...] bananas.",
@@ -281,6 +296,21 @@
   "explanation": "Có be đứng trước, việc đang diễn ra nên động từ thêm ing.",
   "translation": "Tom đang chơi golf.",
   "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5583090 (CK) & #13666146 (leucammieuvu)"
+ },
+ {
+  "id": "08-a1cfc3c8",
+  "lesson": 8,
+  "text": "It isn't [...] yet.",
+  "options": [
+   "raining",
+   "rain",
+   "will rain",
+   "rains"
+  ],
+  "answer": 0,
+  "explanation": "Có be đứng trước, việc đang diễn ra nên động từ thêm ing.",
+  "translation": "Trời chưa mưa.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #7197488 (CK) & #13379344 (leucammieuvu)"
  },
  {
   "id": "08-a69cf51b",

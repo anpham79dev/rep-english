@@ -1,0 +1,47 @@
+[
+ {
+  "id": "15-27fc59b6",
+  "lesson": 15,
+  "text": "Tom was [...] by everybody.",
+  "options": [
+   "loved",
+   "loving",
+   "loves",
+   "love"
+  ],
+  "answer": 0,
+  "explanation": "Câu bị động: be + dạng thứ ba của động từ. By cho biết ai làm.",
+  "translation": "Tom được mọi người quý mến.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5741243 (CM) & #13344020 (leucammieuvu)"
+ },
+ {
+  "id": "15-589d954a",
+  "lesson": 15,
+  "text": "A tree is [...] by its fruit.",
+  "options": [
+   "know",
+   "knows",
+   "knowing",
+   "known"
+  ],
+  "answer": 3,
+  "explanation": "Câu bị động: be + dạng thứ ba của động từ. By cho biết ai làm.",
+  "translation": "Trông quả biết cây.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #245644 (CM) & #8994391 (dotheduyet1999)"
+ },
+ {
+  "id": "15-e5e89726",
+  "lesson": 15,
+  "text": "The letter was [...] by Tom.",
+  "options": [
+   "writing",
+   "write",
+   "writes",
+   "written"
+  ],
+  "answer": 3,
+  "explanation": "Câu bị động: be + dạng thứ ba của động từ. By cho biết ai làm.",
+  "translation": "Lá thư được viết bởi Tom.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1027319 (CK) & #5161368 (truongap)"
+ }
+]

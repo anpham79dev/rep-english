@@ -1,4 +1,4 @@
-// Bước 3: "node 3-check-cards.mjs prompt 18" in prompt soạn thẻ, "node 3-check-cards.mjs" kiểm các thẻ trong content/lessons.
+// Bước 3: "node 3-check-cards.mjs prompt 18" in prompt soạn thẻ, "node 3-check-cards.mjs" kiểm các thẻ trong public/content/lessons.
 import { isMain, pad, read } from './shared.mjs'
 
 const normalize = (s) => s.replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ')
@@ -32,7 +32,7 @@ If the article does not cover a part, write KHONG CO. Do not add outside knowled
 ${sourceText(id)}`)
     else
         for (let n = 16; n <= 24; n++) {
-            const card = read(`../../content/lessons/${pad(n)}.json`)
+            const card = read(`../../public/content/lessons/${pad(n)}.json`)
             if (!card) console.log(n, 'chưa có thẻ')
             else if (card.selfWritten) console.log(n, 'tự viết, không có bài gốc để đối chiếu')
             else console.log(n, checkCard(card, sourceText(n)).join('; ') || 'ok')

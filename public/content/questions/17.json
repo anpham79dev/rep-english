@@ -1,0 +1,391 @@
+[
+ {
+  "id": "17-07d0b41f",
+  "lesson": 17,
+  "text": "She is no match for [...].",
+  "options": [
+   "I'm",
+   "my",
+   "I",
+   "me"
+  ],
+  "answer": 3,
+  "explanation": "Đứng sau for là người nhận, nên dùng me.",
+  "translation": "Nó không bì được với tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #308351 (CK) & #1552424 (trieuho)"
+ },
+ {
+  "id": "17-0ce1dc67",
+  "lesson": 17,
+  "text": "It's all over for [...].",
+  "options": [
+   "us",
+   "our",
+   "we're",
+   "we"
+  ],
+  "answer": 0,
+  "explanation": "Đứng sau for là người nhận, nên dùng us.",
+  "translation": "Với chúng tôi tất cả đã kết thúc.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1286499 (CK) & #4787883 (tucm)"
+ },
+ {
+  "id": "17-0d717eb3",
+  "lesson": 17,
+  "text": "Don't forget about [...]!",
+  "options": [
+   "our",
+   "we",
+   "us",
+   "we're"
+  ],
+  "answer": 2,
+  "explanation": "Đứng sau about là người nhận, nên dùng us.",
+  "translation": "Đừng quên chúng tôi",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2216 (CK) & #12590922 (thanhcona40)"
+ },
+ {
+  "id": "17-0fd9ee43",
+  "lesson": 17,
+  "text": "Hold that for [...].",
+  "options": [
+   "I'm",
+   "I",
+   "my",
+   "me"
+  ],
+  "answer": 3,
+  "explanation": "Đứng sau for là người nhận, nên dùng me.",
+  "translation": "Cầm nó hộ mình.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2648824 (CK) & #6285764 (moriole)"
+ },
+ {
+  "id": "17-1ef63416",
+  "lesson": 17,
+  "text": "You can talk to [...].",
+  "options": [
+   "my",
+   "I",
+   "I'm",
+   "me"
+  ],
+  "answer": 3,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Anh có thể nói với tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3181120 (CK) & #3320937 (trieuho)"
+ },
+ {
+  "id": "17-300b8ef3",
+  "lesson": 17,
+  "text": "Can you save a seat for [...]?",
+  "options": [
+   "my",
+   "I'm",
+   "me",
+   "I"
+  ],
+  "answer": 2,
+  "explanation": "Đứng sau for là người nhận, nên dùng me.",
+  "translation": "Bạn có thể để dành một chỗ ngồi cho tôi không?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3321167 (CK) & #3333608 (trieuho)"
+ },
+ {
+  "id": "17-4519a5d0",
+  "lesson": 17,
+  "text": "Were you talking to [...]?",
+  "options": [
+   "me",
+   "my",
+   "I'm",
+   "I"
+  ],
+  "answer": 0,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Bạn đã nói với tôi à?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3181200 (CK) & #3481669 (tucm)"
+ },
+ {
+  "id": "17-6dd3fedb",
+  "lesson": 17,
+  "text": "You should be proud of [...].",
+  "options": [
+   "my",
+   "I",
+   "I'm",
+   "me"
+  ],
+  "answer": 3,
+  "explanation": "Đứng sau of là người nhận, nên dùng me.",
+  "translation": "Bạn nên tự hào về tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2954732 (CK) & #11265043 (chaule3)"
+ },
+ {
+  "id": "17-7a9fb319",
+  "lesson": 17,
+  "text": "Give that to [...].",
+  "options": [
+   "my",
+   "I'm",
+   "I",
+   "me"
+  ],
+  "answer": 3,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Đưa nó cho tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2649035 (CK) & #5161411 (truongap)"
+ },
+ {
+  "id": "17-95d43918",
+  "lesson": 17,
+  "text": "Don't lie to [...].",
+  "options": [
+   "I",
+   "I'm",
+   "me",
+   "my"
+  ],
+  "answer": 2,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Đừng nói dối tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #452256 (enwilson) & #8963743 (dotheduyet1999)"
+ },
+ {
+  "id": "17-98ce5c3f",
+  "lesson": 17,
+  "text": "Tom won't go with [...].",
+  "options": [
+   "us",
+   "we",
+   "we're",
+   "our"
+  ],
+  "answer": 0,
+  "explanation": "Đứng sau with là người nhận, nên dùng us.",
+  "translation": "Tom sẽ không đi với chúng tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #6440376 (CK) & #10273004 (Alex_do)"
+ },
+ {
+  "id": "17-a27b09fa",
+  "lesson": 17,
+  "text": "A stranger spoke to [...].",
+  "options": [
+   "I'm",
+   "me",
+   "I",
+   "my"
+  ],
+  "answer": 1,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Một người lạ đã bắt chuyện với tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #239335 (CK) & #9012854 (dotheduyet1999)"
+ },
+ {
+  "id": "17-a62e7812",
+  "lesson": 17,
+  "text": "Don't you agree with [...]?",
+  "options": [
+   "I",
+   "my",
+   "me",
+   "I'm"
+  ],
+  "answer": 2,
+  "explanation": "Đứng sau with là người nhận, nên dùng me.",
+  "translation": "Bạn không đồng ý với tôi sao?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5466476 (CK) & #11445053 (chaule3)"
+ },
+ {
+  "id": "17-b32af46f",
+  "lesson": 17,
+  "text": "Have a drink with [...].",
+  "options": [
+   "I'm",
+   "I",
+   "my",
+   "me"
+  ],
+  "answer": 3,
+  "explanation": "Đứng sau with là người nhận, nên dùng me.",
+  "translation": "Uống một ly với tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2547947 (CK) & #5148039 (truongap)"
+ },
+ {
+  "id": "17-b57b0f03",
+  "lesson": 17,
+  "text": "You lied to [...].",
+  "options": [
+   "us",
+   "our",
+   "we",
+   "we're"
+  ],
+  "answer": 0,
+  "explanation": "Đứng sau to là người nhận, nên dùng us.",
+  "translation": "Bạn đã nói dối chúng tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #2549580 (CK) & #4785973 (tucm)"
+ },
+ {
+  "id": "17-babd5fa3",
+  "lesson": 17,
+  "text": "Give that back to [...].",
+  "options": [
+   "my",
+   "I",
+   "me",
+   "I'm"
+  ],
+  "answer": 2,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Trả cái đó lại cho tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3151435 (CK) & #5150263 (truongap)"
+ },
+ {
+  "id": "17-bb493c86",
+  "lesson": 17,
+  "text": "Now it's all clear to [...].",
+  "options": [
+   "me",
+   "I'm",
+   "my",
+   "I"
+  ],
+  "answer": 0,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3822647 (CK) & #12864301 (thanhcona40)"
+ },
+ {
+  "id": "17-bee417e5",
+  "lesson": 17,
+  "text": "Are you referring to [...]?",
+  "options": [
+   "I'm",
+   "me",
+   "I",
+   "my"
+  ],
+  "answer": 1,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Bạn đang nói về tôi à?",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1499 (CK) & #3481620 (tucm)"
+ },
+ {
+  "id": "17-c82bedc8",
+  "lesson": 17,
+  "text": "Tom stayed with [...].",
+  "options": [
+   "me",
+   "I'm",
+   "I",
+   "my"
+  ],
+  "answer": 0,
+  "explanation": "Đứng sau with là người nhận, nên dùng me.",
+  "translation": "Tom ở lại với tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3184901 (CK) & #3839317 (letuananh)"
+ },
+ {
+  "id": "17-d05245c3",
+  "lesson": 17,
+  "text": "You never listened to [...].",
+  "options": [
+   "my",
+   "I'm",
+   "me",
+   "I"
+  ],
+  "answer": 2,
+  "explanation": "Đứng sau to là người nhận, nên dùng me.",
+  "translation": "Bạn chưa bao giờ lắng nghe tôi cả.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #8958526 (CK) & #8961536 (dotheduyet1999)"
+ },
+ {
+  "id": "17-d26d09f7",
+  "lesson": 17,
+  "text": "This was too much for [...].",
+  "options": [
+   "my",
+   "me",
+   "I'm",
+   "I"
+  ],
+  "answer": 1,
+  "explanation": "Đứng sau for là người nhận, nên dùng me.",
+  "translation": "Điều này đã là quá nhiều đối với tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3533828 (adamtrousers) & #11446590 (chaule3)"
+ },
+ {
+  "id": "17-d64dfd25",
+  "lesson": 17,
+  "text": "I have no money with [...].",
+  "options": [
+   "me",
+   "I",
+   "my",
+   "I'm"
+  ],
+  "answer": 0,
+  "explanation": "Đứng sau with là người nhận, nên dùng me.",
+  "translation": "Bây giờ tôi không mang theo tiền.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #249885 (CK) & #9764554 (dotheduyet1999)"
+ },
+ {
+  "id": "17-d9bee74c",
+  "lesson": 17,
+  "text": "We gave it to [...].",
+  "options": [
+   "they're",
+   "them",
+   "their",
+   "they"
+  ],
+  "answer": 1,
+  "explanation": "Đứng sau to là người nhận, nên dùng them.",
+  "translation": "Bọn tớ đưa nó cho họ.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #5756779 (CM) & #6275455 (moriole)"
+ },
+ {
+  "id": "17-dfe97b0e",
+  "lesson": 17,
+  "text": "Tom held a seat for [...].",
+  "options": [
+   "I'm",
+   "me",
+   "I",
+   "my"
+  ],
+  "answer": 1,
+  "explanation": "Đứng sau for là người nhận, nên dùng me.",
+  "translation": "Tom giữ ghế cho tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #37112 (CK) & #5758797 (yippe)"
+ },
+ {
+  "id": "17-e3e0719a",
+  "lesson": 17,
+  "text": "I don't like either of [...].",
+  "options": [
+   "their",
+   "they",
+   "they're",
+   "them"
+  ],
+  "answer": 3,
+  "explanation": "Đứng sau of là người nhận, nên dùng them.",
+  "translation": "Tôi không thích cả hai.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #44647 (CK) & #3486753 (tucm)"
+ },
+ {
+  "id": "17-ef01c9fe",
+  "lesson": 17,
+  "text": "He is always with [...].",
+  "options": [
+   "my",
+   "I'm",
+   "me",
+   "I"
+  ],
+  "answer": 2,
+  "explanation": "Đứng sau with là người nhận, nên dùng me.",
+  "translation": "Anh ấy luôn ở bên tôi.",
+  "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #289132 (CK) & #13726720 (leucammieuvu)"
+ }
+]
