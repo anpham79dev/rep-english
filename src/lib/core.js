@@ -418,7 +418,8 @@ export const blocksOf = (test) =>
     (test.format === 'toeic-lr' || test.id?.startsWith('gym-mock-') ? MOCK_PARTS : BLOCKS).map(([key, skill, name, first, last, minutes]) => {
         const all = Array.from({ length: last - first + 1 }, (_, i) => first + i)
         const numbers = Object.keys(test.key).length ? all.filter((n) => test.key[n]) : all
-        return { key, skill, name, numbers, minutes: minutes ?? Math.ceil(numbers.reduce((s, n) => s + partOf(n)[3], 0)) }
+        const duration = minutes && numbers.length === all.length ? minutes : Math.ceil(numbers.reduce((s, n) => s + partOf(n)[3], 0))
+        return { key, skill, name, numbers, minutes: duration }
     }).filter((b) => b.numbers.length)
 /** Phần kế tiếp của một kĩ năng: làm hết đề cũ rồi mới sang đề mới. */
 export function nextBlock(tests, skill) {
