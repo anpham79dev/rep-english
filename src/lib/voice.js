@@ -13,11 +13,11 @@ export function silence() {
     turn++
     synth?.cancel()
 }
-const speakOne = (text, lang, rate) =>
+const speakOne = (text, lang, rate, extra = {}) =>
     new Promise((done) => {
         if (!synth) return done()
         const u = new SpeechSynthesisUtterance(text)
-        Object.assign(u, { lang, rate, voice: voiceFor(lang.slice(0, 2) === 'vi' ? 'vi' : 'en-US') ?? null })
+        Object.assign(u, { lang, rate, voice: voiceFor(lang.slice(0, 2) === 'vi' ? 'vi' : 'en-US') ?? null, ...extra })
         u.onend = u.onerror = done
         synth.speak(u)
     })
@@ -32,6 +32,27 @@ export async function speak(sentences, { from = 0, onRead = () => {}, rate = 0.9
     }
     if (mine === turn) onRead(-1)
     return mine === turn
+}
+
+const ACCENTS = { Am: 'en-US', Cn: 'en-CA', Br: 'en-GB', Au: 'en-AU' }
+const isMale = (v) => /(^|\W)male|david|mark|guy|ryan|james|george|liam|daniel|william/i.test(v.name)
+/** Đọc lời thoại đề: mỗi vai một giọng. Máy thiếu giọng nước đó thì dùng giọng Mỹ, thiếu giọng nam thì hạ cao độ. */
+export async function readScript(lines, rate = 1) {
+    silence()
+    const mine = turn
+    for (const { voice: role, text } of lines) {
+        const [sex, accent] = role.split('-')
+        const lang = ACCENTS[accent] ?? 'en-US'
+        const all = synth?.getVoices().filter((v) => v.lang.startsWith('en')) ?? []
+        const near = all.filter((v) => v.lang.replace('_', '-') === lang)
+        const pool = near.length ? near : all
+        const exact = pool.find((v) => isMale(v) === (sex === 'M')) ?? all.find((v) => isMale(v) === (sex === 'M'))
+        await speakOne(text, lang, rate, sex === 'N' ? undefined : { voice: exact ?? pool[0], pitch: exact ? 1 : sex === 'M' ? 0.7 : 1.1 })
+        if (mine !== turn) return false
+        await wait(sex === 'N' ? 700 : 350)
+        if (mine !== turn) return false
+    }
+    return true
 }
 
 /** Rảnh tay: đọc tiếng Việt, chờ 4 giây, đọc tiếng Anh hai lần. */

@@ -2,25 +2,36 @@
 import { STORES, mergeBackup } from './core.js'
 
 const request = (r) => new Promise((ok, fail) => ((r.onsuccess = () => ok(r.result)), (r.onerror = () => fail(r.error))))
-let db
-const open = () =>
-    (db ??= new Promise((ok, fail) => {
-        const r = indexedDB.open('englishgym', 1)
-        r.onupgradeneeded = () => {
-            STORES.forEach((k) => r.result.createObjectStore(k, { keyPath: 'id' }))
-            r.result.createObjectStore('audio')
+const missingStores = (d) => [...STORES, 'audio'].filter((k) => !d.objectStoreNames.contains(k))
+const connect = (version) =>
+    new Promise((ok, fail) => {
+        const r = indexedDB.open('englishgym', version)
+        // Chỉ thêm kho còn thiếu, không đụng dữ liệu cũ.
+        r.onupgradeneeded = () =>
+            missingStores(r.result).forEach((k) => r.result.createObjectStore(k, k === 'audio' ? undefined : { keyPath: 'id' }))
+        r.onblocked = () => fail(new Error('App đang mở ở tab khác. Đóng các tab đó rồi tải lại trang.'))
+        r.onsuccess = () => {
+            r.result.onversionchange = () => r.result.close()
+            ok(r.result)
         }
-        r.onsuccess = () => ok(r.result)
         r.onerror = () => fail(r.error)
-    }))
+    })
+// Không ghi cứng số phiên bản: app Nuxt cũ dùng chung tên kho và đã ở phiên bản 10.
+const openLatest = async () => {
+    const d = await connect()
+    if (!missingStores(d).length) return d
+    d.close()
+    return connect(d.version + 1)
+}
+let db
+const open = () => (db ??= openLatest())
 
 /** Ghi nhiều kho trong một transaction: hoặc vào hết, hoặc không vào gì. */
 async function write(byStore) {
     const names = Object.keys(byStore).filter((k) => byStore[k].length)
     if (!names.length) return
     const tx = (await open()).transaction(names, 'readwrite')
-    // Alpine bọc dữ liệu bằng Proxy, IndexedDB không nhận nên phải chép ra object thường.
-    for (const k of names) for (const m of JSON.parse(JSON.stringify(byStore[k]))) tx.objectStore(k).put(m)
+    for (const k of names) for (const m of byStore[k]) tx.objectStore(k).put(m)
     await new Promise((ok, fail) => ((tx.oncomplete = ok), (tx.onerror = tx.onabort = () => fail(tx.error))))
 }
 export const save = (byStore) => {

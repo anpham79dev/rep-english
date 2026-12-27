@@ -47,5 +47,31 @@ export async function recordAudio({ maxSeconds, onTick, onAutosave, onDone }) {
     return stop
 }
 
+/** Xin micro trước, để lúc thi không mất giây nào vì hộp hỏi quyền. */
+export const askMic = () =>
+    navigator.mediaDevices.getUserMedia({ audio: true }).then(
+        (mic) => mic.getTracks().forEach((t) => t.stop()),
+        (e) => { throw new Error(ERRORS[e.name] ?? `Không mở được micro (${e.name}).`) },
+    )
+
+/** Nối nhiều bản ghi thành một file WAV, cách nhau 2 giây, để chỉ phải gửi Gemini một file. */
+export async function mergeToWav(blobs, rate = 16000) {
+    const ctx = new OfflineAudioContext(1, 1, rate)
+    const parts = await Promise.all(blobs.map(async (b) => (await ctx.decodeAudioData(await b.arrayBuffer())).getChannelData(0)))
+    const gap = rate * 2
+    const samples = new Int16Array(parts.reduce((s, x) => s + x.length + gap, 0))
+    let at = 0
+    for (const x of parts) {
+        for (let i = 0; i < x.length; i++) samples[at + i] = Math.max(-1, Math.min(1, x[i])) * 32767
+        at += x.length + gap
+    }
+    const head = new DataView(new ArrayBuffer(44))
+    const word = (offset, s) => [...s].forEach((c, i) => head.setUint8(offset + i, c.charCodeAt(0)))
+    word(0, 'RIFF'); word(8, 'WAVEfmt '); word(36, 'data')
+    for (const [offset, x] of [[4, 36 + samples.byteLength], [16, 16], [24, rate], [28, rate * 2], [40, samples.byteLength]]) head.setUint32(offset, x, true)
+    for (const [offset, x] of [[20, 1], [22, 1], [32, 2], [34, 16]]) head.setUint16(offset, x, true)
+    return new Blob([head, samples], { type: 'audio/wav' })
+}
+
 export const audioFile = (blob, name) =>
-    new File([blob], name + (blob.type.includes('mp4') ? '.m4a' : '.weba'), { type: blob.type })
+    new File([blob], name + ({ 'audio/mp4': '.m4a', 'audio/wav': '.wav' }[blob.type] ?? '.weba'), { type: blob.type })
