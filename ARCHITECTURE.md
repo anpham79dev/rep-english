@@ -127,11 +127,13 @@ openExamSetup ─► startExam ─► mergeBlocks ─► openExam ─► submitE
                   cũ vào past
 ```
 
-- Đề 200 câu chia thành 8 phần (`BLOCKS`). Phòng thi luôn chạy trên một khối, kể cả khi làm nhiều phần hay cả đề. Kết quả vẫn lưu theo từng phần trong `done`.
+- Đề 200 câu chia thành 8 phần (`BLOCKS`). Đề có `format: 'toeic-lr'` và đề mô phỏng `gym-mock-*` thì chia theo 7 Part (`MOCK_PARTS`), cộng lại đúng 120 phút. Phòng thi luôn chạy trên một khối, kể cả khi làm nhiều phần hay cả đề. Kết quả vẫn lưu theo từng phần trong `done`.
 - **Luyện tập:** nghe lại được, lưu được từ, thoát ra thì lần sau làm tiếp.
-- **Thi thật:** cả đề, mỗi đoạn nghe phát một lần, hết giờ tự nộp.
+- **Thi thử:** cả đề, mỗi đoạn nghe phát một lần, hết giờ tự nộp.
 - **Làm lại câu sai** (`retry`) chỉ để luyện, không ghi vào kết quả.
 - **Tô và ghi chú:** `marks` giữ vị trí chữ trong phần tử có `data-mark`. `marks.js` vẽ bằng CSS Highlight, không chèn thẻ mới vào nội dung Svelte đang giữ. Trình duyệt không hỗ trợ thì chữ không có màu, ghi chú vẫn lưu.
+- Ảnh nằm ngay trong đề dạng `data:` (`script[].photo`, `items[].photo`). Lời giải ở `explanation`.
+- `level` (Cơ bản, Trung bình, Nâng cao) ước tính từ số từ của bài đọc và lời thoại, dùng để lọc danh sách.
 - Đề không có file nghe thì `voice.readScript()` đọc lời thoại, mỗi vai một giọng.
 
 ### 5.4. Nói và viết TOEIC
@@ -160,7 +162,7 @@ Câu mới hẹn vào hôm sau. Bật ra được thì hẹn xa dần 1, 3, 7, 1
 | Đường dẫn | Chạy | Kết quả |
 | --- | --- | --- |
 | `/api/crawl` | Các bước `1-download` đến `7-export` | Câu ngữ pháp, ghi vào `public/content/questions/` |
-| `/api/exams` | `exams.mjs` | Đề nghe đọc, trả thẳng cho trình duyệt |
+| `/api/exams` | `exams.mjs`, `full-tests.mjs` (đề mô phỏng), `papers.mjs` (990English) | Đề nghe đọc, trả thẳng cho trình duyệt |
 | `/api/tasks` | `tasks.mjs` | Đề mẫu nói và viết của ETS, trả thẳng cho trình duyệt |
 
 **Hai loại nguồn, hai cách xử lý:**
@@ -168,7 +170,7 @@ Câu mới hẹn vào hôm sau. Bật ra được thì hẹn xa dần 1, 3, 7, 1
 - VOA và Tatoeba cho đăng lại, nên câu ngữ pháp nằm trong repo.
 - Đề luyện thi có bản quyền, nên chỉ nằm trong IndexedDB và `tools/crawler/raw/` (git bỏ qua). Không ghi vào `public/`, git hay bản đưa lên mạng.
 
-`npm run exams:sync` ghi đề nghe đọc đã cào ra `raw/exams.json`. Có file này thì `npm run dev` tự nạp đề lúc mở web (`loadPersonalExams()`). `npm run build:personal` đóng gói luôn đề vào `dist/`, nên **chỉ dùng trên máy mình, không đưa lên mạng**.
+`npm run exams:sync` ghi đề nghe đọc đã cào ra `raw/exams.json`. Có file này thì `npm run dev` tự nạp đề lúc mở web (`loadPersonalExams()`). File được tải riêng qua URL, không nằm trong mã JS. `npm run build:personal` đóng gói luôn đề vào `dist/`, nên **chỉ dùng trên máy mình, không đưa lên mạng**.
 
 ## 7. Build và chạy ngoại tuyến
 

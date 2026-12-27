@@ -84,6 +84,8 @@ Làm việc nào trước cũng được. Phần đề chưa làm không mất, 
 | Part 3, nửa sau | 50 đến 70 | 11 | Part 7, bài đơn | 147 đến 175 | 29 |
 | Part 4 | 71 đến 100 | 15 | Part 7, bài đôi và ba | 176 đến 200 | 25 |
 
+Đề 200 câu cào về thì chia theo đúng 7 Part, cả đề 120 phút.
+
 **Lấy đề từ đâu**
 
 | Nguồn | Có gì | Cách lấy |
@@ -92,13 +94,15 @@ Làm việc nào trước cũng được. Phần đề chưa làm không mất, 
 | [Đề mẫu chính thức của ETS](https://www.ets.org/toeic/test-takers/listening-reading/prepare/sample-test.html) | 60 câu đủ 7 Part, có đáp án và lời thoại, không có file nghe | Nút Cào đề. Web đọc lời thoại bằng giọng Mỹ, Anh, Úc, Canada của trình duyệt |
 | [Learn English Feel Good](https://www.learnenglishfeelgood.com/exam-prep/toeic-practice.html) | 28 câu Part 5, 6, 7, có giải thích | Nút Cào đề |
 | [ESL Lounge](https://www.esl-lounge.com) | 14 bộ, 612 câu Part 2 đến Part 7, có lời thoại, không có file nghe | Nút Cào đề |
+| Đề mô phỏng | 2 đề 200 câu, ghép từ ESL Lounge và bài đọc tự soạn | Nút Cào đề |
+| [990English](https://990english.com) | 32 đề 200 câu, có ảnh và lời thoại, không có file nghe. Điều khoản của web cấm máy tự tải | Nút Cào đề |
 
 - **Cần khoảng 10 đề ETS** cho 12 tuần, tức là một cuốn sách 10 đề.
 - **Đề chỉ nằm trong trình duyệt trên máy,** không đưa vào repo và không lên Vercel, vì các nguồn này không cho đăng lại.
 - **Nút Cào đề chỉ có khi chạy `npm run dev`.** Muốn làm đề trên điện thoại thì mở bản sao từ máy tính, rồi thêm lại file nghe và PDF, vì bản sao không kèm file.
 - **Không cào:** 7ESL cấm lấy bài sang chỗ khác, Practice Test Geeks chặn máy tự tải, estudyme cấm máy đọc phần đề, các trang đăng lậu sách ETS thì vi phạm bản quyền.
 
-**Hai cách làm:** Luyện tập thì chọn phần, được nghe lại, tô chữ, ghi chú và lưu từ. Thi thật thì làm cả đề một mạch, nghe một lần, hết giờ tự nộp. Nộp xong làm lại riêng các câu sai, lần làm lại không tính vào kết quả.
+**Hai cách làm:** Luyện tập thì chọn phần, được nghe lại, tô chữ, ghi chú và lưu từ. Thi thử thì làm cả đề một mạch, nghe một lần, hết giờ tự nộp. Nộp xong làm lại riêng các câu sai, lần làm lại không tính vào kết quả.
 
 **Chép chính tả:** nghe từng câu trong lời thoại của đề hoặc bài mẫu, gõ lại, web chỉ ra từ nghe sót.
 
@@ -513,7 +517,7 @@ Từ 4/1 web tự hiện buổi của từng ngày. Bảng đầy đủ kèm lin
 - [x] Màn Hôm nay, 15 đề, ngữ pháp, câu đã lưu, ghi âm, gửi Gemini, sao lưu, tour hướng dẫn.
 - [x] Màn Thống kê và nút cào câu ngữ pháp.
 - [x] Màn Luyện đề: thêm đề ETS, cào đề, bấm giờ, chấm điểm, làm lại. Màn Hôm nay có bốn thẻ Nghe, Đọc, Nói, Viết.
-- [x] Chọn phần và giới hạn giờ, thi thật cả đề, đặt cờ, tô chữ, ghi chú, lưu từ, làm lại câu sai, chép chính tả.
+- [x] Chọn phần và giới hạn giờ, thi thử cả đề, đặt cờ, tô chữ, ghi chú, lưu từ, làm lại câu sai, chép chính tả.
 - [x] Bài nói và viết theo dạng TOEIC, 3 bộ mỗi loại, Gemini chấm điểm.
 - [ ] Thêm đề ETS vào web. CN 3/1 làm đề đầu vào 200 câu.
 - [ ] Học thử một ngày đủ bốn việc trên điện thoại.
