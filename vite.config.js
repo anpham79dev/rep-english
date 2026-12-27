@@ -36,6 +36,10 @@ export default defineConfig({
     plugins: [svelte(), serviceWorker(), crawler()],
     build: { assetsDir: 'build' },
     // Giữ cổng 3000 vì dữ liệu IndexedDB gắn với địa chỉ. Chỉ mở trên máy này, không mở ra mạng LAN.
-    server: { host: 'localhost', port: 3000, strictPort: true },
+    server: {
+        host: 'localhost', port: 3000, strictPort: true,
+        // Caching each source page during a crawl should not reload the exam in progress.
+        watch: { ignored: ['**/tools/crawler/raw/exam-*.html'] },
+    },
     preview: { host: 'localhost', port: 3000, strictPort: true },
 })

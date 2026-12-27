@@ -1,6 +1,8 @@
 // Cào đề luyện thi. Kết quả chỉ trả về cho trình duyệt trên máy này, không ghi vào public/ vì các nguồn này không cho đăng lại.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { load } from 'cheerio'
+import { fullTests } from './full-tests.mjs'
+import { extraPapers } from './papers.mjs'
 import { extractText, getDocumentProxy } from 'unpdf'
 import { resolve } from './shared.mjs'
 
@@ -127,9 +129,11 @@ async function loungeExams() {
             const source = new URL(href, site).href
             const html = (await download(source, `lounge-${part}-${exercise}.html`)).toString('utf8')
             const $ = load(html)
-            const test = sets.get(exercise) ?? { id: `esl-lounge-reading-${exercise}`, name: `ESL Lounge · Bài luyện TOEIC ${exercise}`, catalogVersion: 3, sources: {}, key: {}, items: {}, script: [] }
+            const test = sets.get(exercise) ?? { id: `esl-lounge-reading-${exercise}`, name: `ESL Lounge · Bài luyện TOEIC ${exercise}`, catalogVersion: 4, sources: {}, key: {}, items: {}, script: [] }
             test.sources[part] = source
             const keys = new Map([...html.matchAll(/if\s*\(A(\d+)\.toLowerCase\(\)\s*===?\s*["']([a-d])["']\)/gi)].map((m) => [Number(m[1]) + 1, m[2].toUpperCase()]))
+            const explanations = new Map([...html.matchAll(/Question (\d+)<\/span>.*?Actual Answer was: Option ([A-D])\. (.*?)<\/span>/g)]
+                .filter((m) => keys.get(+m[1]) === m[2]).map((m) => [+m[1], load(m[3]).text()]))
             if (part === 2) {
                 test.script = []
                 for (const box of $('.toeic-transcript-box')) {
@@ -141,7 +145,7 @@ async function loungeExams() {
                     if (!prompt || choices.length !== 3 || !keys.has(i)) throw new Error(`Lời thoại không khớp ở ${source}`)
                     const n = 6 + i
                     const lines = [{ voice: 'W-Am', text: prompt }, ...choices.map((c, j) => ({ voice: 'M-Am', text: 'ABC'[j] + '. ' + c.trim() }))]
-                    test.script.push({ from: n, to: n, lines })
+                    test.script.push({ from: n, to: n, lines, explanation: explanations.get(i) })
                     test.key[n] = keys.get(i)
                 }
                 if (!test.script.length || test.script.length !== keys.size) throw new Error(`Thiếu lời thoại ở ${source}`)
@@ -173,7 +177,7 @@ async function loungeExams() {
                 const text = first.prev('p').text().trim().replace(/^\d+\.\s*/, '')
                 const options = inputs.map((_, el) => $(el).closest('p').text().trim()).get()
                 if (!text || inputs.map((_, el) => $(el).val()).get().join('') !== 'ABCD' || options.some((s) => !s) || !keys.has(i) || test.items[n]) throw new Error(`Câu lỗi ${i} ở ${source}`)
-                const item = { text, options }
+                const item = { text, options, explanation: explanations.get(i) }
                 if (part < 5 && /graphic/i.test(text)) {
                     const table = first.prevUntil('hr').filter('table').first()
                     if (table.length) {
@@ -223,5 +227,7 @@ export async function crawlExams() {
         Object.assign(practice.items, page.items)
         if (page.passage) practice.passages[part] = page.passage
     }
-    return [{ test: ets, pdf: pdf.toString('base64') }, { test: practice }, ...await loungeExams()]
+    const exercises = await loungeExams()
+    const full = await fullTests(exercises.map(({ test }) => test), download)
+    return [{ test: ets, pdf: pdf.toString('base64') }, { test: practice }, ...exercises, ...full, ...await extraPapers()]
 }
