@@ -1,0 +1,236 @@
+{
+    "topics": {
+        "1": {
+            "hints": ["Bạn tên gì, làm nghề gì?", "Bạn sống ở đâu, làm ở công ty nào?", "Bạn thích gì ở công việc này?", "Vì sao bạn học tiếng Anh?"],
+            "starters": ["My name is ...", "I am a ...", "I work at ...", "I like ..."],
+            "passage": "Hi, my name is Linh. I am a graphic designer, and I live in Da Nang. I work at a small company near the beach. There are only six people on my team, and they are very friendly. I design logos and posters for coffee shops. I am not good at coding, but I like working with web developers. In my free time, I ride my bike and take photos of old houses. I study English every evening because some of our customers are from Australia. My speaking is still slow, but I am more confident now.",
+            "questions": [
+                { "question": "Linh thiết kế gì, cho ai?", "answer": "Logo và áp phích cho quán cà phê" },
+                { "question": "Vì sao Linh học tiếng Anh mỗi tối?", "answer": "Vì có khách hàng từ Úc" }
+            ],
+            "words": [
+                { "vi": "Đồng đội của tôi rất thân thiện.", "en": "My teammates are very friendly.", "family": "friend, friendly, friendship" },
+                { "vi": "Tôi thiết kế logo cho quán cà phê.", "en": "I design logos for coffee shops.", "family": "design, designer" },
+                { "vi": "Giờ tôi tự tin hơn.", "en": "I am more confident now.", "family": "confident, confidence" },
+                { "vi": "Khách hàng của chúng tôi ở Úc.", "en": "Our customers are from Australia.", "family": "customer, custom" }
+            ]
+        },
+        "2": {
+            "hints": ["Bạn bắt đầu làm lúc mấy giờ?", "Buổi sáng và buổi chiều bạn làm gì?", "Sếp hoặc đồng nghiệp của bạn làm gì?", "Việc gì bạn không phải làm?"],
+            "starters": ["I usually start work at ...", "In the morning, I ...", "My boss ...", "I don't ..."],
+            "passage": "My sister Hoa is a nurse at a big hospital. She starts work at seven in the morning, so she gets up at half past five. First, she checks the list of patients. Then she gives them their medicine and talks to their families. She doesn't sit down very often. At noon, she eats lunch with two other nurses. They don't talk about work at the table. She finishes at four, but she sometimes stays late. Does she like her job? Yes, she does. It makes her tired, but she feels useful every day.",
+            "questions": [
+                { "question": "Hoa dậy lúc mấy giờ?", "answer": "5 giờ rưỡi sáng" },
+                { "question": "Lúc ăn trưa, các y tá không nói về chuyện gì?", "answer": "Công việc" }
+            ],
+            "words": [
+                { "vi": "Đôi khi cô ấy ở lại muộn.", "en": "She sometimes stays late.", "family": "late, later, lately" },
+                { "vi": "Tôi kiểm tra danh sách trước.", "en": "I check the list first.", "family": "check, checker" },
+                { "vi": "Công việc này làm tôi mệt.", "en": "This job makes me tired.", "family": "tired, tiring" },
+                { "vi": "Tôi thấy mình có ích.", "en": "I feel useful.", "family": "use, useful, user" }
+            ]
+        },
+        "3": {
+            "hints": ["Nơi đó ở đâu, lớn hay nhỏ?", "Gần nhà có những gì?", "Ở đó không có gì?", "Bạn thích và không thích điều gì?"],
+            "starters": ["I live in ...", "There is a ...", "There are many ...", "There aren't any ..."],
+            "passage": "I come from a small town near a river. There is one main street, and there are about twenty shops on it. The river is very quiet in the morning. There is an old bridge, and people often fish from it. There are two schools and a small hospital, but there isn't a cinema. When I want to watch a movie, I take a bus to the city. There are not many jobs in the town, so a lot of young people move away. I moved too, but I go back every month. The air is clean, and the food is cheap.",
+            "questions": [
+                { "question": "Thị trấn đó không có gì?", "answer": "Rạp chiếu phim" },
+                { "question": "Vì sao nhiều người trẻ chuyển đi?", "answer": "Vì ở đó không có nhiều việc làm" }
+            ],
+            "words": [
+                { "vi": "Con phố này rất yên tĩnh.", "en": "This street is very quiet.", "family": "quiet, quietly" },
+                { "vi": "Nhiều người trẻ chuyển đi.", "en": "Many young people move away.", "family": "move, movement" },
+                { "vi": "Không khí ở đây sạch.", "en": "The air here is clean.", "family": "clean, cleaner" },
+                { "vi": "Đồ ăn ở đây rẻ.", "en": "The food here is cheap.", "family": "cheap, cheaply" }
+            ]
+        },
+        "4": {
+            "hints": ["Sáng thứ Bảy bạn thường làm gì?", "Bạn thích làm gì, với ai?", "Việc gì bạn cần làm mà không thích?", "Cuối tuần này bạn muốn làm gì?"],
+            "starters": ["On Saturday, I usually ...", "I enjoy ...", "I need to ...", "This weekend, I want to ..."],
+            "passage": "I work hard from Monday to Friday, so I want to relax at the weekend. On Saturday morning, I enjoy cooking a big breakfast for my family. After that, I need to do the laundry, and I don't like it. In the afternoon, I meet my friends at a badminton court. We finish playing at five and decide to eat something together. On Sunday, I avoid using my phone. I prefer to read or walk in the park. In the evening, I need to prepare my bag for Monday. I always hope to sleep early, but I usually keep watching videos until midnight.",
+            "questions": [
+                { "question": "Chiều thứ Bảy người này làm gì?", "answer": "Chơi cầu lông với bạn" },
+                { "question": "Chủ Nhật người này tránh dùng gì?", "answer": "Điện thoại" }
+            ],
+            "words": [
+                { "vi": "Cuối tuần tôi muốn thư giãn.", "en": "I want to relax at the weekend.", "family": "relax, relaxing, relaxed" },
+                { "vi": "Chủ Nhật tôi tránh dùng điện thoại.", "en": "I avoid using my phone on Sunday.", "family": "avoid, avoidable" },
+                { "vi": "Tôi cần chuẩn bị cho thứ Hai.", "en": "I need to prepare for Monday.", "family": "prepare, preparation" },
+                { "vi": "Chúng tôi quyết định ăn cùng nhau.", "en": "We decided to eat together.", "family": "decide, decision" }
+            ]
+        },
+        "5": {
+            "hints": ["Cuộc thi diễn ra khi nào, ở đâu?", "Đội bạn có mấy người, bạn làm phần nào?", "Đội bạn đã làm ra cái gì?", "Lúc biết kết quả bạn thấy thế nào?"],
+            "starters": ["In 2023, my team ...", "We made ...", "I was in charge of ...", "When we won, I ..."],
+            "passage": "Last year, I joined a cooking competition with my cousin. We were very nervous because we had only one hour. We made fish soup and a fruit salad. I cut the vegetables, and my cousin cooked the fish. After thirty minutes, I dropped a bowl on the floor. Everyone looked at us, but we didn't stop. We cleaned the floor quickly and finished on time. The judges tasted our soup and smiled. We didn't win first prize, but we got third prize and some money. That night, we bought dinner for the whole family. It was a wonderful day.",
+            "questions": [
+                { "question": "Sau 30 phút, chuyện gì xảy ra?", "answer": "Người kể làm rơi một cái bát" },
+                { "question": "Họ được giải mấy?", "answer": "Giải ba" }
+            ],
+            "words": [
+                { "vi": "Trước cuộc thi tôi rất hồi hộp.", "en": "I was nervous before the competition.", "family": "compete, competition, competitor" },
+                { "vi": "Chúng tôi làm xong đúng giờ.", "en": "We finished on time.", "family": "finish, finished" },
+                { "vi": "Tôi làm rơi điện thoại.", "en": "I dropped my phone.", "family": "drop, dropped" },
+                { "vi": "Đó là một ngày tuyệt vời.", "en": "It was a wonderful day.", "family": "wonder, wonderful" }
+            ]
+        },
+        "6": {
+            "hints": ["Bạn đi đâu, khi nào, với ai?", "Bạn đi bằng gì, ở đâu?", "Có chuyện gì không như ý?", "Bạn nhớ nhất điều gì?"],
+            "starters": ["In ..., I went to ...", "We stayed at ...", "We didn't ...", "The best part was ..."],
+            "passage": "In December, I went to Da Lat with two friends. We left on Friday night and arrived at five in the morning. It was very cold, and I didn't bring a warm jacket. We didn't book a hotel, so we waited in a coffee shop until eight. On Saturday, we rented motorbikes and visited a small farm. We didn't see many tourists there. In the afternoon, it rained, and we got lost for an hour. Did we get angry? No, we didn't. We laughed a lot and ate hot noodles by the road. We came home on Sunday evening. I didn't sleep much, but I want to go again.",
+            "questions": [
+                { "question": "Vì sao họ phải đợi trong quán cà phê?", "answer": "Vì không đặt khách sạn trước" },
+                { "question": "Chiều thứ Bảy có chuyện gì?", "answer": "Trời mưa và họ bị lạc một tiếng" }
+            ],
+            "words": [
+                { "vi": "Chúng tôi đến lúc năm giờ sáng.", "en": "We arrived at five in the morning.", "family": "arrive, arrival" },
+                { "vi": "Chúng tôi thuê hai xe máy.", "en": "We rented two motorbikes.", "family": "rent, rental" },
+                { "vi": "Chúng tôi bị lạc một tiếng.", "en": "We got lost for an hour.", "family": "lose, lost, loss" },
+                { "vi": "Tôi không đặt khách sạn.", "en": "I didn't book a hotel.", "family": "book, booking" }
+            ]
+        },
+        "7": {
+            "hints": ["Lúc đó bạn đang làm gì thì lỗi xảy ra?", "Lỗi trông như thế nào?", "Bạn đã tìm nguyên nhân ra sao?", "Bạn sửa bằng cách nào, rút ra điều gì?"],
+            "starters": ["I was ... when ...", "The problem was ...", "I checked ...", "Finally, I ..."],
+            "passage": "Last month, I was having dinner when my manager called me. Customers were trying to pay, but the payment page was not loading. I opened my laptop and read the logs. While I was looking at them, I noticed a strange error. The server was sending every request twice. At first, I thought the network was slow, but I was wrong. I was testing a small change when the error disappeared. A button was missing one line of code. I fixed it, and my teammate reviewed it. We were still talking when the first payment arrived. After that night, I always test buttons with a double click.",
+            "questions": [
+                { "question": "Người kể đang làm gì thì quản lý gọi?", "answer": "Đang ăn tối" },
+                { "question": "Máy chủ gửi mỗi request mấy lần?", "answer": "Hai lần" }
+            ],
+            "words": [
+                { "vi": "Tôi nhận thấy một lỗi lạ.", "en": "I noticed a strange error.", "family": "notice, noticeable" },
+                { "vi": "Lỗi đó đã biến mất.", "en": "The error disappeared.", "family": "appear, disappear, appearance" },
+                { "vi": "Đồng đội tôi đã xem lại code.", "en": "My teammate reviewed the code.", "family": "review, reviewer" },
+                { "vi": "Trang thanh toán không tải được.", "en": "The payment page was not loading.", "family": "pay, payment" }
+            ]
+        },
+        "8": {
+            "hints": ["Hiện bạn đang làm phần nào?", "Phần nào đã xong?", "Bạn đang kẹt ở đâu, vì sao?", "Sắp tới bạn sẽ làm gì, cần ai giúp?"],
+            "starters": ["I am working on ...", "I am stuck on ...", "I will ...", "I am going to ask ..."],
+            "passage": "Good morning, everyone. This week I am working on the search page. The basic search is ready, and I am testing it on mobile now. I am also writing a short guide for the support team. One part is taking longer than I expected. The results are loading slowly, and I am still looking for the reason. This afternoon, I am going to meet Nam, because he knows the database well. I think we will find the problem today. If not, I will tell you tomorrow morning. Next week, I am going to start the filter part. I will need a new design for it, so I will send Mai a message after this meeting.",
+            "questions": [
+                { "question": "Phần nào đang mất nhiều thời gian hơn dự kiến?", "answer": "Kết quả tìm kiếm tải chậm" },
+                { "question": "Vì sao người này sẽ gặp Nam?", "answer": "Vì Nam rành về database" }
+            ],
+            "words": [
+                { "vi": "Phần này lâu hơn tôi dự kiến.", "en": "This part is taking longer than I expected.", "family": "expect, expectation" },
+                { "vi": "Tôi vẫn đang tìm nguyên nhân.", "en": "I am still looking for the reason.", "family": "reason, reasonable" },
+                { "vi": "Tôi đang viết một hướng dẫn ngắn.", "en": "I am writing a short guide.", "family": "guide, guidance" },
+                { "vi": "Kết quả đang tải chậm.", "en": "The results are loading slowly.", "family": "slow, slowly" }
+            ]
+        },
+        "9": {
+            "hints": ["Bạn giỏi việc gì? Kể một ví dụ.", "Người khác hay nhờ bạn việc gì?", "Bạn yếu ở điểm nào?", "Bạn đang làm gì để khá hơn?"],
+            "starters": ["I am good at ...", "I can ...", "I am not good at ...", "I should ..."],
+            "passage": "I am a teacher, and I am good at explaining difficult ideas. I can use simple pictures and stories, so my students understand quickly. I am also good at listening. My weak point is time. I can't say no, so I have too much work every week. My friend says I should write a list each morning and choose three important things. I have to finish them before I check my email. Another weakness is speaking to large groups. I get nervous, and I speak too fast. I should practice more, and I have to breathe slowly. I can't change everything in one month, but I can improve one habit at a time.",
+            "questions": [
+                { "question": "Điểm yếu đầu tiên của người này là gì?", "answer": "Quản lý thời gian, vì không biết từ chối" },
+                { "question": "Mỗi sáng người này nên làm gì?", "answer": "Viết danh sách và chọn ba việc quan trọng" }
+            ],
+            "words": [
+                { "vi": "Tôi giỏi giải thích ý khó.", "en": "I am good at explaining difficult ideas.", "family": "explain, explanation" },
+                { "vi": "Điểm yếu của tôi là thời gian.", "en": "My weakness is time.", "family": "weak, weakness" },
+                { "vi": "Tôi có thể cải thiện từng thói quen.", "en": "I can improve one habit at a time.", "family": "improve, improvement" },
+                { "vi": "Tôi nên luyện tập nhiều hơn.", "en": "I should practice more.", "family": "practice, practical" }
+            ]
+        },
+        "10": {
+            "hints": ["Bạn biết đến nghề này khi nào?", "Vì sao chọn web mà không chọn việc khác?", "Lúc đầu bạn học thế nào?", "Bây giờ bạn còn thích không, vì sao?"],
+            "starters": ["I chose ... because ...", "..., so I started ...", "I learned ... to ...", "I still like it because ..."],
+            "passage": "I became a chef because I loved my grandmother's kitchen. She cooked for ten people every Sunday, so I always had a job to do. After high school, my parents wanted me to study business. I tried it for one year, but I was bored, so I left. I moved to Hue to learn from a famous cook. The first months were hard because I only washed dishes. I stayed because I wanted to understand every step. Now I work in a small restaurant. I get up early to buy fresh fish. I still love this job because people smile when they eat. I am saving money to open my own place.",
+            "questions": [
+                { "question": "Vì sao người này bỏ ngành kinh doanh?", "answer": "Vì thấy chán" },
+                { "question": "Người này đang để dành tiền để làm gì?", "answer": "Mở quán riêng" }
+            ],
+            "words": [
+                { "vi": "Tôi bỏ vì tôi thấy chán.", "en": "I left because I was bored.", "family": "bored, boring" },
+                { "vi": "Tôi muốn hiểu từng bước.", "en": "I want to understand every step.", "family": "understand, understanding" },
+                { "vi": "Tôi để dành tiền để mở quán.", "en": "I am saving money to open a restaurant.", "family": "save, savings" },
+                { "vi": "Tôi dậy sớm để mua cá tươi.", "en": "I get up early to buy fresh fish.", "family": "fresh, freshly" }
+            ]
+        },
+        "11": {
+            "hints": ["Dự án đó là gì, để làm gì?", "Bạn đã làm được bao lâu rồi?", "Phần nào đã xong, phần nào chưa?", "Bạn học được gì từ nó?"],
+            "starters": ["I have built ...", "I have worked on it for ...", "I haven't ... yet", "I have learned ..."],
+            "passage": "I have worked on a small garden for two years. It is on the roof of my building. I have grown tomatoes, chili and five kinds of herbs. My neighbors have helped me since the beginning, and we have become good friends. Last summer, strong wind broke some of the pots, so I built a low wall. I haven't had any problems since then. I have made a simple water system from old bottles, but I haven't finished it yet. I have also written notes about every plant. I have learned one important thing: small daily work is better than one big day. I have never bought herbs from the market again.",
+            "questions": [
+                { "question": "Khu vườn nằm ở đâu?", "answer": "Trên mái toà nhà" },
+                { "question": "Phần nào vẫn chưa làm xong?", "answer": "Hệ thống tưới nước từ chai cũ" }
+            ],
+            "words": [
+                { "vi": "Hàng xóm đã giúp tôi từ đầu.", "en": "My neighbors have helped me since the beginning.", "family": "begin, beginning, beginner" },
+                { "vi": "Tôi vẫn chưa làm xong.", "en": "I haven't finished it yet.", "family": "finish, unfinished" },
+                { "vi": "Tôi đã làm một hệ thống đơn giản.", "en": "I have made a simple system.", "family": "simple, simply, simplify" },
+                { "vi": "Làm việc mỗi ngày tốt hơn.", "en": "Daily work is better.", "family": "day, daily" }
+            ]
+        },
+        "12": {
+            "hints": ["Bạn dùng AI vào những việc gì?", "Việc gì nhanh hơn hoặc dễ hơn trước?", "Việc gì AI làm chưa tốt bằng bạn?", "Bạn kiểm tra code của AI thế nào?"],
+            "starters": ["I use AI to ...", "It is faster than ...", "The hardest part is ...", "It is better to ..."],
+            "passage": "I am a translator, and I have used AI for a year. My work is faster than before, but it is not always easier. For simple emails, AI is the quickest tool I have. For stories, a person is still better than a machine. AI sentences are longer and less natural than mine. The most difficult part is checking. A small mistake in a contract is worse than a slow translation, so I read every line twice. I think AI is most useful at the start, when the page is empty. It gives me a first idea. Then I make the text shorter and clearer. The best result comes when we work together.",
+            "questions": [
+                { "question": "Phần khó nhất khi dùng AI là gì?", "answer": "Kiểm tra lại" },
+                { "question": "Người này thấy AI có ích nhất lúc nào?", "answer": "Lúc bắt đầu, khi trang còn trống" }
+            ],
+            "words": [
+                { "vi": "Câu này nghe tự nhiên hơn.", "en": "This sentence is more natural.", "family": "nature, natural, naturally" },
+                { "vi": "Phần khó nhất là kiểm tra.", "en": "The most difficult part is checking.", "family": "difficult, difficulty" },
+                { "vi": "Hãy viết ngắn và rõ hơn.", "en": "Make it shorter and clearer.", "family": "clear, clearly" },
+                { "vi": "Bản dịch này tốt hơn.", "en": "This translation is better.", "family": "translate, translation, translator" }
+            ]
+        },
+        "13": {
+            "hints": ["Đó là phim, game hay sách gì, về chuyện gì?", "Nhân vật chính là người như thế nào?", "Bạn thích nhất đoạn nào?", "Bạn sẽ giới thiệu cho ai?"],
+            "starters": ["It is a ... that ...", "The main character is a person who ...", "I like the part that ...", "It is good for people who ..."],
+            "passage": "My favorite movie is about a boy who lives in a train station. He has a small robot that his father repaired. The robot needs a key that nobody can find. One day, he meets a girl who loves books. She wears a key that fits the robot. Together, they discover a secret about an old man who sells toys. I like movies that don't need a lot of action. The scene that I remember best is quiet. The boy looks at the city at night and says every person has a purpose. It is a good film for people who feel alone. I have watched it four times.",
+            "questions": [
+                { "question": "Cậu bé sống ở đâu?", "answer": "Trong một nhà ga" },
+                { "question": "Ai có chiếc chìa khoá?", "answer": "Cô bé thích đọc sách" }
+            ],
+            "words": [
+                { "vi": "Họ phát hiện ra một bí mật.", "en": "They discover a secret.", "family": "discover, discovery" },
+                { "vi": "Tôi thích phim có ít hành động.", "en": "I like movies that have little action.", "family": "act, action, active, actor" },
+                { "vi": "Cha cậu đã sửa con robot.", "en": "His father repaired the robot.", "family": "repair, repairable" },
+                { "vi": "Ai cũng có một mục đích.", "en": "Everyone has a purpose.", "family": "purpose, purposely" }
+            ]
+        },
+        "14": {
+            "hints": ["Vue là gì, dùng để làm gì?", "Khi dữ liệu đổi thì chuyện gì xảy ra?", "Component là gì? Cho một ví dụ.", "Người mới nên bắt đầu từ đâu?"],
+            "starters": ["Vue is a tool that ...", "If the data changes, ...", "If you know ..., you will ...", "If you are new, ..."],
+            "passage": "Many friends ask me how to ride a motorbike. It is easy if you learn step by step. First, sit on the bike and check the mirrors. If you can't see behind you, move them. If you turn the handle slowly, the bike moves slowly. If you turn it fast, it jumps, and you will be scared. If you want to stop, use both brakes gently. Don't look at the ground. If you look down, you will lose your balance. Practice in an empty place first. If you practice twenty minutes a day, you will feel comfortable after one week. If it rains, wait. A wet road is dangerous for beginners.",
+            "questions": [
+                { "question": "Nếu nhìn xuống đất thì sao?", "answer": "Sẽ mất thăng bằng" },
+                { "question": "Nên tập ở đâu trước?", "answer": "Ở nơi vắng" }
+            ],
+            "words": [
+                { "vi": "Nếu nhìn xuống, bạn sẽ mất thăng bằng.", "en": "If you look down, you will lose your balance.", "family": "balance, balanced" },
+                { "vi": "Bạn sẽ thấy thoải mái sau một tuần.", "en": "You will feel comfortable after one week.", "family": "comfort, comfortable, comfortably" },
+                { "vi": "Đường ướt thì nguy hiểm.", "en": "A wet road is dangerous.", "family": "danger, dangerous" },
+                { "vi": "Hãy học từng bước một.", "en": "Learn it step by step.", "family": "learn, learner" }
+            ]
+        },
+        "15": {
+            "hints": ["Người dùng bấm nút thì chuyện gì xảy ra trước?", "Request được gửi đi đâu, ai kiểm tra nó?", "Dữ liệu được lưu hoặc lấy ra ở đâu?", "Kết quả được trả về thế nào?"],
+            "starters": ["First, the request is sent to ...", "Then it is checked by ...", "The data is stored in ...", "Finally, the result is returned ..."],
+            "passage": "Do you know how a letter gets to your house? First, it is put in a mailbox. The box is opened every afternoon, and all the letters are taken to the post office. There, they are sorted by city. The address is read by a machine, but bad handwriting is checked by a person. Then the letters are put in large bags and sent by truck. At night, they are carried to another city. In the morning, each letter is given to a mail carrier. Finally, it is delivered to your door. If the address is wrong, the letter is returned to the sender. The whole trip is finished in about two days.",
+            "questions": [
+                { "question": "Địa chỉ được đọc bằng gì?", "answer": "Bằng máy, chữ xấu thì có người kiểm tra" },
+                { "question": "Nếu sai địa chỉ thì sao?", "answer": "Thư được trả về người gửi" }
+            ],
+            "words": [
+                { "vi": "Thư được giao đến tận cửa.", "en": "The letter is delivered to your door.", "family": "deliver, delivery" },
+                { "vi": "Địa chỉ được máy đọc.", "en": "The address is read by a machine.", "family": "read, reader, readable" },
+                { "vi": "Kết quả được trả về người gửi.", "en": "The result is returned to the sender.", "family": "send, sender" },
+                { "vi": "Chúng được phân loại theo thành phố.", "en": "They are sorted by city.", "family": "sort, sorted" }
+            ]
+        }
+    },
+    "spareHints": {
+        "Một lần trễ hạn hoặc hiểu sai yêu cầu": ["Đó là việc gì, khi nào?", "Vì sao trễ hoặc hiểu sai?", "Bạn đã nói với mọi người thế nào?", "Lần sau bạn làm khác đi ra sao?"],
+        "Muốn làm gì trong 2 năm tới": ["Bây giờ bạn đang ở đâu trong công việc?", "Bạn muốn học thêm gì?", "Hai năm nữa bạn muốn làm việc gì?", "Bước đầu tiên là gì?"],
+        "Vì sao chọn công nghệ này mà không chọn cái kia": ["Hai công nghệ đó là gì?", "Dự án cần gì?", "Vì sao bạn chọn cái này?", "Cái kia hợp hơn khi nào?"],
+        "Góp ý code cho đồng nghiệp": ["Bạn xem gì đầu tiên?", "Bạn góp ý thế nào cho dễ nghe?", "Kể một lỗi bạn hay gặp.", "Khi hai người không đồng ý thì sao?"],
+        "Một món ăn và cách nấu": ["Đó là món gì, vì sao bạn thích?", "Cần những nguyên liệu gì?", "Nấu theo các bước nào?", "Bạn hay ăn món đó với ai?"]
+    }
+}

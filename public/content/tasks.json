@@ -1,0 +1,329 @@
+[
+  {
+    "id": "speaking-1",
+    "kind": "speaking",
+    "name": "Bộ nói 1",
+    "items": {
+      "1": {
+        "text": "Good morning, and welcome to Green Hill Market. Today only, all fresh fruit, vegetables and bread are twenty percent off. If you need help finding something, please speak to anyone in a green shirt. Our café on the second floor is open until six o'clock. Thank you for shopping with us, and have a great day!"
+      },
+      "2": {
+        "text": "You have reached the office of Doctor Karen Miller. We are closed right now. Our opening hours are Monday to Friday, from eight thirty in the morning to five in the afternoon. To make an appointment, please leave your name, your phone number and the best time to call you. If this is an emergency, hang up and call the city hospital."
+      },
+      "3": {
+        "image": "barista.jpg",
+        "scene": "a smiling man in a brown shirt making coffee at a red coffee machine, with white cups on top of it"
+      },
+      "4": {
+        "image": "fruitstall.jpg",
+        "scene": "a fruit seller standing behind colourful piles of apples, oranges and grapes"
+      },
+      "5": {
+        "intro": "Imagine that a travel magazine is doing a survey in your area. You have agreed to answer some questions about weekend trips.",
+        "text": "How often do you go on a weekend trip, and who do you go with?"
+      },
+      "6": {
+        "intro": "Imagine that a travel magazine is doing a survey in your area. You have agreed to answer some questions about weekend trips.",
+        "text": "What is the best way to travel around your area, and why?"
+      },
+      "7": {
+        "intro": "Imagine that a travel magazine is doing a survey in your area. You have agreed to answer some questions about weekend trips.",
+        "text": "Describe a place near your home that visitors should see on the weekend."
+      },
+      "8": {
+        "info": "Riverside Community Center\nSaturday Classes, March 14\n\n9:00 a.m.  Yoga for Beginners, Room 2, Anna Lopez, $8\n10:30 a.m.  Cooking with Rice, Kitchen, Tom Baker, $15\n12:00 p.m.  Lunch break\n1:00 p.m.  Phone Photography, Room 5, Mei Chen, $10\n2:30 p.m.  Basic Computer Skills, Room 3, David Reed, free\n\nSign up at the front desk before March 12.",
+        "intro": "Hi, my name is Paul. I saw a poster about your Saturday classes, but I do not have the details with me. Can you help me?",
+        "text": "What time does the first class start, and which room is it in?"
+      },
+      "9": {
+        "info": "Riverside Community Center\nSaturday Classes, March 14\n\n9:00 a.m.  Yoga for Beginners, Room 2, Anna Lopez, $8\n10:30 a.m.  Cooking with Rice, Kitchen, Tom Baker, $15\n12:00 p.m.  Lunch break\n1:00 p.m.  Phone Photography, Room 5, Mei Chen, $10\n2:30 p.m.  Basic Computer Skills, Room 3, David Reed, free\n\nSign up at the front desk before March 12.",
+        "intro": "Hi, my name is Paul. I saw a poster about your Saturday classes, but I do not have the details with me. Can you help me?",
+        "text": "I heard that all the classes are free. Is that right?"
+      },
+      "10": {
+        "info": "Riverside Community Center\nSaturday Classes, March 14\n\n9:00 a.m.  Yoga for Beginners, Room 2, Anna Lopez, $8\n10:30 a.m.  Cooking with Rice, Kitchen, Tom Baker, $15\n12:00 p.m.  Lunch break\n1:00 p.m.  Phone Photography, Room 5, Mei Chen, $10\n2:30 p.m.  Basic Computer Skills, Room 3, David Reed, free\n\nSign up at the front desk before March 12.",
+        "intro": "Hi, my name is Paul. I saw a poster about your Saturday classes, but I do not have the details with me. Can you help me?",
+        "text": "I can only come in the afternoon. Can you tell me about all the classes after lunch?"
+      },
+      "11": {
+        "text": "Do you agree or disagree with the following statement? It is better to work for a small company than for a large company. Give reasons and examples to support your opinion."
+      }
+    }
+  },
+  {
+    "id": "speaking-2",
+    "kind": "speaking",
+    "name": "Bộ nói 2",
+    "items": {
+      "1": {
+        "text": "Attention, passengers. The nine fifteen train to Lakewood will be about twenty minutes late because of heavy rain. It will now leave from platform four, not platform two. Hot drinks, sandwiches and newspapers are available in the waiting room. We are sorry for the delay, and we thank you for your patience."
+      },
+      "2": {
+        "text": "Are you tired of cleaning your house every weekend? Let Bright Home do the work for you! Our team can clean your kitchen, bathroom and living room in less than three hours. We use safe products, and we never charge extra for Sundays. Visit our website this week, and your first cleaning is half price."
+      },
+      "3": {
+        "image": "homeoffice.jpg",
+        "scene": "a woman with curly hair working on a laptop at a wooden table in a kitchen, under a black lamp"
+      },
+      "4": {
+        "image": "cart.jpg",
+        "scene": "two people selling fruit from a green cart under an umbrella on a street, with motorbikes parked behind them"
+      },
+      "5": {
+        "intro": "Imagine that a friend is planning to buy a new phone. You are having a telephone conversation about phones.",
+        "text": "How long have you had your phone, and where did you buy it?"
+      },
+      "6": {
+        "intro": "Imagine that a friend is planning to buy a new phone. You are having a telephone conversation about phones.",
+        "text": "What do you use your phone for the most?"
+      },
+      "7": {
+        "intro": "Imagine that a friend is planning to buy a new phone. You are having a telephone conversation about phones.",
+        "text": "Do you think it is better to buy a phone in a store or online? Why?"
+      },
+      "8": {
+        "info": "Business trip plan for Ms. Laura Kim\n\nTuesday, June 9\n7:45 a.m.  Leave Boston, Flight 208\n11:10 a.m.  Arrive in Chicago, taxi to Lake Hotel\n1:30 p.m.  Meeting with Ross Design, 40 Oak Street\n7:00 p.m.  Dinner with the Ross Design team, Blue Door Restaurant\n\nWednesday, June 10\n9:00 a.m.  Factory tour, North Park\n12:30 p.m.  Lunch with Mr. Grant, factory manager\n4:20 p.m.  Leave Chicago, Flight 315",
+        "intro": "Hello, this is Laura Kim. I am packing for my trip to Chicago, and I left my plan at the office. Could you check a few things for me?",
+        "text": "What time does my flight leave on Tuesday, and what is the flight number?"
+      },
+      "9": {
+        "info": "Business trip plan for Ms. Laura Kim\n\nTuesday, June 9\n7:45 a.m.  Leave Boston, Flight 208\n11:10 a.m.  Arrive in Chicago, taxi to Lake Hotel\n1:30 p.m.  Meeting with Ross Design, 40 Oak Street\n7:00 p.m.  Dinner with the Ross Design team, Blue Door Restaurant\n\nWednesday, June 10\n9:00 a.m.  Factory tour, North Park\n12:30 p.m.  Lunch with Mr. Grant, factory manager\n4:20 p.m.  Leave Chicago, Flight 315",
+        "intro": "Hello, this is Laura Kim. I am packing for my trip to Chicago, and I left my plan at the office. Could you check a few things for me?",
+        "text": "I think I am having dinner alone on Tuesday. Is that correct?"
+      },
+      "10": {
+        "info": "Business trip plan for Ms. Laura Kim\n\nTuesday, June 9\n7:45 a.m.  Leave Boston, Flight 208\n11:10 a.m.  Arrive in Chicago, taxi to Lake Hotel\n1:30 p.m.  Meeting with Ross Design, 40 Oak Street\n7:00 p.m.  Dinner with the Ross Design team, Blue Door Restaurant\n\nWednesday, June 10\n9:00 a.m.  Factory tour, North Park\n12:30 p.m.  Lunch with Mr. Grant, factory manager\n4:20 p.m.  Leave Chicago, Flight 315",
+        "intro": "Hello, this is Laura Kim. I am packing for my trip to Chicago, and I left my plan at the office. Could you check a few things for me?",
+        "text": "Can you tell me everything I have to do on Wednesday before my flight?"
+      },
+      "11": {
+        "text": "Some companies let their employees work from home a few days a week. Do you think this is a good idea? Give reasons and examples to support your opinion."
+      }
+    }
+  },
+  {
+    "id": "speaking-3",
+    "kind": "speaking",
+    "name": "Bộ nói 3",
+    "items": {
+      "1": {
+        "text": "Welcome to the Science Museum. Before we begin our tour, I have a few simple rules. Please do not eat, drink or use a flash inside the building. Our first stop is the space room, where you will see a real piece of the moon. After that, we will visit the ocean room, the robot room and the gift shop."
+      },
+      "2": {
+        "text": "This is Mark Evans with your evening weather report. Tonight will be cool, cloudy and dry. Tomorrow morning, expect strong wind near the coast, so please drive carefully. The rain should stop by Thursday, and we will finally have a warm, sunny weekend. Coming up next, your local sports news."
+      },
+      "3": {
+        "image": "oranges.jpg",
+        "scene": "a man in a dark jacket standing behind a large pile of oranges and green vegetables at a market"
+      },
+      "4": {
+        "image": "seminar.jpg",
+        "scene": "people sitting on chairs in a white room and watching a video on a screen"
+      },
+      "5": {
+        "intro": "Imagine that a company is opening a new restaurant in your town. You have agreed to answer some questions about eating out.",
+        "text": "How often do you eat at a restaurant, and what time do you usually go?"
+      },
+      "6": {
+        "intro": "Imagine that a company is opening a new restaurant in your town. You have agreed to answer some questions about eating out.",
+        "text": "What kind of food would you like a new restaurant to serve?"
+      },
+      "7": {
+        "intro": "Imagine that a company is opening a new restaurant in your town. You have agreed to answer some questions about eating out.",
+        "text": "Which is more important to you when you choose a restaurant, the price or the service? Why?"
+      },
+      "8": {
+        "info": "Job interviews, Friday, April 24\nMeeting Room B\n\n9:00 a.m.  Susan Hall, office assistant, 2 years of experience\n9:45 a.m.  Peter Young, web designer, 5 years of experience\n10:30 a.m.  Maria Santos, web designer, 3 years of experience\n11:15 a.m.  James Lee, sales manager, canceled\n1:00 p.m.  Emily Clark, office assistant, no experience",
+        "intro": "Hi, this is Robert. I am helping with the interviews on Friday, but I cannot open the schedule. Could you answer a few questions?",
+        "text": "Where are the interviews, and what time is the first one?"
+      },
+      "9": {
+        "info": "Job interviews, Friday, April 24\nMeeting Room B\n\n9:00 a.m.  Susan Hall, office assistant, 2 years of experience\n9:45 a.m.  Peter Young, web designer, 5 years of experience\n10:30 a.m.  Maria Santos, web designer, 3 years of experience\n11:15 a.m.  James Lee, sales manager, canceled\n1:00 p.m.  Emily Clark, office assistant, no experience",
+        "intro": "Hi, this is Robert. I am helping with the interviews on Friday, but I cannot open the schedule. Could you answer a few questions?",
+        "text": "I believe we are meeting James Lee at eleven fifteen. Is that still right?"
+      },
+      "10": {
+        "info": "Job interviews, Friday, April 24\nMeeting Room B\n\n9:00 a.m.  Susan Hall, office assistant, 2 years of experience\n9:45 a.m.  Peter Young, web designer, 5 years of experience\n10:30 a.m.  Maria Santos, web designer, 3 years of experience\n11:15 a.m.  James Lee, sales manager, canceled\n1:00 p.m.  Emily Clark, office assistant, no experience",
+        "intro": "Hi, this is Robert. I am helping with the interviews on Friday, but I cannot open the schedule. Could you answer a few questions?",
+        "text": "Can you tell me about all the people who want the web designer job?"
+      },
+      "11": {
+        "text": "What is the best way to learn a new skill for work: taking a class, reading a book, or learning from a coworker? Give reasons and examples to support your opinion."
+      }
+    }
+  },
+  {
+    "id": "writing-1",
+    "kind": "writing",
+    "name": "Bộ viết 1",
+    "items": {
+      "1": {
+        "image": "barista.jpg",
+        "scene": "a smiling man in a brown shirt making coffee at a red coffee machine, with white cups on top of it",
+        "words": [
+          "man",
+          "make"
+        ]
+      },
+      "2": {
+        "image": "oranges.jpg",
+        "scene": "a man in a dark jacket standing behind a large pile of oranges and green vegetables at a market",
+        "words": [
+          "stand",
+          "behind"
+        ]
+      },
+      "3": {
+        "image": "laptop.jpg",
+        "scene": "two hands typing on a laptop on a wooden table, with a cup of coffee on the right",
+        "words": [
+          "type",
+          "while"
+        ]
+      },
+      "4": {
+        "image": "platform.jpg",
+        "scene": "passengers waiting on a long train platform next to empty tracks",
+        "words": [
+          "passengers",
+          "wait"
+        ]
+      },
+      "5": {
+        "image": "boardroom.jpg",
+        "scene": "an empty meeting room with a long black table and red chairs",
+        "words": [
+          "chairs",
+          "around"
+        ]
+      },
+      "6": {
+        "info": "From: Helen Moore, Moore Furniture\nTo: New customers\nSubject: Your new desk\nSent: May 4, 10:15 a.m.\n\nThank you for buying a desk from Moore Furniture. We would like to deliver it to your home next week. Please tell us when you will be at home. If you have any questions about the delivery, I will be happy to answer them.\n\nHelen Moore",
+        "task": "Write a reply to Helen Moore. Give ONE time when you will be at home and ask TWO questions about the delivery."
+      },
+      "7": {
+        "info": "From: Daniel Price, Office Manager\nTo: All staff\nSubject: Our break room\nSent: September 21, 2:30 p.m.\n\nWe have some money to make our break room better. I would like to hear from everyone before we decide what to buy. What is the problem with the room now, and what should we change?\n\nDaniel",
+        "task": "Write a reply to Daniel as a member of staff. Describe ONE problem with the break room and make TWO suggestions."
+      },
+      "8": {
+        "text": "Some people like to work in the same job for many years. Other people like to change jobs often. Which do you think is better? Give reasons and examples to support your opinion."
+      }
+    }
+  },
+  {
+    "id": "writing-2",
+    "kind": "writing",
+    "name": "Bộ viết 2",
+    "items": {
+      "1": {
+        "image": "fruitstall.jpg",
+        "scene": "a fruit seller standing behind colourful piles of apples, oranges and grapes",
+        "words": [
+          "fruit",
+          "sell"
+        ]
+      },
+      "2": {
+        "image": "homeoffice.jpg",
+        "scene": "a woman with curly hair working on a laptop at a wooden table in a kitchen, under a black lamp",
+        "words": [
+          "woman",
+          "at"
+        ]
+      },
+      "3": {
+        "image": "scooters.jpg",
+        "scene": "scooters parked in front of a coffee shop with a black sign",
+        "words": [
+          "park",
+          "in front of"
+        ]
+      },
+      "4": {
+        "image": "seminar.jpg",
+        "scene": "people sitting on chairs in a white room and watching a video on a screen",
+        "words": [
+          "people",
+          "watch"
+        ]
+      },
+      "5": {
+        "image": "cart.jpg",
+        "scene": "two people selling fruit from a green cart under an umbrella on a street, with motorbikes parked behind them",
+        "words": [
+          "umbrella",
+          "under"
+        ]
+      },
+      "6": {
+        "info": "From: City Language School\nTo: Evening students\nSubject: New English classes\nSent: January 8, 9:00 a.m.\n\nWe are planning new evening classes for this spring. We want to choose the best days and topics for our students. Please write to us and tell us what you need. We can also answer your questions.\n\nCity Language School",
+        "task": "Write a reply to the school. Say which TWO evenings are good for you and ask ONE question about the classes."
+      },
+      "7": {
+        "info": "From: Nina Patel\nTo: Project team\nSubject: Friday meeting\nSent: March 2, 4:45 p.m.\n\nI know our meeting is on Friday at 9:00, but I have not received your report yet. Is there a problem? Please let me know what happened and when I can read it.\n\nNina",
+        "task": "Write a reply to Nina. Explain ONE reason why the report is late, say when you will send it, and ask for ONE thing you need."
+      },
+      "8": {
+        "text": "Do you agree or disagree with the following statement? People should not use their phones during meetings at work. Give reasons and examples to support your opinion."
+      }
+    }
+  },
+  {
+    "id": "writing-3",
+    "kind": "writing",
+    "name": "Bộ viết 3",
+    "items": {
+      "1": {
+        "image": "platform.jpg",
+        "scene": "passengers waiting on a long train platform next to empty tracks",
+        "words": [
+          "train",
+          "because"
+        ]
+      },
+      "2": {
+        "image": "barista.jpg",
+        "scene": "a smiling man in a brown shirt making coffee at a red coffee machine, with white cups on top of it",
+        "words": [
+          "coffee",
+          "for"
+        ]
+      },
+      "3": {
+        "image": "cart.jpg",
+        "scene": "two people selling fruit from a green cart under an umbrella on a street, with motorbikes parked behind them",
+        "words": [
+          "sell",
+          "street"
+        ]
+      },
+      "4": {
+        "image": "laptop.jpg",
+        "scene": "two hands typing on a laptop on a wooden table, with a cup of coffee on the right",
+        "words": [
+          "cup",
+          "next to"
+        ]
+      },
+      "5": {
+        "image": "boardroom.jpg",
+        "scene": "an empty meeting room with a long black table and red chairs",
+        "words": [
+          "empty",
+          "before"
+        ]
+      },
+      "6": {
+        "info": "From: Sunny Beach Hotel\nTo: Our guests\nSubject: How was your stay?\nSent: August 17, 11:20 a.m.\n\nThank you for staying at Sunny Beach Hotel last week. We are always trying to do better, and we would love to know what you think. What did you like, and what was not so good?\n\nGuest Services",
+        "task": "Write a reply to the hotel as a guest. Describe TWO things you liked and ONE problem you had."
+      },
+      "7": {
+        "info": "From: Kevin Wood\nTo: Coworkers\nSubject: New to the city\nSent: October 5, 8:50 a.m.\n\nI started working here this week, and I just moved to the city. I am looking for a place to live near the office. I would also like to know the best way to get to work. Can anyone help me?\n\nKevin",
+        "task": "Write a reply to Kevin as a coworker. Give TWO pieces of advice and ask ONE question."
+      },
+      "8": {
+        "text": "Many people now buy most things online and do not go to stores. Is this a good change for your town? Give reasons and examples to support your opinion."
+      }
+    }
+  }
+]
