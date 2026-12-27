@@ -60,10 +60,15 @@ function parseLines(text, from) {
     })
 }
 
-export async function parsePaper(slug) {
+async function parsePaper(slug) {
     const { $, source, answers } = await getPaper(slug)
     const name = $('title').text().split(' (')[0].trim()
     const test = { id: '990-' + slug, name, source, format: 'toeic-lr', key: {}, items: {}, script: [] }
+    // Đề 2016 Test 5 trên web chỉ có đến câu 195.
+    const totalQuestions = Number($('.toeic-lr-runner').attr('data-total'))
+    const shortened = slug === 'ets-toeic-2016-lr-test-5' && totalQuestions === 195
+    if (shortened) test.name += ' · 195 câu'
+    else if (totalQuestions !== 200) throw new Error(slug + ' thiếu câu')
     const evidence = {}
     for (const row of answers) {
         const n = row.question_number
@@ -101,7 +106,7 @@ export async function parsePaper(slug) {
             if (from === n && photo && n > 100) test.items[n].photo = photo
         }
     }
-    if (next !== 201 || test.script.length !== 54 || Object.keys(test.key).length !== 200) throw new Error(slug + ' thiếu câu')
+    if (next !== totalQuestions + 1 || test.script.length !== 54 || Object.keys(test.key).length !== totalQuestions) throw new Error(slug + ' thiếu câu')
     const wordCount = (selector) => ($(selector).text().match(/[a-z]+/gi) ?? []).length
     test.readingWords = wordCount('.toeic-lr-passage-content')
     test.listeningWords = wordCount('.toeic-lr-transcript-content')
