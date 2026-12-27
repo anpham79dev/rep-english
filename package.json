@@ -1,0 +1,22 @@
+{
+    "name": "englishgym",
+    "version": "3.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "exams:sync": "node tools/crawler/export-exams.mjs",
+        "build:personal": "vite build --mode personal",
+        "preview": "vite preview",
+        "test": "node --test tests/core.test.js",
+        "preversion": "npm test && npm run build",
+        "postversion": "git push --follow-tags"
+    },
+    "devDependencies": {
+        "@sveltejs/vite-plugin-svelte": "^7.4.0",
+        "driver.js": "^1.14.0",
+        "svelte": "^5.63.0",
+        "vite": "^8.4.6"
+    }
+}
