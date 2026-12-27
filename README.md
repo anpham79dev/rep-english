@@ -64,7 +64,7 @@ Ghi âm trên điện thoại cần HTTPS nên phải thử qua bản trên Verc
 ## Đề luyện thi
 
 - **Đề ETS bạn có:** màn Luyện đề, nút Thêm đề. Chọn file nghe, file PDF và dán đáp án.
-- **Cào đề:** nút Cào đề, chỉ có khi chạy `npm run dev`. Lấy đề mẫu chính thức của ETS (60 câu), Learn English Feel Good (28 câu) ESL Lounge (14 bộ, 612 câu) và 990English (32 đề 200 câu, có ảnh và lời thoại). Bộ cào còn ghép bài ESL Lounge với bài đọc tự soạn thành 2 đề mô phỏng 200 câu. Điều khoản của 990English cấm máy tự tải.
+- **Cào đề:** nút Cào đề, chỉ có khi chạy `npm run dev`. Lấy đề mẫu chính thức của ETS (60 câu), Learn English Feel Good (28 câu), ESL Lounge (14 bộ, 612 câu) và 990English (91 đề 200 câu và ETS 2016 Test 5 có 195 câu, kèm ảnh và lời thoại). Bộ cào còn ghép bài ESL Lounge với bài đọc tự soạn thành 2 đề mô phỏng 200 câu. Điều khoản của 990English cấm máy tự tải.
 - **Nạp sẵn:** `npm run exams:sync` ghi đề cào được ra `tools/crawler/raw/exams.json`, lần sau mở `npm run dev` là có đề luôn. `npm run build:personal` đóng gói cả đề vào `dist/`, chỉ dùng trên máy mình, không đưa lên mạng.
 - **Nói và viết:** 6 bộ tự soạn nằm trong `public/content/tasks.json`, ảnh lấy từ Wikimedia Commons, nguồn ghi trong `credits.txt`. Tab Nói và Viết có nút cào thêm đề mẫu của ETS. Làm xong thì chép lời nhắn sang Gemini rồi dán câu trả lời về.
 - **Không đưa đề vào `public/` hay lên git.** Các nguồn này không cho đăng lại, nên đề chỉ nằm trong IndexedDB của trình duyệt.
