@@ -19,10 +19,15 @@
     }
 </script>
 
-<StepPage title={test.name} action={setup.real ? `Thi thật, ${minutes} phút` : `Làm ${picked.length} phần`} onaction={() => app.startExam()}>
+<StepPage title={test.name} action={setup.real ? `Thi thử, ${minutes} phút` : `Làm ${picked.length} phần`} onaction={() => app.startExam()}>
+    {#if test.id.startsWith('gym-mock-')}
+        <p class="muted">200 câu · 120 phút. Đề mô phỏng của EnglishGym dùng lại bài tập ESL Lounge, bổ sung ảnh và bài đọc mới. Phần nghe dùng giọng trình duyệt.</p>
+    {:else if test.format === 'toeic-lr'}
+        <p class="muted">Mức {test.level.toLowerCase()} ước tính theo độ dài bài đọc ({test.readingWords} từ) và lời thoại ({test.listeningWords} từ). Trình duyệt đọc lời thoại. <a href={test.source} target="_blank" rel="noopener">Nguồn 990English</a></p>
+    {/if}
     <div class="choices" role="group" aria-label="Cách làm">
         <button aria-pressed={!setup.real} onclick={() => (app.examSetup.real = false)}>Luyện tập</button>
-        <button aria-pressed={setup.real} onclick={() => (app.examSetup.real = true)}>Thi thật</button>
+        <button aria-pressed={setup.real} onclick={() => (app.examSetup.real = true)}>Thi thử cả đề</button>
     </div>
     <p class="muted">{setup.real ? 'Làm cả đề một mạch. File nghe phát một lần, hết giờ app tự nộp.' : 'Chọn phần muốn làm. Được nghe lại, lưu từ, nghỉ giữa chừng.'}</p>
     <div class="section">

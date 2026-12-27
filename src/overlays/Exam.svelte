@@ -32,6 +32,22 @@
     let selected = $state(null)
     let meaning = $state(null)
     const shown = $derived(graded && onlyWrong ? wrong.map((x) => x.n) : block.numbers)
+    const listeningAt = $derived(new Map(script.map((g) => [shown.find((n) => n >= g.from && n <= g.to), g])))
+    const headings = $derived(new Map(exam.blocks.map((b) => [shown.find((n) => b.numbers.includes(n)), b.name])))
+    // Bài đọc chung đi theo câu đầu tiên đang hiện, kể cả khi xem lại hay làm lại câu sai.
+    const readingAt = $derived.by(() => {
+        const passages = new Map()
+        let start
+        for (let n = 131; n <= 200; n++) {
+            if (n === 147 || n === 176) start = undefined
+            if (test.items?.[n]?.passage || test.items?.[n]?.photo) start = n
+            if (start && shown.includes(n)) {
+                passages.set(n, start)
+                start = undefined
+            }
+        }
+        return passages
+    })
     const marks = $derived((test.marks ?? []).filter((m) => m.text))
 
     // Part 2 chỉ có ba lựa chọn
@@ -84,7 +100,7 @@
 
 <div class="exam-head">
     <h2>{block.name}</h2>
-    <p class="muted">{test.name}{exam.real ? ', thi thật' : ''}</p>
+    <p class="muted">{test.name}{exam.real ? ', thi thử' : ''}</p>
 </div>
 
 <div class="exam-body">
@@ -106,12 +122,8 @@
                     <button class="lesson-row" disabled={exam.played.includes(url)} onclick={() => (exam.played.push(url), document.getElementById('audio' + i).play())}><Icon name="play" /><span>{exam.played.includes(url) ? 'Đã phát' : 'Phát'} {name}</span></button>
                 {:else}<p>{name}</p><audio controls src={url} aria-label={name}></audio>{/if}
             {/each}
-            {#if !exam.audio.length}
-                {#each script as g (g.from)}
-                    <button class="lesson-row" disabled={locked && exam.played.includes(g.from)} onclick={() => app.readScript(g)}>
-                        <Icon name={exam.reading === g.from ? 'square' : 'play'} /><span>{g.from === g.to ? `Nghe câu ${g.from}` : `Nghe câu ${g.from} đến ${g.to}`}</span>
-                    </button>
-                {:else}<p class="notice">Đề này chưa có file nghe. Thêm file ở trang của đề, mục Sửa tên, file và đáp án.</p>{/each}
+            {#if !exam.audio.length && !script.length}
+                <p class="notice">Đề này chưa có file nghe. Thêm file ở trang của đề, mục Sửa tên, file và đáp án.</p>
             {/if}
             {#if graded && script.length}
                 <details><summary>Xem lời thoại<Icon name="chevron-down" /></summary>
@@ -124,8 +136,18 @@
         <div class="section">
             {#each shown as n (n)}
                 {const item = $derived(test.items?.[n])}
+                {const g = $derived(listeningAt.get(n))}
+                {const reading = $derived(readingAt.get(n))}
+                {#if exam.blocks.length > 1 && headings.has(n)}<h3 class="exam-part">{headings.get(n)}</h3>{/if}
+                {#if g?.photo}<img class="exam-photo" src={g.photo} alt="Ảnh câu {n}" />{/if}
+                {#if g && !exam.audio.length}
+                    <button class="lesson-row" disabled={locked && exam.played.includes(g.from)} onclick={() => app.readScript(g)}>
+                        <Icon name={exam.reading === g.from ? 'square' : 'play'} /><span>{g.from === g.to ? `Nghe câu ${g.from}` : `Nghe câu ${g.from} đến ${g.to}`}</span>
+                    </button>
+                {/if}
                 {#if item}
-                    {#if item.passage}<div class="exam-text" lang="en" data-mark="passage{n}">{#each item.passage.split('\n') as line}<p>{line}</p>{/each}</div>{/if}
+                    {#if reading && test.items[reading].photo}<img class="exam-photo" src={test.items[reading].photo} alt="Tài liệu câu {reading}" />{/if}
+                    {#if (reading && test.items[reading].passage) || (n < 131 && item.passage)}<div class="exam-text" lang="en" data-mark="passage{reading ?? n}">{#each test.items[reading ?? n].passage.split('\n') as line}<p>{line}</p>{/each}</div>{/if}
                     <div class="exam-question" id="q{n}">
                         <div class="line"><p lang="en"><b>{n}.</b> <span data-mark="q{n}">{item.text}</span></p>{@render flag(n)}</div>
                         <div class="options">
@@ -143,6 +165,7 @@
                         {#if byNumber.get(n)?.answer}<small>{byNumber.get(n).right ? 'Đúng' : byNumber.get(n).picked ? 'Sai' : 'Bỏ trống'}</small>{/if}
                         {@render flag(n)}
                     </div>
+                    {#if graded && g?.explanation}<p class="muted" lang="en">{g.explanation}</p>{/if}
                 {/if}
             {/each}
         </div>
@@ -184,7 +207,7 @@
     {:else}
         {#if showNumbers}
             <div class="palette">
-                {#each block.numbers as n (n)}
+                {#each shown as n (n)}
                     {const x = $derived(byNumber.get(n))}
                     <button class={{ picked: !graded && exam.answers[n], right: x?.right, wrong: x?.answer && !x.right, flagged: test.flags?.[n] && !graded }} aria-label="Đến câu {n}{exam.answers[n] ? ', đã chọn' : ''}{test.flags?.[n] ? ', có cờ' : ''}" onclick={() => jump(n)}>{n}</button>
                 {/each}

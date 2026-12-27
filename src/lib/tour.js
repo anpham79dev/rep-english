@@ -9,7 +9,7 @@ const STEPS = [
     ['home', '.todo', 'Các bước của buổi nói', 'Bước nào xong thì có dấu tích. Bấm vào một bước để mở thẳng bước đó.'],
     ['home', '.days', 'Mỗi đề nói học 3 ngày', 'Ngày 1 nói thử, ngày 2 nghe và đọc bài mẫu, ngày 3 nói trọn mà không nhìn bài.'],
     ['home', '.week', 'Tuần này đã học mấy ngày', 'Dấu tích là đủ bốn kĩ năng, 1/4 đến 3/4 là mới học một phần, dấu gạch là ngày không học.'],
-    ['exams', '.page-head', 'Luyện đề ETS', 'Thêm đề bạn có, gồm file nghe, PDF và đáp án. Bấm vào một đề để chọn phần muốn làm, hoặc thi thật cả đề.'],
+    ['exams', '.page-head', 'Luyện đề ETS', 'Thêm đề bạn có, gồm file nghe, PDF và đáp án. Bấm vào một đề để chọn phần muốn làm, hoặc thi thử cả đề.'],
     ['exams', '.tabs', 'Bốn kiểu luyện', 'Nghe và đọc có chấm điểm ngay. Nói và viết theo dạng TOEIC, làm xong nhờ Gemini chấm. Chép chính tả để luyện tai.'],
     ['topics', '.topic-list button', 'Xem lại từng đề', 'Bấm vào một đề để xem số chỗ bí qua từng ngày. Bí là chỗ quên từ, phải chen tiếng Việt.'],
     ['grammar', '.groups .panel', 'Ngữ pháp để tra khi cần', 'Mỗi bài có công thức, lỗi hay gặp và 4 câu luyện nói.'],

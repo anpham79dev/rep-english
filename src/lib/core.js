@@ -408,12 +408,17 @@ const BLOCKS = [
     ['l1', 'listen', 'Part 1 và 2', 1, 31], ['l2', 'listen', 'Part 3, nửa đầu', 32, 49], ['l3', 'listen', 'Part 3, nửa sau', 50, 70], ['l4', 'listen', 'Part 4', 71, 100],
     ['r1', 'read', 'Part 5', 101, 130], ['r2', 'read', 'Part 6', 131, 146], ['r3', 'read', 'Part 7, bài đơn', 147, 175], ['r4', 'read', 'Part 7, bài đôi và ba', 176, 200],
 ]
+const MOCK_PARTS = PARTS.map(([part, first, last]) => [
+    'part' + part, first <= 100 ? 'listen' : 'read',
+    'Part ' + part + ' · ' + ['Mô tả ảnh', 'Hỏi đáp', 'Hội thoại', 'Bài nói', 'Hoàn thành câu', 'Hoàn thành văn bản', 'Đọc hiểu'][part - 1],
+    first, last, [3, 9, 18, 15, 12, 8, 55][part - 1],
+])
 /** Các phần của một đề. Đề có đáp án thì chỉ lấy những câu có trong đáp án. */
 export const blocksOf = (test) =>
-    BLOCKS.map(([key, skill, name, first, last]) => {
+    (test.format === 'toeic-lr' || test.id?.startsWith('gym-mock-') ? MOCK_PARTS : BLOCKS).map(([key, skill, name, first, last, minutes]) => {
         const all = Array.from({ length: last - first + 1 }, (_, i) => first + i)
         const numbers = Object.keys(test.key).length ? all.filter((n) => test.key[n]) : all
-        return { key, skill, name, numbers, minutes: Math.ceil(numbers.reduce((s, n) => s + partOf(n)[3], 0)) }
+        return { key, skill, name, numbers, minutes: minutes ?? Math.ceil(numbers.reduce((s, n) => s + partOf(n)[3], 0)) }
     }).filter((b) => b.numbers.length)
 /** Phần kế tiếp của một kĩ năng: làm hết đề cũ rồi mới sang đề mới. */
 export function nextBlock(tests, skill) {
@@ -449,7 +454,7 @@ export const mergeBlocks = (blocks) =>
     blocks.length === 1 ? { ...blocks[0], keys: [blocks[0].key] } : {
         key: blocks.map((b) => b.key).join('+'), keys: blocks.map((b) => b.key),
         skill: blocks.every((b) => b.skill === blocks[0].skill) ? blocks[0].skill : 'both',
-        name: blocks.length === 8 ? 'Cả đề' : blocks.map((b) => b.name).join(', '),
+        name: blocks.flatMap((b) => b.numbers).length === 200 ? 'Cả đề' : blocks.map((b) => b.name).join(', '),
         numbers: blocks.flatMap((b) => b.numbers), minutes: blocks.reduce((s, b) => s + b.minutes, 0),
     }
 /** Làm chung nhiều phần thì chia thời gian theo số câu của từng phần. */

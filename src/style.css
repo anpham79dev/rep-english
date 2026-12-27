@@ -217,6 +217,9 @@ mark { display: inline-block; min-width: 3.2em; background: none; color: var(--a
 .chips button { min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
 .chips [aria-pressed='true'] { border-color: var(--accent); background: var(--tint); color: var(--accent); font-weight: 500; }
 .library, .sets { display: grid; gap: 16px; }
+.collection { margin: 24px 0 12px; font-size: var(--lg); }
+.exam-photo { display: block; width: 100%; max-height: 46vh; object-fit: contain; margin: 16px auto; }
+.exam-part { margin: 24px 0 12px; color: var(--accent); font-size: var(--lg); }
 .sets { margin-bottom: 16px; }
 .sets .panel { margin: 0; }
 .library .test-card { display: grid; gap: 6px; align-content: start; margin: 0; }
@@ -262,7 +265,8 @@ label.check:not(.btn) { flex: 1; display: flex; align-items: center; gap: 12px; 
 @media (max-height: 800px) { .speaking .clock { font-size: var(--xl); } .speaking .wave { height: 44px; } }
 .overlay:is(.exam, .writing) { padding-inline: max(20px, calc(50vw - 640px)); }
 .overlay:is(.exam, .writing) .close { right: max(12px, calc(50vw - 640px)); }
-.exam-body { display: grid; gap: 24px; width: 100%; max-width: 640px; margin-inline: auto; }
+.exam-body { display: grid; gap: 24px; width: 100%; max-width: 640px; margin-inline: auto; overflow-wrap: anywhere; }
+.exam-body > div { min-width: 0; }
 .exam-body iframe { display: none; }
 .exam-head { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-right: 48px; margin-bottom: 14px; align-items: baseline; }
 .exam-head b { font-variant-numeric: tabular-nums; }

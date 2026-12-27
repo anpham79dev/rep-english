@@ -801,10 +801,17 @@ class App {
     crawling = $state(false)
     async loadPersonalExams() {
         if (!import.meta.env.DEV && import.meta.env.MODE !== 'personal') return
-        const catalogs = import.meta.glob('../tools/crawler/raw/exams.json', { import: 'default' })
+        const catalogs = import.meta.glob('../tools/crawler/raw/exams.json', { query: '?url', import: 'default' })
         const load = Object.values(catalogs)[0]
         if (!load) return
-        const tests = await load()
+        const url = await load()
+        if (import.meta.env.PROD && local.get('examCatalog') === url && this.tests.length) return
+        // Vite serves the same URL after a sync. Revalidate it before downloading the full catalog.
+        const etag = import.meta.env.DEV && this.tests.some((test) => test.personalCatalog) && local.get('examCatalogETag')
+        const response = await fetch(url, { cache: 'no-store', headers: etag ? { 'If-None-Match': etag } : {} })
+        if (response.status === 304) return
+        if (!response.ok) throw new Error('Không tải được kho đề.')
+        const tests = await response.json()
         const added = []
         for (const test of tests) {
             const old = this.tests.find((t) => t.id === test.id)
@@ -819,6 +826,8 @@ class App {
             added.push({ createdAt: Date.now() + added.length, done: {}, answers: {}, ...test, ...old, key: { ...test.key, ...old?.key }, items: test.items, script: test.script, pages: test.pages, personalCatalog: version })
         }
         if (added.length) await this.save({ tests: added })
+        if (import.meta.env.DEV) local.set('examCatalogETag', response.headers.get('etag'))
+        if (import.meta.env.PROD) local.set('examCatalog', url)
     }
     /** Chỉ chạy được với npm run dev. Đề cào về nằm trong trình duyệt này, bài đã làm vẫn giữ. */
     async crawlExams() {
