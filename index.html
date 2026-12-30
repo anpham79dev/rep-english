@@ -3,8 +3,10 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#f9fafb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#111827" media="(prefers-color-scheme: dark)" />
+    <!-- Đặt nền trước khi vẽ, để mở ban đêm không bị nháy trắng -->
+    <script>try { const { dark } = JSON.parse(localStorage.getItem('eg:look') ?? '{}'); if (dark != null) document.documentElement.dataset.theme = dark ? 'dark' : 'light' } catch {}</script>
     <title>EnglishGym</title>
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" href="/assets/icon-192.png" />

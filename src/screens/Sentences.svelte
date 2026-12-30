@@ -1,6 +1,7 @@
 <script>
     import { app } from '../app.svelte.js'
     import Button from '../components/Button.svelte'
+    import PageHead from '../components/PageHead.svelte'
     import HandsFreeButton from '../components/HandsFreeButton.svelte'
     import Icon from '../components/Icon.svelte'
     import Panel from '../components/Panel.svelte'
@@ -9,10 +10,9 @@
     const due = $derived(app.dueToday)
 </script>
 
-<header class="page-head"><h1>Câu đã lưu</h1></header>
+<PageHead title="Câu đã lưu" note={app.sentences.length ? 'Câu Gemini sửa cho bạn, câu ngữ pháp và từ mới. App tự nhắc ôn đúng ngày.' : ''} />
 
 {#if app.sentences.length}
-    <p class="muted">Câu Gemini sửa cho bạn, câu ngữ pháp và từ mới. App tự nhắc ôn đúng ngày.</p>
     <div class="row">
         {#if due.length}<Button icon="layers" onclick={() => app.openReview(due, true)}>Ôn {due.length} câu hôm nay</Button>{/if}
         <HandsFreeButton />

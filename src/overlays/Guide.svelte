@@ -10,13 +10,13 @@
     }
 </script>
 
-<StepPage title="EnglishGym dùng thế nào" hint="Mỗi ngày bốn việc: nghe, đọc, nói và viết. Mở màn Hôm nay rồi bấm nút cam. Ngày bận làm một việc cũng được, phần còn lại để hôm sau." action="Chỉ tôi từng bước" onaction={showTour}>
-    <h3>Nghe và đọc: luyện đề ETS</h3>
-    <p>Đề 200 câu chia thành 4 phần nghe và 4 phần đọc, mỗi ngày làm một phần. App bấm giờ, chấm điểm và cho biết Part nào hay sai. Bôi đen một chữ trong bài để tô, ghi chú hoặc lưu từ.</p>
+<StepPage title="EnglishGym dùng thế nào" hint="Mỗi ngày ba việc: đọc, nói và viết. Nghe thì luyện ở ngoài bằng sách và podcast. Mở màn Hôm nay rồi bấm nút xanh. Ngày bận làm một việc cũng được, phần còn lại để hôm sau." action="Chỉ tôi từng bước" onaction={showTour}>
+    <h3>Đọc: luyện đề ETS</h3>
+    <p>Phần đọc chia theo Part 5, 6, 7, mỗi ngày làm một phần. Đề giấy của bạn thì có thêm phiếu để gõ đáp án phần nghe. App bấm giờ, chấm điểm và cho biết Part nào hay sai. Bôi đen một chữ trong bài để tô, ghi chú hoặc lưu từ.</p>
     <h3>Nói: mỗi đề học trong 3 ngày</h3>
     <ol class="numbered">
         <li><h3>Nói lần đầu</h3><p>Nói 1 đến 2 phút, quên từ nào thì nói từ đó bằng tiếng Việt. Gửi bản ghi cho Gemini, rồi dán câu trả lời về app.</p></li>
-        <li><h3>Nghe và đọc</h3><p>Nghe một bài mẫu cùng đề, học 4 từ mới, rồi nói lại đề đó.</p></li>
+        <li><h3>Đọc bài mẫu</h3><p>Đọc một bài cùng đề, trả lời 2 câu hỏi, học 4 từ mới, rồi nói lại đề đó.</p></li>
         <li><h3>Nói trọn</h3><p>Nói hết giờ mà không nhìn bài. Hôm sau sang đề mới, dù đạt hay chưa.</p></li>
     </ol>
     <h3>Viết và thi nói theo dạng TOEIC</h3>

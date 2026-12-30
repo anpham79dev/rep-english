@@ -4,6 +4,7 @@
     import { shortDate } from '../lib/format.js'
     import { TASK_KINDS } from '../lib/labels.js'
     import Button from '../components/Button.svelte'
+    import PageHead from '../components/PageHead.svelte'
     import Icon from '../components/Icon.svelte'
     import Panel from '../components/Panel.svelte'
     import Quiz from './Quiz.svelte'
@@ -12,11 +13,18 @@
     const highest = $derived(Math.max(1, ...stats.days.map((d) => d.right + d.wrong)))
     const stuck = $derived(app.allTopics.filter((t) => t.first != null))
     const mostStuck = $derived(Math.max(1, ...stuck.flatMap((t) => [t.first, t.last])))
-    const scored = $derived(app.doneTasks.map((t) => ({ t, score: t.kind === 'dictation' ? { got: t.right, max: t.total } : taskScore(t) })).filter((x) => x.score).slice(0, 8))
+    const scored = $derived(app.doneTasks.map((t) => ({ t, score: taskScore(t) })).filter((x) => x.score).slice(0, 8))
     const answerOf = (q) => q.text.replace('[...]', q.options[q.answer])
 </script>
 
-<header class="page-head"><h1>Thống kê</h1></header>
+{#snippet bar(name, note, rate, open, good = false)}
+    <button class="bar-row" onclick={open}>
+        <span>{name}<small>{note}</small></span>
+        <span class={['track', { good }]}><i style="width:{rate}%"></i></span><b>{Math.round(rate)}%</b>
+    </button>
+{/snippet}
+
+<PageHead title="Thống kê" />
 
 {#if app.quiz}
     <Panel class="narrow">
@@ -53,21 +61,15 @@
                 </details>
             </Panel>
             {#if stats.parts.length}
-                <Panel title="Đề nghe đọc: Part hay sai">
+                <Panel title="Luyện đề: Part hay sai">
                     {#each stats.parts as { id, rate, wrong, total } (id)}
-                        <button class="bar-row" onclick={() => app.goTo('exams')}>
-                            <span>Part {id}, {id < 5 ? 'nghe' : 'đọc'}<small>Sai {wrong} trên {total} câu</small></span>
-                            <span class="track"><i style="width:{rate}%"></i></span><b>{rate}%</b>
-                        </button>
+                        {@render bar(`Part ${id}, ${id < 5 ? 'nghe' : 'đọc'}`, `Sai ${wrong} trên ${total} câu`, rate, () => app.goTo('exams'))}
                     {/each}
                 </Panel>
             {/if}
             <Panel title="Bài ngữ pháp hay sai">
                 {#each stats.lessons.slice(0, 8) as { id, rate, wrong, total } (id)}
-                    <button class="bar-row" onclick={() => app.goToLesson(id)}>
-                        <span>{app.cardOf(id).name}<small>Sai {wrong} trên {total} lượt</small></span>
-                        <span class="track"><i style="width:{rate}%"></i></span><b>{rate}%</b>
-                    </button>
+                    {@render bar(app.cardOf(id).name, `Sai ${wrong} trên ${total} lượt`, rate, () => app.goToLesson(id))}
                 {:else}<p>Chưa sai câu nào.</p>{/each}
             </Panel>
         </div>
@@ -86,12 +88,9 @@
         </Panel>
     {/if}
     {#if scored.length}
-        <Panel title="Nói, viết và chép chính tả gần đây">
+        <Panel title="Nói và viết gần đây">
             {#each scored as { t, score } (t.id)}
-                <button class="bar-row" onclick={() => (t.kind === 'dictation' ? app.openExamTab('dictation') : app.openTaskResult(t))}>
-                    <span>{t.kind === 'dictation' ? t.title : app.taskName(t)}<small>{TASK_KINDS[t.kind]}, ngày {shortDate(t.date)}: {score.got}/{score.max} {t.kind === 'dictation' ? 'từ' : 'điểm'}</small></span>
-                    <span class="track good"><i style="width:{(score.got / score.max) * 100}%"></i></span><b>{Math.round((score.got / score.max) * 100)}%</b>
-                </button>
+                {@render bar(app.taskName(t), `${TASK_KINDS[t.kind]}, ngày ${shortDate(t.date)}: ${score.got}/${score.max} điểm`, (score.got / score.max) * 100, () => app.openTaskResult(t), true)}
             {/each}
         </Panel>
     {/if}

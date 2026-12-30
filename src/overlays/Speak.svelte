@@ -3,6 +3,7 @@
     import { clock } from '../lib/format.js'
     import Button from '../components/Button.svelte'
     import Icon from '../components/Icon.svelte'
+    import Wave from '../components/Wave.svelte'
 
     const rec = $derived(app.recording)
     const hints = $derived(app.hintsOf(rec.topicId))
@@ -30,9 +31,7 @@
     </div>
     <div class="recorder">
         <p class="clock">{clock(rec.maxSeconds - rec.seconds)}</p>
-        {#if rec.active || rec.seconds}
-            <div class="wave" aria-hidden="true">{#each rec.bars as { height, stuck }}<i class={{ on: height, stuck }} style:height={height ? height + '%' : null}></i>{/each}</div>
-        {/if}
+        {#if rec.active || rec.seconds}<Wave bars={rec.bars} />{/if}
         {#if rec.error}<p class="error" role="alert">{rec.error}</p>{/if}
         {#if rec.active}
             {#if countsStuck}<button class="stuck-btn" onclick={() => app.markStuck()}><Icon name="hand" />{rec.stuckCount ? `Bí ${rec.stuckCount} chỗ` : 'Bí, bấm vào đây'}</button>{/if}

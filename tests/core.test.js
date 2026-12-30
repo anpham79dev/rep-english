@@ -190,7 +190,7 @@ test('thống kê câu đúng sai', () => {
     assert.equal(c.quizStats([], '2027-01-05').accuracy, null)
 })
 
-test('đề nghe đọc: chia phần, chấm, làm lại', () => {
+test('luyện đề: chia phần, chấm, làm lại', () => {
     const full = { id: 'a', createdAt: 1, key: {}, answers: {}, done: {} }
     assert.deepEqual(c.blocksOf(full).map((b) => b.numbers.length), [31, 18, 21, 30, 30, 16, 29, 25])
     const short = { ...full, id: 'b', createdAt: 2, key: { 7: 'A', 101: 'B', 102: 'C' }, answers: { 7: 'A', 101: 'B', 102: 'D' }, done: { r1: { date: '2027-01-05', seconds: 60 } } }
@@ -206,19 +206,30 @@ test('đề nghe đọc: chia phần, chấm, làm lại', () => {
     assert.deepEqual([...c.studyDays([{ date: '2027-01-05' }], [again]).get('2027-01-05')].sort(), ['read', 'speak'])
     assert.deepEqual(c.quizStats([], '2027-01-05', c.examAnswers([short])).parts, [{ id: 5, total: 2, wrong: 1, rate: 50 }])
 })
-test('gộp phần để thi cả đề, câu chép chính tả', () => {
+test('gộp phần để thi cả đề', () => {
     const [a, b] = c.blocksOf({ key: { 7: 'A', 101: 'B', 102: 'C' } })
     const both = c.mergeBlocks([a, b])
     assert.deepEqual([both.keys, both.numbers, both.skill], [['l1', 'r1'], [7, 101, 102], 'both'])
     assert.deepEqual(c.doneTimes([a, b], '2027-01-05', 90), { l1: { date: '2027-01-05', seconds: 30 }, r1: { date: '2027-01-05', seconds: 60 } })
-    const script = [{ lines: [{ voice: 'N', text: 'Number 7.' }, { voice: 'W-Br', text: 'Where is it? It was here.' }, { voice: 'M-Cn', text: '(A) On the desk.' }, { voice: 'M-Cn', text: '(B) Yes.' }] }]
-    assert.deepEqual(c.dictationLines(script).map((x) => x.text), ['Where is it?', 'It was here.', 'On the desk.'])
+    const key = Object.fromEntries(Array.from({ length: 200 }, (_, i) => [i + 1, 'A']))
+    assert.equal(c.mergeBlocks(c.blocksOf({ key })).name, 'Cả đề')
+    assert.deepEqual([c.mergeBlocks(c.blocksOf({ key, items: {} })).name, c.mergeBlocks(c.blocksOf({ key, items: {} })).minutes], ['Trọn phần đọc', 75])
+})
+test('phần nghe chỉ còn ở đề giấy, kết quả nghe cũ vẫn tính, đề cào chỉ giữ chữ', () => {
+    const test = { id: 'x', format: 'toeic-lr', key: { 7: 'A', 101: 'B' }, answers: { 7: 'A' }, done: { part2: { date: 'a' } }, items: { 101: { text: 'q', photo: 'data:' } }, script: [{ from: 7, photo: 'data:', lines: [] }] }
+    assert.deepEqual(c.blocksOf(test).map((b) => b.key), ['part5'])
+    assert.deepEqual(c.blocksOf({ ...test, items: undefined, script: undefined }).map((b) => b.key), ['part2', 'part5'])
+    assert.deepEqual(c.examAnswers([test]).map((x) => [x.n, x.right]), [[7, true]])
+    assert.deepEqual([...c.studyDays([], [test]).get('a')], ['listen'])
+    const plain = c.textOnly(test)
+    assert.deepEqual([plain.items, plain.script, plain.key], [{ 101: { text: 'q' } }, [{ from: 7, lines: [] }], test.key])
+    assert.equal('script' in c.textOnly({ id: 'y' }), false)
 })
 test('bài nói và viết: dạng câu, lời nhắn, tách điểm', () => {
-    const set = { id: 'w', kind: 'writing', items: { 1: { words: ['man', 'read'], scene: 'a man' }, 2: {}, 8: { text: 'Why?' } } }
-    assert.deepEqual(c.taskGroups(set).map((g) => [g.key, g.numbers, g.minutes]), [['sentence', [1, 2], 3], ['essay', [8], 30]])
-    assert.equal(c.nextTask([set], [{ setId: 'w', numbers: [1, 2] }], 'writing').group.key, 'essay')
-    assert.equal(c.nextTask([set], [{ setId: 'w', numbers: [1, 2, 8] }], 'writing'), null)
+    const set = { id: 'w', kind: 'writing', items: { 1: { words: ['man', 'read'], scene: 'a man' }, 6: {}, 7: {}, 8: { text: 'Why?' } } }
+    assert.deepEqual(c.taskGroups(set).map((g) => [g.key, g.numbers, g.minutes]), [['email', [6, 7], 20], ['essay', [8], 30]])
+    assert.equal(c.nextTask([set], [{ setId: 'w', numbers: [6, 7] }], 'writing').group.key, 'essay')
+    assert.equal(c.nextTask([set], [{ setId: 'w', numbers: [6, 7, 8] }], 'writing'), null)
     assert.match(c.promptReview(set, [1], { 1: 'A man read.' }), /0 to 3 points[\s\S]*Use these words: man, read[\s\S]*My answer: A man read\./)
     const reply = '**ĐIỂM**\nCâu 1 => 2 => Thiếu s\nLỖI\n1. A man read => A man reads => Thiếu s\nMẪU\nA man is reading.\nCÂU\nAnh ấy đọc => He reads.'
     const review = c.parseReview(reply, 'writing', [1])

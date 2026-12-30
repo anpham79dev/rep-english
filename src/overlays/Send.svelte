@@ -24,7 +24,7 @@
         <Button kind="plain wide" onclick={() => (feedback.phase = 2)}>Tôi đã có câu trả lời</Button>
     {:else}
         <h2>Dán câu trả lời của Gemini</h2>
-        <p>Trong Gemini, chép cả câu trả lời rồi quay lại đây bấm nút dưới.{feedback.take.kind === 1 ? ' Đừng đọc trước phần BAI, mai bạn sẽ nghe bài đó.' : ''}</p>
+        <p>Trong Gemini, chép cả câu trả lời rồi quay lại đây bấm nút dưới.{feedback.take.kind === 1 ? ' Đừng đọc trước phần BAI, mai bạn sẽ đọc bài đó.' : ''}</p>
         {#if !feedback.canShare}<LinkRow icon="external-link" href="https://gemini.google.com/app">Mở Gemini</LinkRow>{/if}
         <Button kind="large wide" icon="clipboard-paste" onclick={() => app.pasteFeedback()}>Dán câu trả lời</Button>
         {#if feedback.error}<p class="error" role="alert">{feedback.error}</p>{/if}

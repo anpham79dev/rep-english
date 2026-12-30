@@ -28,7 +28,7 @@
             <p class="line"><span>{topicId}. {app.topicOf(topicId).name}</span>
                 {#if take}<b>{take.stuckCount} bí, {clock(take.seconds)}</b>{:else}<Button kind="soft" icon="mic" onclick={() => app.openSpeak(topicId, 'recheck')}>Nói</Button>{/if}</p>
         {/each}
-        {@render stat('Câu nghe đúng ở 5 bài gần nhất', gate.listenCorrect, 8, gate.listenTotal)}
+        {@render stat('Câu hiểu đúng ở 5 bài mẫu gần nhất', gate.listenCorrect, 8, gate.listenTotal)}
         <p>Làm lại bài kiểm tra 20 câu trên giấy. Cần đúng 16 câu và nhiều hơn lần đầu.</p>
     </Panel>
 {/if}

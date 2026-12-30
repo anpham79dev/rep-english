@@ -3,6 +3,7 @@
     import { clock } from '../lib/format.js'
     import Button from '../components/Button.svelte'
     import TaskPrompt from '../components/TaskPrompt.svelte'
+    import Wave from '../components/Wave.svelte'
 
     const PHASES = { read: 'Đọc thông tin', listen: 'Nghe câu hỏi', prepare: 'Chuẩn bị', talk: 'Nói' }
     const SKIPS = { read: 'Đọc xong', listen: 'Bỏ qua phần đọc', prepare: 'Nói luôn', talk: 'Nói xong' }
@@ -33,7 +34,7 @@
         <div class="recorder">
             <p class="phase" role="status">{PHASES[task.phase]}</p>
             {#if task.phase !== 'listen'}<p class="clock">{clock(Math.max(0, task.left))}</p>{/if}
-            {#if task.phase === 'talk'}<div class="wave" aria-hidden="true">{#each task.bars as { height }}<i class={{ on: height }} style:height={height ? height + '%' : null}></i>{/each}</div>{/if}
+            {#if task.phase === 'talk'}<Wave bars={task.bars} />{/if}
             <Button kind="large {task.phase === 'talk' ? '' : 'soft'}" icon={task.phase === 'talk' ? 'square' : undefined} onclick={() => app.skipPhase()}>{SKIPS[task.phase]}</Button>
         </div>
     {/if}

@@ -5,18 +5,18 @@ import 'driver.js/dist/driver.css'
 import { app } from '../app.svelte.js'
 
 const STEPS = [
-    ['home', '.skills', 'Mỗi ngày bốn việc', 'Nghe, đọc, nói, viết, mỗi kĩ năng một việc. Nút cam là việc nên làm trước. Ngày bận làm một việc cũng được, phần còn lại để hôm sau.'],
+    ['home', '.skills', 'Mỗi ngày ba việc', 'Đọc, nói, viết, mỗi kĩ năng một việc. Nút xanh là việc nên làm trước. Ngày bận làm một việc cũng được, phần còn lại để hôm sau.'],
     ['home', '.todo', 'Các bước của buổi nói', 'Bước nào xong thì có dấu tích. Bấm vào một bước để mở thẳng bước đó.'],
-    ['home', '.days', 'Mỗi đề nói học 3 ngày', 'Ngày 1 nói thử, ngày 2 nghe và đọc bài mẫu, ngày 3 nói trọn mà không nhìn bài.'],
-    ['home', '.week', 'Tuần này đã học mấy ngày', 'Dấu tích là đủ bốn kĩ năng, 1/4 đến 3/4 là mới học một phần, dấu gạch là ngày không học.'],
-    ['exams', '.page-head', 'Luyện đề ETS', 'Thêm đề bạn có, gồm file nghe, PDF và đáp án. Bấm vào một đề để chọn phần muốn làm, hoặc thi thử cả đề.'],
-    ['exams', '.tabs', 'Bốn kiểu luyện', 'Nghe và đọc có chấm điểm ngay. Nói và viết theo dạng TOEIC, làm xong nhờ Gemini chấm. Chép chính tả để luyện tai.'],
+    ['home', '.days', 'Mỗi đề nói học 3 ngày', 'Ngày 1 nói thử, ngày 2 đọc bài mẫu, ngày 3 nói trọn mà không nhìn bài.'],
+    ['home', '.week', 'Tuần này đã học mấy ngày', 'Dấu tích là đủ đọc, nói, viết. 1/3 và 2/3 là mới học một phần, dấu gạch là ngày không học.'],
+    ['exams', '.page-head', 'Luyện đề ETS', 'Thêm đề bạn có, gồm PDF và đáp án. Bấm vào một đề để chọn phần muốn làm, hoặc thi thử cả đề.'],
+    ['exams', '.tabs', 'Ba kiểu luyện', 'Đọc có chấm điểm ngay. Nói và viết theo dạng TOEIC, làm xong nhờ Gemini chấm.'],
     ['topics', '.topic-list button', 'Xem lại từng đề', 'Bấm vào một đề để xem số chỗ bí qua từng ngày. Bí là chỗ quên từ, phải chen tiếng Việt.'],
     ['grammar', '.groups .panel', 'Ngữ pháp để tra khi cần', 'Mỗi bài có công thức, lỗi hay gặp và 4 câu luyện nói.'],
     ['stats', 'main > :nth-child(2)', 'Xem mình sai ở đâu', 'Biểu đồ đúng sai theo ngày, Part hay sai, điểm nói và viết, bài ngữ pháp hay sai và số chỗ bí.'],
     ['sentences', '.page-head', 'Câu đã lưu', 'Câu Gemini sửa cho bạn, câu ngữ pháp và từ bạn lưu khi làm đề nằm ở đây. App tự nhắc ôn đúng ngày.'],
     ['sentences', 'main > .panel:last-child', 'Mỗi tuần sao lưu một lần', 'Dữ liệu chỉ nằm trên máy này. Lưu một file ra chỗ khác để không bị mất.'],
-    ['home', '.head-actions', 'Quên thì xem lại ở đây', 'Lịch cho biết ngày nào học đề nào. Cách dùng mở lại phần hướng dẫn này.'],
+    ['home', '.head-actions', 'Quên thì xem lại ở đây', 'Lịch cho biết ngày nào học đề nào. Muốn xem lại hướng dẫn thì bấm Cách dùng.'],
 ]
 
 export async function startTour() {

@@ -1,9 +1,10 @@
 <script>
     import { app } from './app.svelte.js'
-    import { SCREENS, VERSION } from './lib/labels.js'
+    import { VERSION } from './lib/labels.js'
     import Button from './components/Button.svelte'
-    import Icon from './components/Icon.svelte'
+    import Menu from './components/Menu.svelte'
     import Panel from './components/Panel.svelte'
+    import Topbar from './components/Topbar.svelte'
     import Dialog from './components/Dialog.svelte'
     import Overlay from './overlays/Overlay.svelte'
     import Home from './screens/Home.svelte'
@@ -20,25 +21,32 @@
     $effect(() => {
         document.documentElement.classList.toggle('no-scroll', !!app.overlay)
     })
+    $effect(() => {
+        const { dataset, style } = document.documentElement
+        dataset.theme = app.isDark ? 'dark' : 'light'
+        style.fontSize = app.textSize + 'px'
+        for (const meta of document.querySelectorAll('meta[name="theme-color"]')) meta.content = app.isDark ? '#111827' : '#ffffff'
+    })
 </script>
 
 <svelte:window onkeydown={(e) => e.key === 'Escape' && app.dismiss()} />
 
-<nav aria-label="Các màn hình">
-    <strong class="brand">EnglishGym <small>{VERSION}</small></strong>
-    {#each SCREENS as [key, name, icon]}
-        <button class="to-{key}" aria-current={app.screen === key ? 'page' : null} onclick={() => app.goTo(key)}><Icon name={icon} /><span>{name}</span></button>
-    {/each}
-</nav>
-
-{#if app.ready}
-    <main class={app.screen}><View /></main>
-    {#if app.overlay}<Overlay />{/if}
-{:else if app.loadError}
-    <main><Panel title="Không đọc được dữ liệu trên máy">
-        <p>{app.loadError}</p>
-        <div class="row"><Button onclick={() => location.reload()}>Tải lại trang</Button></div>
-    </Panel></main>
+<Menu />
+<div class={['page', { folded: app.look.folded }]}>
+    <Topbar />
+    {#if app.ready}
+        <main class={app.screen}><View /></main>
+    {:else if app.loadError}
+        <main><Panel title="Không đọc được dữ liệu trên máy">
+            <p>{app.loadError}</p>
+            <div class="row"><Button onclick={() => location.reload()}>Tải lại trang</Button></div>
+        </Panel></main>
+    {/if}
+    <footer class="foot">© {new Date().getFullYear()} EnglishGym<span class="badge">{VERSION}</span></footer>
+</div>
+{#if app.ready && app.overlay}<Overlay />{/if}
+{#if app.waitingUpdate && !app.overlay}
+    <div class="update" role="status"><p>Có bản mới.</p><Button kind="soft" onclick={() => app.useUpdate()}>Dùng ngay</Button></div>
 {/if}
 {#if app.dialog}<Dialog />{/if}
 {#if app.toast}<p class="toast" role="status">{app.toast}</p>{/if}

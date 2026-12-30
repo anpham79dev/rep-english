@@ -3,6 +3,7 @@
     import { STATUS_LABELS, WEEK_LABELS } from '../lib/labels.js'
     import { clock, longDate } from '../lib/format.js'
     import Button from '../components/Button.svelte'
+    import PageHead from '../components/PageHead.svelte'
     import Icon from '../components/Icon.svelte'
     import LinkRow from '../components/LinkRow.svelte'
     import Panel from '../components/Panel.svelte'
@@ -18,13 +19,10 @@
     const retryTopics = $derived(['buffer', 'weekend', 'finished'].includes(plan.kind) ? app.allTopics.filter((t) => t.status === 'retry') : [])
 </script>
 
-<header class="page-head">
-    <h1>{longDate(app.today)}</h1>
-    <div class="head-actions">
-        <Button kind="soft" icon="calendar-days" onclick={() => app.openCalendar()}>Lịch</Button>
-        <Button kind="soft" icon="circle-help" onclick={() => (app.overlay = 'guide')}>Cách dùng</Button>
-    </div>
-</header>
+<PageHead title={longDate(app.today)}>
+    <Button kind="soft" icon="calendar-days" onclick={() => app.openCalendar()}>Lịch</Button>
+    <Button kind="soft to-guide" icon="circle-help" onclick={() => (app.overlay = 'guide')}>Cách dùng</Button>
+</PageHead>
 
 <Skills />
 
@@ -62,7 +60,7 @@
     <div class="col">
         <Panel title="Tuần này" class="week">
             <ol>
-                {#each app.week as d (d.date)}<li class={['day-' + d.status, { today: d.date === app.today }]} title={WEEK_LABELS[d.status]}><span>{d.weekday}</span><i>{#if d.status === 'full'}<Icon name="check" />{:else if d.status === 'partial'}{d.count}/4{:else if d.status === 'missed'}<Icon name="minus" />{/if}</i></li>{/each}
+                {#each app.week as d (d.date)}<li class={['day-' + d.status, { today: d.date === app.today }]} title={WEEK_LABELS[d.status]}><span>{d.weekday}</span><i>{#if d.status === 'full'}<Icon name="check" />{:else if d.status === 'partial'}{d.count}/3{:else if d.status === 'missed'}<Icon name="minus" />{/if}</i></li>{/each}
             </ol>
             <p>Đã học {app.streak.daysThisWeek} ngày, mục tiêu là 4.{app.streak.weeks ? ` Đạt ${app.streak.weeks} tuần liên tiếp.` : ''}</p>
         </Panel>

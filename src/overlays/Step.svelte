@@ -2,6 +2,7 @@
     import { app } from '../app.svelte.js'
     import { clock } from '../lib/format.js'
     import Button from '../components/Button.svelte'
+    import Corrections from '../components/Corrections.svelte'
     import Pair from '../components/Pair.svelte'
     import RuleCard from '../components/RuleCard.svelte'
     import StepPage from '../components/StepPage.svelte'
@@ -17,8 +18,8 @@
 <StepPage {title} {hint} action={app.inSession ? 'Tiếp tục' : 'Xong'} onaction={() => (app.inSession ? app.finishStep() : app.close())}>
     {#if key === 'card'}
         <RuleCard card={app.cardOf(topicId)} />
-    {:else if key === 'listen' || key === 'read'}
-        {#key key}<Passage {topicId} reading={key === 'read'} />{/key}
+    {:else if key === 'read'}
+        <Passage {topicId} />
     {:else if key === 'speak' && app.todayTake}
         {const { seconds, stuckCount } = $derived(app.todayTake)}
         <p>Đã nói {clock(seconds)}{stuckCount != null ? `, bí ${stuckCount} chỗ` : ''}.</p>
@@ -30,7 +31,7 @@
         <p>{take.stuckCount ? `Bạn bí ${take.stuckCount} chỗ. Xem kỹ các câu dưới đây, bấm vào câu để nghe.` : 'Bạn không bí chỗ nào.'}</p>
         {#if take.mistakes?.length}
             <h3>Lỗi ngữ pháp</h3>
-            {#each take.mistakes as { wrong, right, vi }}<div class="correction" lang="en"><s>{wrong}</s><b>{right}</b><small lang="vi">{vi}</small></div>{/each}
+            <Corrections items={take.mistakes} />
         {/if}
         {#if take.sentences?.length}
             <h3>Câu bạn đã bí</h3>

@@ -2,15 +2,15 @@
     import { app } from '../app.svelte.js'
     import { STATUS_LABELS } from '../lib/labels.js'
     import Button from '../components/Button.svelte'
+    import PageHead from '../components/PageHead.svelte'
     import Panel from '../components/Panel.svelte'
     import Pips from '../components/Pips.svelte'
     import Thumb from '../components/Thumb.svelte'
 </script>
 
-<header class="page-head"><div>
-    <h1>Nói 15 đề</h1>
-    <p>Đã đạt {app.passedCount} đề. Một đề đạt khi nói đủ giờ ở ngày 3 mà bí tối đa 1 chỗ.</p>
-</div><Button kind="soft" icon="library" onclick={() => app.goTo('sentences')}>Câu đã lưu</Button></header>
+<PageHead title="Nói 15 đề" note="Đã đạt {app.passedCount} đề. Một đề đạt khi nói đủ giờ ở ngày 3 mà bí tối đa 1 chỗ.">
+    <Button kind="soft" icon="library" onclick={() => app.goTo('sentences')}>Câu đã lưu</Button>
+</PageHead>
 
 <Panel class="topic-list">
     {#each app.allTopics as t (t.id)}

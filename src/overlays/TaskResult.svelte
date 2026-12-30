@@ -3,6 +3,7 @@
     import { app } from '../app.svelte.js'
     import { maxScore, taskScore } from '../lib/core.js'
     import Button from '../components/Button.svelte'
+    import Corrections from '../components/Corrections.svelte'
     import Icon from '../components/Icon.svelte'
     import TaskPrompt from '../components/TaskPrompt.svelte'
     import StepPage from '../components/StepPage.svelte'
@@ -21,7 +22,7 @@
         <p class="muted">Gemini chấm theo thang của ETS, chỉ để tham khảo.</p>
         {#if t.review.mistakes.length}
             <h3>Câu cần sửa</h3>
-            {#each t.review.mistakes as { wrong, right, vi }}<p class="correction" lang="en"><s>{wrong}</s><b>{right}</b><small lang="vi">{vi}</small></p>{/each}
+            <Corrections items={t.review.mistakes} />
         {/if}
         <h3>Bài mẫu để học theo</h3>
         <div class="exam-text" lang="en"><p>{t.review.model}</p></div>
@@ -31,7 +32,7 @@
         <ol class="numbered">
             <li><p>{speaking ? (result.canShare ? 'Bấm nút dưới, chọn Gemini, rồi dán lời nhắn và gửi.' : 'Bấm nút dưới, mở Gemini, gắn file vừa tải, dán lời nhắn rồi gửi.') : 'Bấm nút dưới, mở Gemini, dán rồi gửi.'}</p>
                 <Button kind="soft" icon="send" disabled={speaking && !result.hasFile} onclick={() => app.sendTask()}>{sendLabel}</Button></li>
-            <li><p>Chép cả câu trả lời của Gemini, quay lại đây và bấm nút cam ở cuối.</p></li>
+            <li><p>Chép cả câu trả lời của Gemini, quay lại đây và bấm nút xanh ở cuối.</p></li>
         </ol>
         {#if result.error}<p class="error" role="alert">{result.error}</p>{/if}
         <details open={!!result.error}><summary>Dán bằng tay<Icon name="chevron-down" /></summary>

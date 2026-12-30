@@ -2,6 +2,7 @@
     import { app } from '../app.svelte.js'
     import { LESSON_GROUPS } from '../lib/grammar.js'
     import Button from '../components/Button.svelte'
+    import PageHead from '../components/PageHead.svelte'
     import Icon from '../components/Icon.svelte'
     import Panel from '../components/Panel.svelte'
     import Crawl from './Crawl.svelte'
@@ -17,7 +18,7 @@
 {#if app.openedLesson}
     <Lesson />
 {:else}
-    <header class="page-head"><h1>Ngữ pháp</h1><Button kind="soft" icon="list-plus" onclick={() => app.getNewQuestions()}>Lấy bài mới</Button></header>
+    <PageHead title="Ngữ pháp"><Button kind="soft" icon="list-plus" onclick={() => app.getNewQuestions()}>Lấy bài mới</Button></PageHead>
     {#if import.meta.env.DEV}<Crawl />{/if}
     <div class="groups">
         {#each LESSON_GROUPS as [name, ids] (name)}

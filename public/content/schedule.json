@@ -4,8 +4,8 @@
   "topicNames": {"1":"Giới thiệu bản thân","2":"Công việc và một ngày làm việc","3":"Nơi đang sống hoặc quê mình","4":"Cuối tuần thường làm gì","5":"Lần thắng giải hackathon năm 2023","6":"Một chuyến đi đáng nhớ","7":"Một bug khó đã sửa","8":"Báo tiến độ và chỗ đang kẹt","9":"Điểm mạnh, điểm yếu","10":"Vì sao chọn nghề lập trình web","11":"Một dự án tự làm","12":"Dùng AI khi code","13":"Một bộ phim, game hoặc cuốn sách","14":"Giải thích Vue cho người mới","15":"Một request đi từ trình duyệt tới database"},
   "steps": {
     "1": ["Ôn flashcard, 3 phút","Đọc thẻ ngữ pháp, 3 phút","Nói, bí thì chen tiếng Việt, 1 đến 2 phút","Gửi Gemini và đọc câu sửa, 6 phút","Nói lại, 2 phút"],
-    "2": ["Ôn flashcard, 3 phút","Nghe bài và trả lời 2 câu hỏi, 3 phút","Đọc bài và xem 4 từ mới, 4 phút","Luyện 4 câu ngữ pháp, 2 phút","Nói lại và đếm chỗ bí, 2 phút"],
-    "3": ["Nghe lại bài và nói theo, 3 phút","Ôn câu của đề, 3 phút","Nói hết giờ, không nhìn gì, 2 phút","Gửi Gemini và ghi số chỗ bí, 6 phút"]
+    "2": ["Ôn flashcard, 3 phút","Đọc bài, trả lời 2 câu hỏi và xem 4 từ mới, 6 phút","Luyện 4 câu ngữ pháp, 2 phút","Nói lại và đếm chỗ bí, 2 phút"],
+    "3": ["Ôn câu của đề, 3 phút","Nói hết giờ, không nhìn gì, 2 phút","Gửi Gemini và ghi số chỗ bí, 6 phút"]
   },
   "sessions": [
     {"topicId":1,"day":1,"plannedDate":"2027-01-04","extras":[{"name":"Bài tập ngữ pháp","link":"https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple-be"},{"name":"Nghe VOA Level 1 bài 16: Where Are You From?","link":"https://learningenglish.voanews.com/a/3355849.html"}]},
