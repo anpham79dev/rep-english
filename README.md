@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="public/assets/readme-img.png" alt="rep-english" width="100%">
+</p>
+
+
 # rep-english
 
 Web tĩnh luyện bốn kĩ năng nghe, đọc, nói, viết trong 12 tuần, từ 4/1 đến 28/3/2027. Nghe và đọc luyện bằng đề ETS, nói luyện bằng 15 đề của mình, nói và viết theo dạng TOEIC thì nhờ Gemini chấm. Làm bằng Svelte 5 và Vite. Không server, không đăng nhập. Dữ liệu nằm trong IndexedDB trên máy.
