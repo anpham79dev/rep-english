@@ -17,7 +17,9 @@ function serviceWorker() {
                 .sort()
             const hash = createHash('sha256')
             for (const f of files) hash.update(f).update(readFileSync('dist/' + f))
-            const list = files.map((f) => (f === 'index.html' ? './' : f))
+            // Kho đề cá nhân nặng cả trăm MB và đã nằm trong IndexedDB, nên không giữ thêm một bản.
+            // Chữ dạng .woff chỉ dành cho trình duyệt rất cũ.
+            const list = files.filter((f) => !/^build\/exam.*\.(json|pdf)$|\.woff$/.test(f)).map((f) => (f === 'index.html' ? './' : f))
             const code = readFileSync('src/sw.js', 'utf8')
                 .replace('__VERSION__', hash.digest('hex').slice(0, 10))
                 .replace("'__FILES__'", JSON.stringify(list))
