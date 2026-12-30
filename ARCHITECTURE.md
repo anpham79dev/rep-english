@@ -41,18 +41,18 @@ Chỉ khi chạy npm run dev:
 
 ## 3. Màn hình và lớp phủ
 
-`app.screen` là màn đang mở: `home`, `exams`, `topics`, `grammar`, `stats`, `sentences`. Điện thoại hiện 5 tab, `sentences` mở từ màn Nói 15 đề.
+`app.screen` là màn đang mở: `home`, `exams`, `topics`, `grammar`, `stats`, `sentences`. Máy tính có thanh bên đủ 6 màn, gập lại được. Điện thoại hiện 5 tab ở đáy, `sentences` mở từ màn Nói 15 đề. `Topbar` có nút nền sáng tối và cỡ chữ. Mỗi màn mở đầu bằng `PageHead`.
 
 `app.overlay` là lớp phủ đang mở, chỉ có một lớp mỗi lúc. `Overlay.svelte` chọn component theo tên này.
 
 | Nhóm | Lớp phủ |
 | --- | --- |
 | Buổi nói 15 đề | `step`, `speak`, `send`, `review`, `finished` |
-| Đề nghe đọc | `examSetup`, `exam`, `testForm`, `dictation` |
+| Đề đọc | `examSetup`, `exam`, `testForm` |
 | Nói và viết TOEIC | `speaking`, `writing`, `taskResult` |
 | Khác | `calendar`, `topic`, `handsFree`, `guide` |
 
-`app.close()` là lối ra chung: dừng tiếng, lưu bài thi đang làm, lưu lượt chép chính tả, bỏ lượt thi nói dở. Lớp phủ mới có việc phải dọn thì thêm vào đây.
+`app.close()` là lối ra chung: dừng tiếng, lưu bài thi đang làm, bỏ lượt thi nói dở. Lớp phủ mới có việc phải dọn thì thêm vào đây.
 
 ## 4. Dữ liệu
 
@@ -64,8 +64,8 @@ Chỉ khi chạy npm run dev:
 | `takes` | Một lần nói | `topicId`, `kind` (1, 2, 3 hoặc `recheck`), `date`, `seconds`, `stuckCount`, `transcript`, `mistakes`, `sentences` |
 | `sentences` | Một câu để ôn | `kind` (`stuck`, `grammar`, `word`, `phrase`), `topicId`, `vi`, `en`, `level`, `dueDate`, `hidden` |
 | `questions` | Lịch sử làm một câu ngữ pháp | `lesson`, `attempts`, `correctCount`, `lastCorrect`, `history` theo ngày |
-| `tests` | Một đề nghe đọc | `name`, `key`, `items`, `script`, `answers`, `done`, `spent`, `past`, `flags`, `marks` |
-| `tasks` | Một lần nói, viết, chép chính tả, hoặc một bộ đề cào về | `kind` (`speaking`, `writing`, `dictation`, `set`), `setId`, `numbers`, `texts`, `review`, `date` |
+| `tests` | Một đề | `name`, `key`, `items`, `script`, `answers`, `done`, `spent`, `past`, `flags`, `marks` |
+| `tasks` | Một lần nói, viết, hoặc một bộ đề cào về. Mục `dictation` là của bản cũ, vẫn tính vào ngày học | `kind` (`speaking`, `writing`, `dictation`, `set`), `setId`, `numbers`, `texts`, `review`, `date` |
 | `audio` | File, không vào bản sao | Xem bảng dưới |
 
 Câu gặp trong đề có `topicId` bằng 0 vì không thuộc đề nói nào.
@@ -74,13 +74,12 @@ Câu gặp trong đề có `topicId` bằng 0 vì không thuộc đề nói nào
 | --- | --- |
 | `<takeId>` | Bản ghi một lần nói, mỗi đề giữ bản đầu và bản cuối |
 | `draft` | Bản nháp, lưu lại 5 giây một lần khi đang ghi |
-| `<testId>:audio`, `<testId>:pdf` | File nghe và PDF của đề |
+| `<testId>:pdf` | PDF của đề. `<testId>:audio` là file nghe của bản cũ, không dùng nữa |
 | `task-<taskId>:<số câu>` | Bản ghi từng câu thi nói |
-| `ets-sw:<trang>` | Hình trong đề mẫu nói và viết của ETS |
 
 ### 4.2. localStorage
 
-Khoá có tiền tố `eg:`. Đây là thứ mất cũng không sao và không vào bản sao: `stepsDone` (bước đã xong trong ngày), `choice` (buổi tự chọn), `quizDraft`, `draft:<setId>` (bài đang viết dở), `guideSeen`, `lastBackup`.
+Khoá có tiền tố `eg:`. Đây là thứ mất cũng không sao và không vào bản sao: `stepsDone` (bước đã xong trong ngày), `choice` (buổi tự chọn), `quizDraft`, `draft:<setId>` (bài đang viết dở), `guideSeen`, `lastBackup`, `look` (nền sáng tối, cỡ chữ, thanh bên gập).
 
 ### 4.3. Quy tắc
 
@@ -92,17 +91,17 @@ Khoá có tiền tố `eg:`. Đây là thứ mất cũng không sao và không v
 
 ### 4.4. Nội dung có sẵn
 
-`public/content/` chỉ đọc và đi kèm bản build: `schedule.json` (lịch), `samples.json` (bài mẫu 15 đề), `lessons/`, `questions/`, `tasks.json` và `photos/` (bộ nói và viết), `credits.txt` (nguồn). Khi Gemini chưa viết bài cho một đề thì `topicOf()` dùng bài mẫu.
+`public/content/` chỉ đọc và đi kèm bản build: `schedule.json` (lịch), `samples.json` (bài mẫu 15 đề), `lessons/`, `questions/`, `tasks.json` (bộ nói và viết), `credits.txt` (nguồn). Khi Gemini chưa viết bài cho một đề thì `topicOf()` dùng bài mẫu.
 
 ## 5. Luồng chính
 
 ### 5.1. Màn Hôm nay
 
-`app.skills` dựng bốn thẻ, mỗi thẻ một việc:
+`app.skills` dựng ba thẻ, mỗi thẻ một việc:
 
 | Thẻ | Lấy từ |
 | --- | --- |
-| Nghe, Đọc | `nextBlock()`: phần đề chưa làm kế tiếp |
+| Đọc | `nextBlock()`: phần đọc chưa làm kế tiếp |
 | Nói | `todayPlan()`: buổi chưa học kế tiếp trong lịch 15 đề |
 | Viết | `nextTask()`: dạng câu viết chưa làm kế tiếp |
 
@@ -116,9 +115,9 @@ startSession ─► bước chưa xong ─► finishStep ─► bước kế ─
         speak ─► send (Gemini) ─► parseFeedback ─► takes, topics, sentences
 ```
 
-Mỗi đề học ba ngày, các bước của từng ngày nằm ở `STEP_KEYS`. `parseFeedback` thiếu phần nào thì báo và không lưu gì.
+Mỗi đề học ba ngày, các bước của từng ngày nằm ở `STEP_KEYS`. Bước đọc bài mẫu gồm cả hai câu hỏi hiểu bài (`ReadingQuestion`), điểm vẫn lưu ở `listenAnswers` và `listenScore` như bản cũ. `parseFeedback` thiếu phần nào thì báo và không lưu gì.
 
-### 5.3. Làm đề nghe đọc
+### 5.3. Làm đề đọc
 
 ```text
 openExamSetup ─► startExam ─► mergeBlocks ─► openExam ─► submitExam ─► gradeBlock
@@ -127,14 +126,13 @@ openExamSetup ─► startExam ─► mergeBlocks ─► openExam ─► submitE
                   cũ vào past
 ```
 
-- Đề 200 câu chia thành 8 phần (`BLOCKS`). Đề có `format: 'toeic-lr'` và đề mô phỏng `gym-mock-*` thì chia theo 7 Part (`MOCK_PARTS`), cộng lại đúng 120 phút. Phòng thi luôn chạy trên một khối, kể cả khi làm nhiều phần hay cả đề. Kết quả vẫn lưu theo từng phần trong `done`.
-- **Luyện tập:** nghe lại được, lưu được từ, thoát ra thì lần sau làm tiếp.
-- **Thi thử:** cả đề, mỗi đoạn nghe phát một lần, hết giờ tự nộp.
+- Đề 200 câu chia thành 8 phần (`BLOCKS`). Đề có `format: 'toeic-lr'` và đề mô phỏng `gym-mock-*` thì chia theo 7 Part (`MOCK_PARTS`), cộng lại đúng 120 phút. `blocksOf()` chỉ đưa ra phần đọc. Đề giấy, tức đề không có `items` và `script`, thì có thêm phần nghe để gõ đáp án. Kết quả nghe đã làm ở bản cũ vẫn tính vào thống kê và ngày học. Phòng thi luôn chạy trên một khối, kể cả khi làm nhiều phần hay cả đề. Kết quả vẫn lưu theo từng phần trong `done`.
+- **Luyện tập:** lưu được từ, thoát ra thì lần sau làm tiếp.
+- **Thi thử:** cả đề, hết giờ tự nộp.
 - **Làm lại câu sai** (`retry`) chỉ để luyện, không ghi vào kết quả.
 - **Tô và ghi chú:** `marks` giữ vị trí chữ trong phần tử có `data-mark`. `marks.js` vẽ bằng CSS Highlight, không chèn thẻ mới vào nội dung Svelte đang giữ. Trình duyệt không hỗ trợ thì chữ không có màu, ghi chú vẫn lưu.
-- Ảnh nằm ngay trong đề dạng `data:` (`script[].photo`, `items[].photo`). Lời giải ở `explanation`.
+- Đề nạp vào đi qua `textOnly()` để bỏ ảnh. Lời giải ở `explanation`.
 - `level` (Cơ bản, Trung bình, Nâng cao) ước tính từ số từ của bài đọc và lời thoại, dùng để lọc danh sách.
-- Đề không có file nghe thì `voice.readScript()` đọc lời thoại, mỗi vai một giọng.
 
 ### 5.4. Nói và viết TOEIC
 
@@ -142,10 +140,10 @@ Mọi bộ đề, tự soạn hay cào về, dùng chung một dạng:
 
 ```text
 { id, kind: 'speaking' | 'writing', name,
-  items: { <số câu>: { text, intro, info, words, task, image | stored, scene } } }
+  items: { <số câu>: { text, intro, info, words, task, scene } } }
 ```
 
-`image` là file trong `content/photos/`, `stored` là khoá trong kho `audio`. `scene` tả hình bằng chữ để Gemini biết trong hình có gì. Bộ có thể thiếu câu, `taskGroups()` chỉ lấy câu có thật.
+Câu có `scene` là câu tả ảnh của bản cũ, `scene` tả hình bằng chữ. `taskGroups()` bỏ qua các câu này và câu bị thiếu. Chúng còn trong dữ liệu để mở lại được bài đã làm.
 
 - **Nói:** `startSpeaking()` đi qua từng câu theo các chặng `read`, `listen`, `prepare`, `talk`. Thời gian lấy từ `speakingTimes()`. Mỗi câu lưu một bản ghi, cuối cùng `mergeToWav()` ghép thành một file WAV để chỉ phải gửi một lần. Thoát giữa chừng thì xoá các bản ghi của lượt đó.
 - **Viết:** chữ đang gõ lưu ngay vào `localStorage`, nộp mới vào `tasks`.
@@ -163,7 +161,7 @@ Câu mới hẹn vào hôm sau. Bật ra được thì hẹn xa dần 1, 3, 7, 1
 | --- | --- | --- |
 | `/api/crawl` | Các bước `1-download` đến `7-export` | Câu ngữ pháp, ghi vào `public/content/questions/` |
 | `/api/exams` | `exams.mjs`, `full-tests.mjs` (đề mô phỏng), `papers.mjs` (990English) | Đề nghe đọc, trả thẳng cho trình duyệt |
-| `/api/tasks` | `tasks.mjs` | Đề mẫu nói và viết của ETS, trả thẳng cho trình duyệt |
+| `/api/tasks` | `tasks.mjs` | Đề mẫu nói và viết của ETS, chỉ lấy chữ, trả thẳng cho trình duyệt |
 
 **Hai loại nguồn, hai cách xử lý:**
 
@@ -175,7 +173,8 @@ Câu mới hẹn vào hôm sau. Bật ra được thì hẹn xa dần 1, 3, 7, 1
 ## 7. Build và chạy ngoại tuyến
 
 - `vite.config.js` build ra `dist/`, rồi điền danh sách file và mã băm nội dung vào `sw.js`.
-- `sw.js` lấy từ mạng trước, mất mạng mới dùng bản đã lưu. Nhờ vậy sửa web xong là máy khác có bản mới. Chạy `npm run dev` thì service worker bị gỡ.
+- `sw.js` mở app từ bản đã lưu trước, nên mạng treo hay mất vẫn vào được ngay. Bản mới tải ngầm rồi chờ. `watchForUpdate()` trong `main.js` thấy bản chờ thì đặt `app.waitingUpdate`, màn hình hiện "Có bản mới". Bấm Dùng ngay thì bản mới thay bản cũ và trang tải lại. Đang mở lớp phủ thì chưa hiện, để không ngắt bài đang làm.
+- Chạy `npm run dev` thì service worker bị gỡ.
 - Vercel chạy `npm run build` theo `vercel.json`. Ghi âm cần HTTPS hoặc `localhost`.
 - Giữ cổng 3000 khi chạy trên máy, vì IndexedDB gắn với địa chỉ. Đổi cổng là không thấy dữ liệu cũ. `localhost` và bản trên Vercel cũng là hai kho riêng, chuyển qua lại bằng bản sao.
 
@@ -183,7 +182,8 @@ Câu mới hẹn vào hôm sau. Bật ra được thì hẹn xa dần 1, 3, 7, 1
 
 | Lệnh | Kiểm gì |
 | --- | --- |
-| `npm test` | Luật trong `core.js` |
+| `npm test` | Luật trong `core.js` và code nền của bản 4 |
+| `npm run check` | Kiểu dữ liệu, luật tầng, rồi `npm test` |
 | `cd tools/crawler && npm test` | Tách bài giảng, lọc câu, đọc đề ETS |
 | `npm run build` | Lỗi biên dịch |
 
@@ -199,3 +199,19 @@ Giao diện, ghi âm và giọng đọc không có test tự động. Sửa giao
 | Một đối tượng `app` | Các màn dùng chung gần hết trạng thái, chia nhiều store thì phải nối lại với nhau |
 | Lịch ôn cố định | Vài trăm câu thì không cần thuật toán phức tạp |
 | Không quy điểm ra thang 990 | Cách quy đổi thay đổi theo từng đề, số tự tính dễ gây hiểu nhầm |
+
+## 10. Code nền của bản 4
+
+Viết bằng TypeScript, đi kèm [docs/plan.md](docs/plan.md). Đã có test, chưa màn nào dùng. App vẫn chạy trên `app.svelte.js` và kho `englishgym`. Kho mới tên `englishgym4`, tách hẳn kho cũ.
+
+| Thư mục | Việc |
+| --- | --- |
+| `src/contracts/` | Dạng dữ liệu dùng chung: bài, sự kiện, việc chờ |
+| `src/core/` | Luật thuần: chấm câu, nhóm lỗi, mức, hạn mức |
+| `src/data/` | Kho `englishgym4`. `record()` ghi một sự kiện và cộng luôn số liệu trong một transaction, `rebuild()` tính lại từ đầu |
+| `src/jobs/` | Hàng đợi việc chạy ngầm, hỏng thì hẹn làm lại |
+| `src/ai/` | Gọi Gemini, kiểm câu trả lời, nhớ kết quả |
+| `src/worker.ts`, `src/calc.ts` | Việc tính nặng chạy ở luồng riêng |
+| `src/ui/`, `src/app/` | Danh sách dài, khung bắt lỗi từng phòng. `ROOMS` đang trống |
+
+Tầng nào được gọi tầng nào do `tools/check-imports.ts` kiểm. Sự kiện chỉ ghi thêm, không sửa. Muốn bỏ một việc thì ghi sự kiện `void`.
