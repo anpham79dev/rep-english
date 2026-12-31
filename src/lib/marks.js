@@ -1,4 +1,4 @@
-// Tô chữ trong bài. Chỉ nhớ vị trí chữ và vẽ bằng CSS Highlight, nên không đụng tới nội dung Svelte đang giữ.
+// CSS Highlight, so Svelte's DOM is untouched
 function rangeOf(root, start, end) {
     const range = document.createRange()
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT)
@@ -20,7 +20,6 @@ export function paintMarks(marks) {
     })
     CSS.highlights.set('mark', new Highlight(...ranges))
 }
-/** Đoạn chữ đang bôi, kèm chỗ của nó. Bôi ra ngoài khung thì chỉ lấy phần trong khung. */
 export function readSelection() {
     const selection = getSelection()
     if (!selection.rangeCount || selection.isCollapsed) return null

@@ -1,5 +1,4 @@
 <script>
-    // Bài mẫu của đề: đọc, trả lời hai câu hỏi, xem từ mới
     import { app } from '../app.svelte.js'
     import Button from '../components/Button.svelte'
     import Pair from '../components/Pair.svelte'

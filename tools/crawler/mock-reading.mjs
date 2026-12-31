@@ -1,4 +1,3 @@
-// Bài đọc Part 7 tự soạn cho câu 171 đến 175 và 196 đến 200.
 export const extraReading = [
     [
         [

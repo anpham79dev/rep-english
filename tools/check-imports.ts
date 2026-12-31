@@ -1,4 +1,3 @@
-// Canh luật ai được gọi ai. Sai là test đỏ, khỏi phải nhớ.
 import { readdirSync, readFileSync } from 'node:fs'
 import { join, posix, relative, sep } from 'node:path'
 
@@ -26,7 +25,7 @@ export function check(root: string): string[] {
             bad.push(`${from} chèn thẳng HTML, chữ do AI viết có thể chạy mã`)
         if (/^import (?!type\b)[^\n]*contracts\/item/m.test(code))
             bad.push(`${from} phải dùng import type với contracts/item, không thì Zod lọt vào web`)
-        if (!(layer! in MAY)) continue // code cũ và file ở gốc src: main, worker
+        if (!(layer! in MAY)) continue
         for (const [, path] of code.matchAll(/(?:from|import\(?)\s*'(\.[^']+)'/g)) {
             const to = posix.join(posix.dirname(from), path!)
             const [toLayer, toRoom] = to.split('/')

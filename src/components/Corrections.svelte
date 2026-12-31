@@ -1,5 +1,4 @@
 <script>
-    // Các câu Gemini sửa: câu sai, câu đúng, lý do
     let { items } = $props()
 </script>
 

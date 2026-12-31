@@ -28,7 +28,6 @@
         <div>
             <h2>Câu {item.n}</h2>
             <p class="muted">{task.i + 1} trên {task.numbers.length}</p>
-            <!-- Câu 8 đến 10 trong đề thật chỉ được nghe, không hiện chữ -->
             <TaskPrompt {item} hideText={item.n >= 8 && item.n <= 10} />
         </div>
         <div class="recorder">

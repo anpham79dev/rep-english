@@ -179,7 +179,6 @@ test('thống kê câu đúng sai', () => {
     q = c.recordAnswer(q, false, '2027-01-05')
     assert.deepEqual(q.history, { '2027-01-04': [2, 1], '2027-01-05': [1, 0] })
     const right = c.recordAnswer({ id: 2, lesson: 3 }, true, '2027-01-05')
-    // Câu làm từ trước khi có history vẫn tính vào tổng.
     const old = { id: 3, lesson: 3, attempts: 1, correctCount: 0, lastCorrect: false }
     const s = c.quizStats([q, right, old, { ...q, id: 4, discarded: true }, { id: 5, lesson: 9 }], '2027-01-05', [], 3)
     assert.deepEqual(s.days.map((d) => [d.right, d.wrong]), [[0, 0], [1, 1], [1, 1]])
@@ -198,7 +197,6 @@ test('luyện đề: chia phần, chấm, làm lại', () => {
     assert.equal(c.nextBlock([short], 'listen').block.key, 'l1')
     assert.equal(c.nextBlock([short], 'read'), null)
     assert.equal(c.nextBlock([short, full], 'read').test.id, 'a')
-    // Phần nghe chưa nộp thì chưa tính.
     assert.deepEqual(c.examAnswers([short]).map((x) => [x.n, x.part, x.right, x.date]), [[101, 5, true, '2027-01-05'], [102, 5, false, '2027-01-05']])
     const again = c.restartBlock(short, c.blocksOf(short)[1])
     assert.deepEqual([again.answers, again.done], [{ 7: 'A' }, {}])
@@ -235,7 +233,6 @@ test('bài nói và viết: dạng câu, lời nhắn, tách điểm', () => {
     const review = c.parseReview(reply, 'writing', [1])
     assert.deepEqual([review.missing, review.scores[1].score, review.mistakes[0].right, review.model, review.sentences.length], [[], 2, 'A man reads', 'A man is reading.', 1])
     assert.deepEqual(c.taskScore({ kind: 'writing', numbers: [1], review }), { got: 2, max: 3 })
-    // Điểm vượt thang hoặc thiếu câu thì không nhận.
     assert.deepEqual(c.parseReview('DIEM\n1 => 9 => x', 'writing', [1]).missing, ['DIEM', 'LOI', 'MAU', 'CAU'])
     assert.deepEqual([...c.studyDays([], [], [{ kind: 'writing', date: 'a' }, { kind: 'dictation', date: 'a' }]).get('a')], ['write', 'listen'])
     assert.deepEqual([1, 4, 5, 7, 8, 10, 11].map((n) => c.speakingTimes(n)[1]), [45, 30, 15, 30, 15, 30, 60])
@@ -260,7 +257,6 @@ test('mở bản sao: mục mới hơn thắng, file hỏng thì không ghi', ()
     const existing = { ...empty, sentences: [{ id: 'a', updatedAt: 5 }, { id: 'b', updatedAt: 1 }] }
     const file = { app: 'englishgym', ...empty, sentences: [{ id: 'a', updatedAt: 3 }, { id: 'b', updatedAt: 2 }, { id: 'c', updatedAt: 1 }] }
     assert.deepEqual(c.mergeBackup(existing, JSON.stringify(file)).sentences.map((x) => x.id), ['b', 'c'])
-    // Bản sao cũ chưa có tests vẫn mở được.
     assert.equal(c.mergeBackup(existing, JSON.stringify({ ...file, tests: undefined, tasks: undefined })).sentences.length, 2)
     assert.throws(() => c.mergeBackup(existing, 'hỏng'), /không đọc được/)
     assert.throws(() => c.mergeBackup(existing, '{"app":"khac"}'), /không phải bản sao/)

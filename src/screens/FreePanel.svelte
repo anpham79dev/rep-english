@@ -1,5 +1,4 @@
 <script>
-    // Ngày không có buổi học: chưa bắt đầu, nghỉ, bù, kiểm tra hoặc đã học hết
     import { app } from '../app.svelte.js'
     import Button from '../components/Button.svelte'
     import DayStrip from '../components/DayStrip.svelte'

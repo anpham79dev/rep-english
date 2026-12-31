@@ -1,5 +1,4 @@
 <script>
-    // Các bộ đề nói hoặc viết, và những bài đã làm
     import { app } from '../app.svelte.js'
     import { minutesOf, taskGroups, taskScore } from '../lib/core.js'
     import { shortDate } from '../lib/format.js'
@@ -16,7 +15,6 @@
         return score ? `${score.got}/${score.max} điểm` : 'Chờ Gemini chấm'
     }
     const attemptOf = (set, numbers) => attempts.find((t) => t.setId === set.id && numbers.every((n) => t.numbers.includes(n)))
-    // Bộ đã làm hết thì xuống cuối
     const isDone = (set) => taskGroups(set).every((g) => attemptOf(set, g.numbers))
     const sets = $derived(app.taskSets.filter((s) => s.kind === kind).sort((a, b) => isDone(a) - isDone(b)))
 </script>

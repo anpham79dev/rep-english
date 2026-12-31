@@ -1,4 +1,3 @@
-// Nút Cào bài: chạy các bước cào ngay trong server phát triển. Bản build không có phần này.
 import { spawn } from 'node:child_process'
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
@@ -8,7 +7,6 @@ const STEPS = [['1-download'], ['2-extract'], ['4-generate'], ['5-filter'], ['6-
 const SAVE_STEPS = [['6-review', 'import'], ['7-export']]
 let running = false
 
-/** Các lô đã xuất mà chưa có câu trả lời. */
 const pendingBatches = () =>
     !existsSync(resolve('work/review/')) ? [] : readdirSync(resolve('work/review/'))
         .filter((f) => f.endsWith('.prompt.txt') && !existsSync(resolve('work/review/' + f.replace('.prompt.', '.answer.'))))
@@ -32,7 +30,7 @@ async function readBody(req) {
 
 async function handle(req, res) {
     if (req.method === 'GET') return res.setHeader('Content-Type', 'application/json').end(JSON.stringify(pendingBatches()))
-    // Header riêng buộc trình duyệt hỏi trước, nên trang web khác không gọi lén được.
+    // the header forces a preflight against other sites
     if (req.method !== 'POST' || req.headers['x-englishgym'] !== '1') return res.writeHead(403).end()
     if (running) return res.writeHead(409).end('Đang chạy rồi, đợi xong đã.')
     running = true
@@ -55,7 +53,6 @@ async function handle(req, res) {
 const send = (load) => async (req, res) => {
     if (req.method !== 'POST' || req.headers['x-englishgym'] !== '1') return res.writeHead(403).end()
     try {
-        // Nạp lúc bấm, để máy chưa cài thư viện cào vẫn mở được web.
         res.setHeader('Content-Type', 'application/json').end(JSON.stringify(await load()))
     } catch (e) {
         res.writeHead(500).end(e.code === 'ERR_MODULE_NOT_FOUND' ? 'chạy npm install trong tools/crawler trước.' : e.message)

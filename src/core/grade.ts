@@ -1,6 +1,5 @@
 import type { Item } from '../contracts/item.ts'
 
-/** Đưa câu về một dạng để so: hoa thường, dấu câu, dấu nháy cong, viết tắt đều không tính là sai. */
 export const plain = (s: string) =>
     s
         .toLowerCase()
@@ -15,13 +14,11 @@ export const plain = (s: string) =>
         .replace(/[^\p{L}\p{N}' ]+/gu, ' ')
         .replace(/\s+/g, ' ')
         .trim()
-/** Mọi cách viết đủ của một câu. He's là he is hoặc he has, I'd là I would hoặc I had. */
 function readings(s: string): string[] {
     const short = /\b(?:(he|she|it|that|there|here|what|who|where|when|how|why)'s|(i|you|he|she|it|we|they|there|who)'d)\b/
     const text = plain(s).replace(/\blet's\b/g, 'let us')
     const m = short.exec(text)
     if (!m) return [text]
-    // Trước been, got thì chỉ có thể là has.
     const full = m[2] ? ['would', 'had'] : /^ (been|got)\b/.test(text.slice(m.index + m[0].length)) ? ['has'] : ['is', 'has']
     return full.flatMap((x) => readings(text.replace(m[0], `${m[1] ?? m[2]} ${x}`)))
 }
@@ -29,7 +26,6 @@ const same = (said: string, answers: string[]) => {
     const mine = new Set(readings(said))
     return answers.some((a) => readings(a).some((x) => mine.has(x)))
 }
-/** Từng chữ của bản gốc có mặt đúng thứ tự không. Sót hay thừa một chữ thì các chữ sau vẫn đúng. */
 function kept(want: string[], said: string[]): boolean[] {
     const len = Array.from({ length: want.length + 1 }, () => new Array<number>(said.length + 1).fill(0))
     for (let i = want.length - 1; i >= 0; i--)
@@ -42,7 +38,6 @@ function kept(want: string[], said: string[]): boolean[] {
     })
 }
 
-/** Chấm mọi bài máy tự chấm được. Trả về từng ý đúng hay sai. null là phải nhờ AI. */
 export function grade(item: Item, reply: string[]): boolean[] | null {
     switch (item.frame) {
         case 'choose':

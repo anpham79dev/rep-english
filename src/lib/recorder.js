@@ -1,4 +1,3 @@
-// Ghi âm. Cứ 5 giây lưu tạm một lần, nên lỡ tắt web vẫn lấy lại được phần đã nói.
 const FORMATS = ['audio/mp4;codecs=mp4a.40.2', 'audio/webm;codecs=opus', 'audio/webm', '']
 const ERRORS = {
     NotAllowedError: 'Micro đang bị chặn. Mở cài đặt trang web và cho phép micro.',
@@ -17,10 +16,9 @@ export async function recordAudio({ maxSeconds, onTick, onAutosave, onDone }) {
     const chunks = []
     const startedAt = Date.now()
     const elapsed = () => Math.min(maxSeconds, (Date.now() - startedAt) / 1000)
-    // Bỏ phần ";codecs=" vì bảng Chia sẻ chỉ nhận kiểu gốc.
+    // the share sheet only takes the base type
     const mergeChunks = () => new Blob(chunks, { type: (recorder.mimeType || 'audio/webm').split(';')[0] })
     const stop = () => recorder.state !== 'inactive' && recorder.stop()
-    // Đo độ to để vẽ dải nói, nhìn là biết micro có nghe được không.
     const ctx = window.AudioContext && new AudioContext()
     const analyser = ctx?.createAnalyser()
     if (analyser) ctx.createMediaStreamSource(mic).connect(analyser)
@@ -47,14 +45,12 @@ export async function recordAudio({ maxSeconds, onTick, onAutosave, onDone }) {
     return stop
 }
 
-/** Xin micro trước, để lúc thi không mất giây nào vì hộp hỏi quyền. */
 export const askMic = () =>
     navigator.mediaDevices.getUserMedia({ audio: true }).then(
         (mic) => mic.getTracks().forEach((t) => t.stop()),
         (e) => { throw new Error(ERRORS[e.name] ?? `Không mở được micro (${e.name}).`) },
     )
 
-/** Nối nhiều bản ghi thành một file WAV, cách nhau 2 giây, để chỉ phải gửi Gemini một file. */
 export async function mergeToWav(blobs, rate = 16000) {
     const ctx = new OfflineAudioContext(1, 1, rate)
     const parts = await Promise.all(blobs.map(async (b) => (await ctx.decodeAudioData(await b.arrayBuffer())).getChannelData(0)))

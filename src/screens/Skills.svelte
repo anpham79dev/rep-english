@@ -4,7 +4,6 @@
     import Icon from '../components/Icon.svelte'
     import Panel from '../components/Panel.svelte'
 
-    // Việc đầu tiên chưa xong là nút chính
     const next = $derived(app.skills.find((s) => !s.done)?.key)
 </script>
 

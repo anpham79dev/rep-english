@@ -7,5 +7,4 @@ export const write = (name, data) => {
     writeFileSync(resolve(name), typeof data === 'string' ? data : JSON.stringify(data, null, 1) + '\n')
 }
 export const pad = (n) => String(n).padStart(2, '0')
-/** Đúng khi file được chạy trực tiếp, sai khi được test import. */
 export const isMain = (url) => url === pathToFileURL(process.argv[1] ?? '').href

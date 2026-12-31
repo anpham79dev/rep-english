@@ -1,5 +1,4 @@
 <script>
-    // Phòng thi: có câu hỏi thì hiện câu hỏi, không thì hiện phiếu trả lời để dùng với PDF hoặc sách
     import { app } from '../app.svelte.js'
     import { clock } from '../lib/format.js'
     import { paintMarks, readSelection } from '../lib/marks.js'
@@ -18,7 +17,6 @@
     const byNumber = $derived(new Map(graded?.map((x) => [x.n, x])))
     const hasListening = $derived(block.numbers.some((n) => n <= 100))
     const passages = $derived([['r2', 6], ['r3', 7]].flatMap(([key, part]) => (block.keys.includes(key) && test.passages?.[part] || []).map((text, i) => ({ id: `part${part}-${i}`, text }))))
-    // Mở PDF ngay trang có câu đầu của phần này
     const pdfUrl = $derived(`${exam.pdf}#page=${block.numbers.map((n) => test.pages?.[n]).find(Boolean) ?? 1}`)
     const answered = $derived(block.numbers.filter((n) => exam.answers[n]).length)
     const left = $derived(exam.limit && !graded ? Math.max(0, exam.limit * 60 - (exam.seconds - exam.startedAt)) : null)
@@ -31,7 +29,6 @@
     let meaning = $state(null)
     const shown = $derived(graded && onlyWrong ? wrong : block.numbers)
     const headings = $derived(new Map(exam.blocks.map((b) => [shown.find((n) => b.numbers.includes(n)), b.name])))
-    // Bài đọc chung đi theo câu đầu tiên đang hiện, kể cả khi xem lại hay làm lại câu sai.
     const readingAt = $derived.by(() => {
         const found = new Map()
         let start
@@ -47,7 +44,6 @@
     })
     const marks = $derived((test.marks ?? []).filter((m) => m.text))
 
-    // Part 2 chỉ có ba lựa chọn
     const lettersOf = (n) => (n >= 7 && n <= 31 ? 'ABC' : 'ABCD').split('')
     const markOf = (n, letter) => {
         const x = byNumber.get(n)
@@ -154,7 +150,7 @@
 
 <div class="exam-bar">
     {#if selected}
-        <!-- Giữ đoạn đang bôi khi bấm nút -->
+        <!-- keep the selection -->
         <!-- svelte-ignore a11y_no_static_element_interactions -->
         <div class="selection" onpointerdown={(e) => e.target.tagName !== 'INPUT' && e.preventDefault()}>
             <q lang="en">{selected.text}</q>

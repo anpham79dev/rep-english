@@ -1,8 +1,6 @@
-// Bước 3: "node 3-check-cards.mjs prompt 18" in prompt soạn thẻ, "node 3-check-cards.mjs" kiểm các thẻ trong public/content/lessons.
 import { isMain, pad, read } from './shared.mjs'
 
 const normalize = (s) => s.replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ')
-/** Mọi câu ví dụ phải có nguyên văn trong bài gốc, và thẻ phải đủ mục. Trả về danh sách lỗi. */
 export function checkCard(card, sourceText) {
     const source = normalize(sourceText)
     const problems = ['formula', 'usage', 'pitfall', 'focus'].filter((k) => !card[k]).map((k) => 'thiếu ' + k)

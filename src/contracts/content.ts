@@ -1,4 +1,3 @@
-// Hình dạng của nội dung. Xưởng soạn ra, web chỉ đọc. dice là một số ngẫu nhiên từ 0 tới 1, để bốc câu bất kỳ mà không phải đọc cả kho.
 import type { Item } from './item.ts'
 
 export interface Pack {
@@ -40,7 +39,7 @@ export interface Word {
     vi: string
     topic: string
     layer: string
-    rank: number // hay gặp trong kho đề của bạn thì số nhỏ
+    rank: number
     family: string[]
     phrases: string[]
     examples: string[]
@@ -62,4 +61,4 @@ export interface Episode {
 export interface Term {
     word: string
     ids: string[]
-} // từ nào nằm trong câu nào, để tìm nhanh
+}

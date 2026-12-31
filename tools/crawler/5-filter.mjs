@@ -1,4 +1,3 @@
-// Bước 5: máy lọc. Mỗi bài giữ tối đa 40 câu, ưu tiên câu ngắn.
 import { isMain, read, write } from './shared.mjs'
 
 const BANNED = /\b(sex\w*|naked|nude|rap(?:e|ed|ist)|kiss\w*|breasts?|virgin|prostitut\w*|gay|lesbian|kill\w*|murder\w*|suicide|dead|die[ds]?|dying|blood\w*|guns?|shoot\w*|shot|bombs?|weapons?|stab\w*|hang(?:ed)?|torture\w*|hit|beat\w*|drunk|drugs?|cocaine|damn|hell|shit|fuck\w*|bitch|bastard|ass|idiots?|stupid|hitler|nazi\w*|terroris\w*|steal\w*|stole)\b/i
@@ -15,7 +14,6 @@ export function filterQuestions(questions) {
         if (words.length < 4 || words.length > 12 || words.some((t) => t.replace(/\W/g, '').length > 11)) continue
         if (new Set(c.options).size !== 4 || seen.has(c.id)) continue
         if (BANNED.test(full) || BANNED_VI.test(c.translation)) continue
-        // Vài bài chỉ có một nhúm đáp án, nên không giới hạn số lần lặp.
         const repeatable = /^(am|is|are|in|on|at|who|how|what|me|us|them|many|much|used to|too|enough)$/i.test(c.word)
         if ((!repeatable && counts[key] >= 3) || result[c.lesson]?.length >= 40) continue
         seen.add(c.id)

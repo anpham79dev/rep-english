@@ -64,7 +64,6 @@ async function parsePaper(slug) {
     const { $, source, answers } = await getPaper(slug)
     const name = $('title').text().split(' (')[0].trim()
     const test = { id: '990-' + slug, name, source, format: 'toeic-lr', key: {}, items: {}, script: [] }
-    // Đề 2016 Test 5 trên web chỉ có đến câu 195.
     const totalQuestions = Number($('.toeic-lr-runner').attr('data-total'))
     const shortened = slug === 'ets-toeic-2016-lr-test-5' && totalQuestions === 195
     if (shortened) test.name += ' · 195 câu'

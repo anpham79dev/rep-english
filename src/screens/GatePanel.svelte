@@ -1,5 +1,4 @@
 <script>
-    // Hai ngày kiểm tra: xem lại hai tuần đầu (17/1) và kiểm tra cuối (28/3)
     import { app } from '../app.svelte.js'
     import { clock } from '../lib/format.js'
     import Button from '../components/Button.svelte'

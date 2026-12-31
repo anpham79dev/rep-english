@@ -1,4 +1,3 @@
-// Luồng phụ: việc nặng chạy ở đây, màn hình không bao giờ phải chờ.
 import { openDb } from './data/db.ts'
 import { rebuild } from './data/record.ts'
 

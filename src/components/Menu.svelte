@@ -1,5 +1,4 @@
 <script>
-    // Thanh bên trên máy tính, hàng tab dưới đáy trên điện thoại
     import { app } from '../app.svelte.js'
     import { SCREENS } from '../lib/labels.js'
     import Icon from './Icon.svelte'

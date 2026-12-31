@@ -7,6 +7,5 @@ export const longDate = (d) => {
 }
 export const clock = (seconds) => `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`
 
-/** Tách câu thành từng từ, kèm dạng bỏ dấu câu để tra trên YouGlish. */
 export const wordsOf = (en) => en.split(/\s+/).map((word) => ({ word, lookup: word.replace(/[’‘]/g, "'").replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '') }))
 export const youglish = (word) => `https://youglish.com/pronounce/${encodeURIComponent(word)}/english/us`

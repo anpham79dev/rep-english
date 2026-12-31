@@ -1,5 +1,4 @@
 <script lang="ts">
-    // Khung app. Địa chỉ có dạng #/log/grammar:he-she-s. Một phòng hỏng thì chỉ phòng đó hỏng.
     import { ROOMS } from './rooms.ts'
 
     let { onbroken }: { onbroken: (e: unknown) => void } = $props()

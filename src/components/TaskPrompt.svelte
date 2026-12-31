@@ -1,5 +1,4 @@
 <script>
-    // Đề của một câu nói hoặc viết: thông tin, câu hỏi
     let { item, hideText = false } = $props()
 </script>
 

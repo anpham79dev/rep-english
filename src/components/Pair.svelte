@@ -1,5 +1,4 @@
 <script>
-    // Một câu Việt và Anh, bấm để nghe
     import { app } from '../app.svelte.js'
     import Icon from './Icon.svelte'
     let { sentence } = $props()

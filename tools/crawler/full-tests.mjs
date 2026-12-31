@@ -27,7 +27,6 @@ export async function fullTests(exercises, download) {
         const test = { id: 'gym-mock-' + number, name: 'TOEIC mô phỏng · Test ' + number, sources: [], items: {}, key: {}, script: [] }
         await photographs(test, number, download)
         let next = 7
-        // Đánh số lại nhưng giữ nguyên từng nhóm hội thoại và bài đọc.
         function take(part, start, count, exercisesForPart = exercises) {
             const pool = exercisesForPart.flatMap((source) => Object.keys(source.key)
                 .map(Number).filter((n) => n >= start && n < start + count).map((n) => ({ source, n })))
@@ -64,7 +63,6 @@ export async function fullTests(exercises, download) {
         take(6, 131, 16)
         take(7, 147, 24, exercises.slice(0, 4))
         addReading(extraReading[index][0])
-        // Mười câu cuối của bài 5 đến 8 là bài đọc đôi.
         take(7, 149, 20, exercises.slice(4, 8))
         addReading(extraReading[index][1])
         if (next !== 201 || test.script.reduce((sum, g) => sum + g.to - g.from + 1, 0) !== 100) throw new Error('Đề mô phỏng thiếu câu')

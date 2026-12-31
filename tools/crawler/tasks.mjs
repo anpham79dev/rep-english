@@ -1,9 +1,7 @@
-// Cào đề mẫu nói và viết của ETS. Chỉ trả về cho trình duyệt trên máy này, không ghi vào public/.
 import { extractText, getDocumentProxy } from 'unpdf'
 import { download } from './exams.mjs'
 
 const PDF = 'https://www.jp.ets.org/content/dam/ets-org/pdfs/toeic/toeic-speaking-writing-sample-tests.pdf'
-/** Trang có hình. Web không hiện hình nên bỏ các câu có scene. */
 const PICTURES = {
     4: 'people choosing fruit at an outdoor market stall, bananas hanging above them',
     6: 'a schedule of a one-day conference with prices, which I cannot paste here, so do not judge the facts',
@@ -18,7 +16,6 @@ const between = (text, from, to) => {
     const end = to ? rest.search(to) : -1
     return flat(end < 0 ? rest : rest.slice(0, end))
 }
-/** Mỗi dạng câu trong đề mẫu chỉ có một ví dụ. */
 export function parseEtsTasks(pages) {
     const page = (n) => pages[n - 1]
     const pictured = (n) => ({ scene: PICTURES[n] })

@@ -1,4 +1,3 @@
-// Bước 1: tải HTML của VOA và file câu Anh Việt vào raw/. File có rồi thì không tải lại.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { inflateRawSync } from 'node:zlib'
 
@@ -7,7 +6,6 @@ const raw = new URL('raw/', import.meta.url)
 mkdirSync(raw, { recursive: true })
 
 const wait = (ms) => new Promise((r) => setTimeout(r, ms))
-// Muốn để email liên hệ thì đặt biến môi trường CONTACT.
 const UA = `englishgym/1.0 (personal study, one-time fetch${process.env.CONTACT ? '; ' + process.env.CONTACT : ''})`
 let requestCount = 0
 
@@ -32,7 +30,6 @@ async function download(url, name) {
     }
 }
 
-/** Lấy một file trong zip, đọc theo mục lục ở cuối file. */
 function unzip(zip, suffix) {
     let p = zip.readUInt32LE(zip.lastIndexOf(Buffer.from('PK\x05\x06', 'latin1')) + 16)
     while (zip.readUInt32LE(p) === 0x02014b50) {

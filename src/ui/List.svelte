@@ -2,14 +2,13 @@
     lang="ts"
     generics="T extends { id: string }"
 >
-    // Danh sách dài: cuộn gần tới đáy thì lấy trang sau. Dòng ngoài màn hình thì trình duyệt không vẽ.
     import type { Snippet } from 'svelte'
     import type { Page } from '../contracts/page.ts'
 
     interface Props {
         load: (after: IDBValidKey | null) => Promise<Page<T>>
         row: Snippet<[T]>
-        max?: number // tới đây thì dừng, vì càng nhiều dòng càng khựng
+        max?: number
     }
     let { load, row, max = 1000 }: Props = $props()
     let rows = $state.raw<T[]>([])

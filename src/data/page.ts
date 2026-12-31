@@ -2,10 +2,6 @@ import type { IndexNames, StoreNames, StoreValue } from 'idb'
 import type { Page } from '../contracts/page.ts'
 import type { Db, Schema } from './db.ts'
 
-/**
- * Lấy trang kế tiếp của một nhóm. `after` là khoá của dòng cuối đang thấy, trống là trang đầu.
- * Không đếm "trang số mấy", nên có dòng mới chen lên đầu cũng không lặp, không sót.
- */
 export async function page<S extends StoreNames<Schema>>(
     db: Db,
     store: S,
@@ -17,7 +13,7 @@ export async function page<S extends StoreNames<Schema>>(
         newest = false,
     }: { after?: IDBValidKey | null; size?: number; newest?: boolean } = {},
 ): Promise<Page<StoreValue<Schema, S>>> {
-    const end = [...group, []] // mảng rỗng đứng sau mọi chữ và số
+    const end = [...group, []]
     const range = newest
         ? IDBKeyRange.bound(group, after ?? end, false, !!after)
         : IDBKeyRange.bound(after ?? group, end, !!after, false)

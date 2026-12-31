@@ -1,5 +1,4 @@
 <script>
-    // Ba vạch là ba ngày của một đề
     let { days } = $props()
 </script>
 

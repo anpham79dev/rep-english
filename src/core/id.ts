@@ -1,4 +1,3 @@
-/** Tạo mã việc. Đồng hồ lùi lại hay bấm hai lần trong một mili giây thì mã vẫn tiến và không trùng. */
 export function makeIds(device: string, now: () => number) {
     let last = 0
     let n = 0

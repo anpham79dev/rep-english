@@ -79,7 +79,6 @@ test('hàng đợi: tắt máy bất cứ lúc nào vẫn không mất, không t
                 },
             ]
         }
-        // Bọc kho để máy có thể tắt ngay trước hoặc ngay sau lúc ghi kết quả.
         const shaky = new Proxy(db, {
             get: (d, p) =>
                 p === 'transaction'
@@ -120,7 +119,6 @@ test('hàng đợi: tắt máy bất cứ lúc nào vẫn không mất, không t
             (await db.getAllKeys('events')).sort(),
             Array.from({ length: 20 }, (_, i) => 'ev-j' + i).sort(),
         )
-        // Bậc của điểm và tổng của ngày cũng phải đúng, không chỉ đủ dòng.
         assert.deepEqual(await db.get('points', 'p'), replay('p', await db.getAll('events')))
         assert.deepEqual(await db.get('days', 'd'), { day: 'd', n: 20, ok: 10, ms: 0 })
         db.close()
@@ -153,7 +151,6 @@ test('hàng đợi: việc gấp trước, gộp trùng, hết hạn thì bỏ, 
     await q.add({ once: 'x', lane: 'ai', kind: 'bad', data: 0 })
     await q.step('ai')
     assert.equal((await db.getAll('jobs')).find((j) => j.once === 'x')?.state, 'dead')
-    // Có việc mới tới đúng lúc đang làm thì làm lại một lần nữa.
     const again: unknown[] = []
     const q2 = makeQueue(
         db,
@@ -179,7 +176,6 @@ test('hàng đợi: dữ liệu mới xếp vào lúc việc cũ hỏng thì v�
             db,
             {
                 k: async () => {
-                    // Không đợi, để lệnh xếp chen vào đúng lúc đang ghi lần hỏng.
                     await q.add({ once: 'o', lane: 'net', kind: 'k', data: 'giữa' })
                     void q.add({ once: 'o', lane: 'net', kind: 'k', data: 'mới' })
                     throw error

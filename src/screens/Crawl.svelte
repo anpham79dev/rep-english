@@ -1,5 +1,4 @@
 <script>
-    // Chỉ có khi chạy npm run dev: cào cả loạt, rồi nhờ Gemini duyệt từng lô. Phần chạy nằm ở tools/crawler/vite-plugin.mjs.
     import { app } from '../app.svelte.js'
     import Button from '../components/Button.svelte'
     import Panel from '../components/Panel.svelte'

@@ -1,5 +1,4 @@
 <script>
-    // Đầu mỗi màn: icon, tên màn, các nút, hàng tab nếu có
     import { app } from '../app.svelte.js'
     import { SCREENS } from '../lib/labels.js'
     import Icon from './Icon.svelte'

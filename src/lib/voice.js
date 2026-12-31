@@ -1,4 +1,3 @@
-// Đọc câu, nói để máy nghe, rảnh tay. Dùng giọng và bộ nhận dạng có sẵn trong trình duyệt.
 const synth = window.speechSynthesis
 const voiceFor = (lang) => {
     const voices = synth?.getVoices().filter((v) => v.lang.replace('_', '-').startsWith(lang)) ?? []
@@ -22,7 +21,6 @@ const speakOne = (text, lang, rate) =>
         synth.speak(u)
     })
 
-/** Đọc lần lượt từng câu, báo câu đang đọc để tô sáng. Gọi lần mới thì lần cũ tự dừng. */
 export async function speak(sentences, { from = 0, onRead = () => {} } = {}) {
     silence()
     const mine = turn
@@ -34,7 +32,6 @@ export async function speak(sentences, { from = 0, onRead = () => {} } = {}) {
     return mine === turn
 }
 
-/** Rảnh tay: đọc tiếng Việt, chờ 4 giây, đọc tiếng Anh hai lần. */
 export async function handsFree(items, from, onRead) {
     silence()
     const mine = turn
@@ -58,7 +55,6 @@ export async function handsFree(items, from, onRead) {
 
 const Recognition = window.SpeechRecognition ?? window.webkitSpeechRecognition
 export const canListen = !!Recognition
-/** Nghe một câu tiếng Anh. Không nghe ra gì thì báo lỗi. */
 export const listen = () =>
     new Promise((ok, fail) => {
         silence()

@@ -1,4 +1,4 @@
-// Hạn mức ngày của Gemini tính lại lúc nửa đêm giờ California, tức 14 hoặc 15 giờ ở Việt Nam.
+// Gemini quota resets at midnight California time.
 const california = new Intl.DateTimeFormat('sv', { timeZone: 'America/Los_Angeles' })
 export const quotaDay = (now: number) => california.format(now)
 
@@ -16,14 +16,13 @@ export interface Quota {
     perMinute: number
     perDay: number
     keep: number
-} // keep: phần chừa cho lúc bạn đang học
+}
 export interface Used {
     day: string
     count: number
     recent: number[]
 }
 
-/** Được gọi AI ngay không. Không được thì cho biết sớm nhất lúc nào. */
 export function allow(
     q: Quota,
     u: Used,

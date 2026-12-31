@@ -1,10 +1,8 @@
-// Bước 4: khoét một chỗ trong câu Tatoeba, sinh 3 lựa chọn sai. Luật nào cũng cần dấu hiệu để chỉ một đáp án đúng.
 import { readFileSync } from 'node:fs'
 import nlp from 'compromise'
 import { hash, questionId } from '../../src/lib/core.js'
 import { isMain, resolve, write } from './shared.mjs'
 
-// Chỉ nhận động từ trong danh sách này, để "barely" hay danh từ không bị nhầm thành động từ.
 const VERBS = `accept add agree answer arrive ask bake begin believe borrow break bring build buy call carry catch change
 check choose clean climb close come compose cook cost count cry cut dance decide die do draw dream drink drive drop eat enjoy
 explain fall feel fight find finish fix fly follow forget get give go grow happen hate have hear help hide hit hold hope hurt
@@ -45,7 +43,6 @@ const TIME = /\b(yesterday|last (?:night|week|month|year|summer|winter|spring|fa
 const MODAL = "(?:can|should|will|must|could|can't|cannot|shouldn't|won't|couldn't)"
 const lowerFirst = (s) => (/^(Tom|Mary|John)$/.test(s) ? s : s[0].toLowerCase() + s.slice(1))
 
-// pattern: nhóm 1 là phần đứng trước chỗ trống, nhóm 2 là từ bị khoét.
 const RULES = [
     { lesson: 2, pattern: new RegExp(`^(${THIRD_PERSON} )(\\w+)(?= \\w)`), forms: S, options: (d) => [d.s, d.base, d.ing, 'to ' + d.base], explain: (m) => `Chủ ngữ là ${lowerFirst(m[1].trim())} nên động từ thêm s hoặc es.` },
     { lesson: 6, pattern: /\b(didn't )(\w+)/i, forms: FORMS, options: (d) => [d.base, d.past, d.ing, d.s], explain: () => 'Sau didn’t dùng động từ gốc, vì did đã báo quá khứ.' },
@@ -53,7 +50,6 @@ const RULES = [
     { lesson: 9, pattern: new RegExp(`\\b(${MODAL} )(\\w+)`, 'i'), forms: FORMS, skip: ['have', 'need'], options: (d) => [d.base, 'to ' + d.base, d.ing, d.s], explain: (m) => `Sau ${m[1].trim().toLowerCase()} dùng động từ gốc, không có to.` },
     { lesson: 4, pattern: /\b((?:want|wants|wanted|need|needs|needed|decided|hope|hopes|promised) )(to \w+)(?= \w)/i, lookup: (x) => FORMS[x.slice(3)], options: (d) => ['to ' + d.base, d.base, d.ing, d.past], explain: (m) => `Sau ${m[1].trim().toLowerCase()} là to + động từ gốc.` },
     { lesson: 4, pattern: /\b((?:enjoy|enjoys|enjoyed|finished|keeps|kept|avoid) )(\w+ing)\b/i, forms: ING, options: (d) => [d.ing, d.base, 'to ' + d.base, d.past], explain: (m) => `Sau ${m[1].trim().toLowerCase()} là động từ thêm ing.` },
-    // "is to learn" vẫn có lúc đúng trong văn trang trọng, nên lựa chọn thứ tư là "will learn".
     { lesson: 8, pattern: new RegExp(`\\b(${SUBJECT}(?: (?:am|is|are|was|were)(?: not)?|'m|'re|'s| isn't| aren't| wasn't) )(\\w+ing)\\b`), forms: ING, options: (d) => [d.ing, d.base, d.s, 'will ' + d.base], explain: () => 'Có be đứng trước, việc đang diễn ra nên động từ thêm ing.' },
     { lesson: 6, pattern: /^(.+ )(in|on|at)(?= (?:(?:January|February|March|April|May|June|July|August|September|October|November|December|(?:19|20)\d\d|the (?:morning|afternoon|evening))|(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)days?|(?:\d+(?::\d+)?|noon|midnight|night|(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve) o'clock))\b)/, preposition: true, explain: (m) => ({ in: 'Tháng, năm và buổi trong ngày đi với in.', on: 'Thứ và ngày đi với on.', at: 'Giờ đi với at.' })[m[2]] },
     { lesson: 12, pattern: /\b(\w+ )(\w+er)(?= than\b)/, comparative: true, explain: () => 'Có than nên dùng dạng so sánh hơn. Từ ngắn thì thêm er.' },
@@ -75,7 +71,6 @@ const RULES = [
     { lesson: 3, pattern: /^(There )(is|are)(?= (a|an|two|three|four|five|six|seven|many|several)\b)(?! a (?:lot|few|couple|number))/, thereBe: true, explain: (m) => (m[2] === 'is' ? 'Một thứ thì dùng there is.' : 'Nhiều thứ thì dùng there are.') },
 ]
 
-/** Trộn cố định theo nội dung câu, nên chạy lại vẫn ra đúng thứ tự cũ. */
 const shuffle = (text, items) => [...items].sort((a, b) => (hash(text + a) < hash(text + b) ? -1 : 1))
 
 export function generateQuestions(en, translation, source) {

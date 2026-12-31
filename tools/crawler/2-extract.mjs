@@ -1,4 +1,3 @@
-// Bước 2: tách bài giảng từ HTML của VOA.
 import { readFileSync } from 'node:fs'
 import { load } from 'cheerio'
 import { isMain, read, resolve, write } from './shared.mjs'
@@ -6,7 +5,6 @@ import { isMain, read, resolve, write } from './shared.mjs'
 export function extractLesson(html) {
     const $ = load(html)
     const body = $('#article-content .wsw').first().length ? $('#article-content .wsw').first() : $('.wsw').first()
-    // Bỏ khung nhúng, bài liên quan và chỗ bình luận.
     body.find('script, style, figure, iframe, .wsw__embed, .media-block, .media-block-wrap, [class*="embed"]').remove()
     const paragraphs = body
         .find('p, h2, h3, h4, li, blockquote')
@@ -24,7 +22,7 @@ export function extractLesson(html) {
         newWords: marker < 0 ? [] : paragraphs.slice(marker + 1).filter((s) => /\s[-–—]\s/.test(s)),
         credit,
         wordCount: content.join(' ').split(/\s+/).length,
-        // Nội dung của hãng tin khác thì không được dùng lại.
+        // other agencies' content may not be reused
         blocked: /\b(AP|Associated Press|Reuters|AFP)\b/.test(credit),
     }
 }

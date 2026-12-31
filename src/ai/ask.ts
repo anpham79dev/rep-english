@@ -2,11 +2,11 @@ import { allow, type Quota, type Used } from '../core/quota.ts'
 import { Later, Never } from '../core/errors.ts'
 
 export interface Task<T> {
-    id: string // 'fix-speech'
-    version: number // sửa lời dặn thì tăng số này, kết quả cũ tự hết hiệu lực
+    id: string
+    version: number // bump when the prompt changes
     prompt: (input: string) => string
-    parse: (text: string) => T | null // null là AI trả về sai hình dạng
-    keep: boolean // có cất lại để lần sau khỏi gọi không
+    parse: (text: string) => T | null
+    keep: boolean
 }
 interface Deps {
     model: string
@@ -24,7 +24,6 @@ const sha = async (x: BufferSource) =>
         .map((b) => b.toString(16).padStart(2, '0'))
         .join('')
 
-/** Cửa duy nhất để gọi AI: tìm trong cache, gộp câu hỏi trùng, giữ nhịp, kiểm hình dạng, hỏi lại một lần. */
 export function makeAsk(d: Deps) {
     const running = new Map<string, Promise<unknown>>()
     return async function ask<T>(

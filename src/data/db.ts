@@ -73,7 +73,7 @@ export interface Schema extends DBSchema {
 }
 export type Db = IDBPDatabase<Schema>
 
-// Chỉ mục nào cũng kết thúc bằng khoá chính, nên khoá không trùng và phân trang không sót, không lặp.
+// indexes end with the primary key, so paging never skips
 export const STORES: Record<
     StoreNames<Schema>,
     { key: string; index?: Record<string, string | string[]>; once?: true }
@@ -124,7 +124,7 @@ export const STORES: Record<
     logs: { key: 'id' },
 }
 
-/** Mở kho. Chỉ thêm ngăn và chỉ mục còn thiếu, không bao giờ xoá. Thêm ngăn mới thì tăng version. */
+/* only adds, never deletes. New stores need a higher version */
 export const openDb = (name = 'englishgym4', version = 1): Promise<Db> =>
     openDB<Schema>(name, version, {
         upgrade(db, _old, _new, tx) {
@@ -138,6 +138,5 @@ export const openDb = (name = 'englishgym4', version = 1): Promise<Db> =>
                         s.createIndex(name as never, path, { unique: !!once && name === 'once' })
             }
         },
-        // Tab khác vừa mở bản mới hơn thì nhường, không giữ kho lại.
         blocking: (_current, _blocked, e) => (e.target as IDBDatabase).close(),
     })

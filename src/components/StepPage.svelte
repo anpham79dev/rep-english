@@ -1,5 +1,4 @@
 <script>
-    // Khung của một bước: tiêu đề, nội dung, một nút chính dính ở đáy
     import Button from './Button.svelte'
     let { title, hint, action, onaction, children } = $props()
 </script>

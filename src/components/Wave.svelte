@@ -1,5 +1,4 @@
 <script>
-    // Sóng âm lúc ghi, vạch cam là chỗ bấm Bí
     let { bars } = $props()
 </script>
 

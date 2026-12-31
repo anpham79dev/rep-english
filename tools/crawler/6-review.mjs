@@ -1,5 +1,3 @@
-// Bước 6. "node 6-review.mjs export" ghi work/review/<lô>.prompt.txt cho các câu chưa duyệt, thêm "2 4 8" thì chỉ lấy bài 2, 4, 8.
-// Dán prompt vào một đoạn chat Gemini mới, lưu câu trả lời thành <lô>.answer.txt, rồi chạy "node 6-review.mjs import".
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { hash, parseAnswers } from '../../src/lib/core.js'
 import { isMain, pad, read, resolve, write } from './shared.mjs'
@@ -16,14 +14,12 @@ Example: 1 B
 Example: 2 AC
 Example: 3 B V
 `
-/** 30 câu: 28 câu thật và 2 câu cài sẵn đáp án sai (trap: true). */
 export function makeBatch(questions, traps) {
     const wrong = traps.map((c) => ({ ...c, answer: (c.answer + 1) % 4, trap: true }))
     const batch = [...questions, ...wrong].sort((a, b) => (hash('batch' + a.id) < hash('batch' + b.id) ? -1 : 1))
     const lines = batch.map((c, i) => `${i + 1}. ${c.text} ${c.options.map((x, j) => 'ABCD'[j] + ' ' + x).join(' / ')}${c.translation ? ` (${c.translation})` : ''}`)
     return { batch, prompt: INTRO + '\n' + lines.join('\n') + '\n' }
 }
-/** Trả về null khi lượt duyệt không bắt được cả hai câu bẫy. */
 export function gradeBatch(batch, reply) {
     const codes = parseAnswers(reply)
     const kept = []
@@ -45,7 +41,6 @@ if (isMain(import.meta.url)) {
         const seen = new Set([...read('approved.json', []), ...files.flatMap((f) => read('work/review/' + f).filter((c) => !c.trap))].map((c) => c.id))
         const wanted = lessons.length ? lessons : Object.keys(filtered)
         const picked = wanted.flatMap((b) => (filtered[b] ?? []).slice(0, 26)).filter((c) => !seen.has(c.id))
-        // Bẫy là câu đã duyệt nhưng cài sai đáp án, nên chắc chắn đáp án gốc đúng.
         const spare = read('approved.json', []).filter((c) => c.translation)
         const first = files.length + 1
         for (let i = 0; i < picked.length; i += 28) {

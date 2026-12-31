@@ -15,11 +15,9 @@ const count = (day: string, events: StudyEvent[]): DayTotal => {
     }
 }
 
-/** Cửa duy nhất để ghi việc vừa làm. Việc, bậc của điểm và dòng tổng của ngày vào kho cùng một lúc. */
 export const makeRecord = (db: Db, nextId: () => string) => async (x: Omit<StudyEvent, 'id'>) => {
     const e: StudyEvent = { ...x, id: nextId() }
     if (e.kind === 'void') {
-        // Phải mang theo điểm của việc bị bỏ, không thì Sổ lỗi vẫn tính lỗi đó.
         const point = e.ref && (await db.get('events', e.ref))?.point
         if (point) e.point = point
         await receive(db, [e])
@@ -46,7 +44,6 @@ export const makeRecord = (db: Db, nextId: () => string) => async (x: Omit<Study
 
 export type LearnTx = IDBPTransaction<Schema, ('events' | 'points' | 'days')[], 'readwrite'>
 
-/** Ghi một loạt việc rồi tính lại đúng những điểm và những ngày bị đụng tới. Ghi trùng cũng không sao. */
 export async function apply(tx: LearnTx, incoming: StudyEvent[]) {
     const events = tx.objectStore('events')
     const points = new Set<string>()
@@ -54,7 +51,6 @@ export async function apply(tx: LearnTx, incoming: StudyEvent[]) {
     for (const e of incoming) {
         if (await events.getKey(e.id)) continue
         await events.put(e)
-        // Bỏ một việc thì ngày cần đếm lại là ngày của việc bị bỏ, không phải hôm nay.
         const old = e.kind === 'void' && e.ref ? await events.get(e.ref) : undefined
         if (e.point) points.add(e.point)
         days.add(old?.day ?? e.day)
@@ -72,9 +68,7 @@ export async function apply(tx: LearnTx, incoming: StudyEvent[]) {
     }
 }
 
-/** Tính lại mọi điểm và mọi ngày từ đầu. Chỉ chạy khi đổi công thức hoặc mới chép dữ liệu sang. */
 export async function rebuild(db: Db) {
-    // Đọc và ghi trong cùng một lần, để việc vừa ghi xen vào không bị tính sót.
     const tx = db.transaction(['events', 'points', 'days'], 'readwrite')
     const events = await tx.objectStore('events').getAll()
     const points = Map.groupBy(events.filter((e) => e.point), (e) => e.point!)
@@ -86,7 +80,6 @@ export async function rebuild(db: Db) {
     return { points: points.size, days: days.size }
 }
 
-/** Nhận việc từ máy khác, từ bản sao, hoặc một lần bỏ việc cũ. Nhận hai lần cũng như một lần. */
 export async function receive(db: Db, incoming: StudyEvent[]) {
     const tx = db.transaction(['events', 'points', 'days'], 'readwrite')
     await apply(tx, incoming)

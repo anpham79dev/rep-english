@@ -12,7 +12,6 @@ function start() {
     }
     return w
 }
-/** Gọi việc ở luồng phụ như gọi hàm thường: await calc.rebuild() */
 export const calc = new Proxy({} as Api, {
     get:
         (_, name) =>

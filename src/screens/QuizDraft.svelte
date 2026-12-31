@@ -1,5 +1,4 @@
 <script>
-    // Lấy câu mới qua hai lượt Gemini: ra đề, rồi giải lại để loại câu sai
     import { app } from '../app.svelte.js'
     import Button from '../components/Button.svelte'
 

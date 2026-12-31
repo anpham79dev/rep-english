@@ -1,7 +1,6 @@
 import { nextReset } from '../core/quota.ts'
 import { Later, Never } from '../core/errors.ts'
 
-/** Đổi file tiếng sang chữ để gửi kèm. Gemini nhận WAV, MP3, AAC, OGG, FLAC, không nhận WebM. */
 async function audioPart(audio: Blob) {
     const bytes = new Uint8Array(await audio.arrayBuffer())
     let raw = ''
@@ -10,12 +9,11 @@ async function audioPart(audio: Blob) {
     return { inlineData: { mimeType: audio.type.split(';')[0], data: btoa(raw) } }
 }
 
-/** Gọi Gemini và đổi mọi kiểu lỗi về ba loại hàng đợi hiểu: thử lại, đợi tới giờ, bỏ. */
 export const makeGemini =
     (model: string, key: () => Promise<string>, now = Date.now, send: typeof fetch = fetch) =>
     async (prompt: string, signal?: AbortSignal, audio?: Blob): Promise<string> => {
         const parts = [{ text: prompt }, ...(audio ? [await audioPart(audio)] : [])]
-        const limit = AbortSignal.timeout(audio ? 4e4 : 2e4) // gửi tiếng lâu hơn gửi chữ
+        const limit = AbortSignal.timeout(audio ? 4e4 : 2e4)
         const r = await send(
             `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
             {
