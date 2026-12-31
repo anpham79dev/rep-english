@@ -9,3 +9,5 @@ CLAUDE.md
 README.md
 skills-lock.json
 tests/
+.sync/
+.env.local
