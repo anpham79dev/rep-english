@@ -45,7 +45,7 @@ const setup = (replies: (string | Error)[], quota = { perMinute: 99, perDay: 99,
         })
     return { ask, calls, u, tick: (ms: number) => (now += ms) }
 }
-test('cache: hỏi lại không gọi lại, hai nơi hỏi cùng lúc chỉ gọi một lần, đổi lời dặn hay đổi model thì gọi mới', async () => {
+test('cache: no repeat calls, concurrent asks share one, a new prompt or model calls again', async () => {
     const s = setup([]),
         ask = s.ask()
     await Promise.all([ask(task, 'He work'), ask(task, ' He  work ')])
@@ -55,7 +55,7 @@ test('cache: hỏi lại không gọi lại, hai nơi hỏi cùng lúc chỉ g�
     await s.ask('m2')(task, 'He work')
     assert.equal(s.calls.length, 3)
 })
-test('AI trả sai hình dạng thì hỏi lại đúng một lần, sai nữa thì dừng và không cất', async () => {
+test('a badly shaped answer is asked again once, then stops and is not kept', async () => {
     const s = setup(['xin lỗi', 'a => b'])
     assert.deepEqual(await s.ask()(task, 'x'), ['a => b'])
     assert.equal(s.calls.length, 2)
@@ -63,7 +63,7 @@ test('AI trả sai hình dạng thì hỏi lại đúng một lần, sai nữa t
     await assert.rejects(t.ask()(task, 'x'), { message: /sai hình dạng/ })
     assert.deepEqual(await t.ask()(task, 'x'), ['a => b'])
 })
-test('gần hết hạn mức thì việc nền đợi, việc của bạn vẫn chạy', async () => {
+test('near the quota background work waits, your own work still runs', async () => {
     const s = setup([], { perMinute: 99, perDay: 12, keep: 10 }),
         ask = s.ask()
     for (const x of ['1', '2']) await ask(task, x, { live: false })
@@ -73,7 +73,7 @@ test('gần hết hạn mức thì việc nền đợi, việc của bạn vẫn
     )
     await ask(task, '3')
 })
-test('lỗi Gemini: quá nhịp phút thì đợi, hết ngày thì đợi tới giờ mở lại, sai khoá thì dừng', async () => {
+test('Gemini errors: wait on rate limits and daily quota, stop on a bad key', async () => {
     const now = () => Date.parse('2027-01-04T20:00+07:00')
     const reply = (status: number, body: unknown) =>
         (async () => new Response(JSON.stringify(body), { status })) as typeof fetch
@@ -249,7 +249,7 @@ const samples: [unknown, string[], boolean[] | null][] = [
         null,
     ],
 ]
-test('mười khung: mẫu nào cũng qua khuôn, máy chấm đúng', () => {
+test('ten frames: every sample fits the schema and grades right', () => {
     for (const [raw, reply, want] of samples) assert.deepEqual(grade(Item.parse(raw), reply), want)
     assert.equal(new Set(samples.map(([s]) => (s as any).frame)).size, 10)
     assert.equal(
@@ -266,9 +266,9 @@ test('mười khung: mẫu nào cũng qua khuôn, máy chấm đúng', () => {
     assert.equal((z.toJSONSchema(Item) as any).oneOf.length, 10)
     assert.equal(plain('I’m sure he can’t.'), 'i am sure he cannot')
 })
-test('không file nào gọi sai tầng', () =>
+test('no file imports across layers', () =>
     assert.deepEqual(check(fileURLToPath(new URL('../src', import.meta.url))), []))
-test('viết tắt hay viết đủ đều đúng, nhưng sai chữ thì vẫn sai', () => {
+test('contractions and full forms both pass, a wrong word fails', () => {
     const one = (answer: string, said: string) =>
         grade(
             Item.parse({ ...b, frame: 'type-short', grade: 'match', steps: [{ ask: 'x', answers: [answer] }] }),
@@ -281,7 +281,7 @@ test('viết tắt hay viết đủ đều đúng, nhưng sai chữ thì vẫn s
     assert.equal(one("He's been here.", 'He is been here'), false)
     assert.equal(one("Sam's truck is late.", 'Sam is truck is late'), false)
 })
-test('so bản gốc: sót hay thừa một chữ thì chỉ sai đúng chữ đó', () => {
+test('compare with the source: only the missed or extra word is marked', () => {
     const source = 'I can hold two for you'
     const wrong = (said: string) =>
         grade(Item.parse({ ...b, frame: 'type-long', grade: 'compare', ask: 'x', source }), [said])!
@@ -292,7 +292,7 @@ test('so bản gốc: sót hay thừa một chữ thì chỉ sai đúng chữ đ
     assert.deepEqual(wrong('I can hold two you'), ['for'])
     assert.deepEqual(wrong(''), source.split(' '))
 })
-test('gửi tiếng: kèm đúng file, tiếng khác nhau thì không dùng chung kết quả', async () => {
+test('audio: the right file is sent, different audio shares no cached answer', async () => {
     let body: any
     const send = (async (_: string, init: RequestInit) => {
         body = JSON.parse(String(init.body))

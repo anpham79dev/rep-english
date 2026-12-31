@@ -8,7 +8,7 @@ const take = (topicId, kind, date, extra = {}) => ({ topicId, kind, date, ...ext
 const studiedUntil = (date) => schedule.sessions.filter((b) => b.plannedDate < date).map((b) => take(b.topicId, b.day, b.plannedDate))
 const isSession = (r, topicId, day) => assert.deepEqual([r.kind, r.session?.topicId, r.session?.day], ['session', topicId, day])
 
-test('lịch: các tình huống trong plan', () => {
+test('schedule: the cases in the plan', () => {
     isSession(c.planFor(schedule, [], '2027-01-04'), 1, 1)
     const r = c.planFor(schedule, [take(1, 1, '2027-01-04')], '2027-01-06')
     isSession(r, 1, 2)
@@ -25,13 +25,13 @@ test('lịch: các tình huống trong plan', () => {
     assert.equal(done.done, true)
 })
 
-test('lịch: học đúng hẹn thì khớp cả 84 ngày', () => {
+test('schedule: studying on time matches all 84 days', () => {
     const cells = c.buildCalendar(schedule, [], '2027-01-04')
     assert.equal(cells.length, 84)
     for (const b of schedule.sessions) assert.equal(cells.find((x) => x.date === b.plannedDate).label, `${b.topicId}.${b.day}`)
 })
 
-test('lịch: học luôn buổi kế và học lại', () => {
+test('schedule: studying ahead and catching up', () => {
     isSession(c.todayPlan(schedule, [], '2027-01-02', true), 1, 1)
     assert.equal(c.todayPlan(schedule, [], '2027-01-02').kind, 'notStarted')
     const r = c.todayPlan(schedule, [take(1, 1, '2027-01-02')], '2027-01-02')
@@ -39,13 +39,13 @@ test('lịch: học luôn buổi kế và học lại', () => {
     isSession(c.todayPlan(schedule, studiedUntil('2027-01-15'), '2027-01-15', { topicId: 2, day: 3 }), 2, 3)
 })
 
-test('kiểm lại sau 14 ngày, mỗi đề một lần', () => {
+test('recheck after 14 days, once per topic', () => {
     assert.equal(c.topicToRecheck([], { 1: '2027-01-06' }, '2027-01-19'), undefined)
     assert.equal(c.topicToRecheck([], { 1: '2027-01-06' }, '2027-01-20'), 1)
     assert.equal(c.topicToRecheck([take(1, 'recheck', '2027-01-20')], { 1: '2027-01-06' }, '2027-01-21'), undefined)
 })
 
-test('tiến độ: đạt phải đủ giờ và nhiều nhất 1 chỗ bí', () => {
+test('progress: passing needs full time and at most 1 stuck point', () => {
     const d1 = take(1, 1, '2027-01-04', { stuckCount: 6, seconds: 60 })
     const d3 = take(1, 3, '2027-01-06', { stuckCount: 1, seconds: 60 })
     assert.equal(c.topicProgress([], 1).status, 'new')
@@ -57,12 +57,12 @@ test('tiến độ: đạt phải đủ giờ và nhiều nhất 1 chỗ bí', (
     assert.equal(c.topicProgress([take(6, 3, '2027-01-28', { stuckCount: 0, seconds: 60 })], 6).status, 'retry')
 })
 
-test('ba ngày của đề và bản ghi quá ngắn', () => {
+test('three days of a topic and too short recordings', () => {
     assert.deepEqual(c.spokenDays([take(1, 1, '2027-01-04'), take(1, 'recheck', '2027-01-20'), take(2, 2, '2027-01-08')], 1), [true, false, false])
     assert.deepEqual([c.isTooShort(8, 60), c.isTooShort(30, 60)], [true, false])
 })
 
-test('bài mẫu có sẵn đủ cho 15 đề', () => {
+test('sample passages cover all 15 topics', () => {
     const { topics } = JSON.parse(readFileSync(new URL('../public/content/samples.json', import.meta.url)))
     for (let id = 1; id <= 15; id++) {
         const t = topics[id]
@@ -71,7 +71,7 @@ test('bài mẫu có sẵn đủ cho 15 đề', () => {
     }
 })
 
-test('streak theo tuần: nghỉ một tuần mỗi tháng, Tết không tính', () => {
+test('weekly streak: one week off a month, Tet does not count', () => {
     const weekOf = (monday, n = 4) => Array.from({ length: n }, (_, i) => c.addDays(monday, i))
     const threeWeeks = [...weekOf('2027-01-04'), ...weekOf('2027-01-11', 2), ...weekOf('2027-01-18')]
     assert.deepEqual(c.weekStreak(threeWeeks, '2027-01-26', schedule), { weeks: 2, daysThisWeek: 0 })
@@ -81,7 +81,7 @@ test('streak theo tuần: nghỉ một tuần mỗi tháng, Tết không tính',
     assert.equal(c.weekStreak([], '2027-01-04', schedule).weeks, 0)
 })
 
-test('số của cửa 2 và cửa 3', () => {
+test('numbers for gate 2 and gate 3', () => {
     const t = [
         take(1, 1, '2027-01-04', { stuckCount: 5 }),
         take(1, 2, '2027-01-05', { stuckCount: 3, listenScore: 2 }),
@@ -95,7 +95,7 @@ test('số của cửa 2 và cửa 3', () => {
     assert.equal(new Set(c.pickTopics('2027-03-28')).size, 5)
 })
 
-test('ôn câu 1, 3, 7, 16, 35 ngày rồi thuộc', () => {
+test('review after 1, 3, 7, 16, 35 days then learned', () => {
     let x = c.newSentence({ id: 'a' }, '2027-01-01')
     const dueDates = [x.dueDate]
     for (let i = 0; i < 5; i++) dueDates.push((x = c.gradeSentence(x, true, x.dueDate)).dueDate)
@@ -128,7 +128,7 @@ a => b => c
 d => e => f
 g => h => k`
 
-test('tách kết quả Gemini, kể cả khi có dấu và markdown', () => {
+test('Gemini answer is parsed, even with accents and markdown', () => {
     const k = c.parseFeedback(SAMPLE, true)
     assert.deepEqual(k.missing, [])
     assert.deepEqual(k.sentences[0], { vi: 'tôi mới ra trường', en: 'I just graduated.' })
@@ -136,18 +136,18 @@ test('tách kết quả Gemini, kể cả khi có dấu và markdown', () => {
     assert.equal(k.passage, 'My name is Lan. I am a nurse. I work at night.')
     assert.equal(c.splitSentences(k.passage).length, 3)
 })
-test('kết quả sai định dạng thì báo đúng phần thiếu', () => {
+test('a wrong format names the missing parts', () => {
     assert.deepEqual(c.parseFeedback('Chào bạn, đây là góp ý', false).missing, ['TRANSCRIPT', 'CAU', 'LOI', 'SO CHO BI'])
     assert.deepEqual(c.parseFeedback(SAMPLE.split('HOI')[0], true).missing, ['HOI', 'TU'])
     assert.deepEqual(c.parseFeedback('TRANSCRIPT\nhi\nCAU\nLOI\nSO CHO BI\n0', false).missing, [])
 })
-test('prompt ngày 3 bỏ BAI, HOI, TU', () => {
+test('day 3 prompt leaves out BAI, HOI, TU', () => {
     assert.match(c.promptFeedback('x', true), /\nBAI\n[\s\S]*\nTU\n/)
     assert.doesNotMatch(c.promptFeedback('x', false), /BAI|HOI|TU\n/)
     assert.match(c.promptFeedback('x', true, { topic: 'my job', ideas: ['a', 'b'] }), /SO CHO BI\n2\n/)
 })
 
-test('lọc đề và so hai lần giải', () => {
+test('quiz filtering and two solving passes', () => {
     const { good, skipped } = c.parseQuiz(
         `1. She [...] in a bank. => A work / B works / C working / D to work => B => vì she
 He [...] tea. => A drink / B drinks / C drinking / D to drink => B => vì he
@@ -163,17 +163,17 @@ She [...] in a bank. => A work / B works / C working / D to work => B => lặp`,
     assert.equal(c.keepMatching(good, '1 B X\n').length, 0)
     assert.equal(c.parseQuiz('She [...] in a bank. => A work / B works / C working / D to work => B => x', 2, [good[0].id]).skipped, 1)
 })
-test('bước kế: bỏ qua bước nào thì không quay lại bước đó', () => {
+test('next step: a skipped step is not revisited', () => {
     assert.equal(c.nextStepIndex([false, false]), 0)
     assert.equal(c.nextStepIndex([true, false, true, false]), 3)
     assert.equal(c.nextStepIndex([false, true]), -1)
 })
-test('câu vừa sai quay lại trước', () => {
+test('just missed sentences come first', () => {
     const items = [{ id: 1, attempts: 1, lastCorrect: true }, { id: 2 }, { id: 3, attempts: 2, lastCorrect: false }, { id: 4, discarded: true }]
     assert.deepEqual(c.pickQuestions(items).map((x) => x.id), [3, 2, 1])
 })
 
-test('thống kê câu đúng sai', () => {
+test('right and wrong statistics', () => {
     let q = c.recordAnswer({ id: 1, lesson: 2 }, false, '2027-01-04')
     q = c.recordAnswer(q, true, '2027-01-04')
     q = c.recordAnswer(q, false, '2027-01-05')
@@ -189,7 +189,7 @@ test('thống kê câu đúng sai', () => {
     assert.equal(c.quizStats([], '2027-01-05').accuracy, null)
 })
 
-test('luyện đề: chia phần, chấm, làm lại', () => {
+test('exam practice: blocks, grading, redo', () => {
     const full = { id: 'a', createdAt: 1, key: {}, answers: {}, done: {} }
     assert.deepEqual(c.blocksOf(full).map((b) => b.numbers.length), [31, 18, 21, 30, 30, 16, 29, 25])
     const short = { ...full, id: 'b', createdAt: 2, key: { 7: 'A', 101: 'B', 102: 'C' }, answers: { 7: 'A', 101: 'B', 102: 'D' }, done: { r1: { date: '2027-01-05', seconds: 60 } } }
@@ -204,7 +204,7 @@ test('luyện đề: chia phần, chấm, làm lại', () => {
     assert.deepEqual([...c.studyDays([{ date: '2027-01-05' }], [again]).get('2027-01-05')].sort(), ['read', 'speak'])
     assert.deepEqual(c.quizStats([], '2027-01-05', c.examAnswers([short])).parts, [{ id: 5, total: 2, wrong: 1, rate: 50 }])
 })
-test('gộp phần để thi cả đề', () => {
+test('blocks merge into a full test', () => {
     const [a, b] = c.blocksOf({ key: { 7: 'A', 101: 'B', 102: 'C' } })
     const both = c.mergeBlocks([a, b])
     assert.deepEqual([both.keys, both.numbers, both.skill], [['l1', 'r1'], [7, 101, 102], 'both'])
@@ -213,7 +213,7 @@ test('gộp phần để thi cả đề', () => {
     assert.equal(c.mergeBlocks(c.blocksOf({ key })).name, 'Cả đề')
     assert.deepEqual([c.mergeBlocks(c.blocksOf({ key, items: {} })).name, c.mergeBlocks(c.blocksOf({ key, items: {} })).minutes], ['Trọn phần đọc', 75])
 })
-test('phần nghe chỉ còn ở đề giấy, kết quả nghe cũ vẫn tính, đề cào chỉ giữ chữ', () => {
+test('listening only on paper tests, old results still count, crawled tests keep text only', () => {
     const test = { id: 'x', format: 'toeic-lr', key: { 7: 'A', 101: 'B' }, answers: { 7: 'A' }, done: { part2: { date: 'a' } }, items: { 101: { text: 'q', photo: 'data:' } }, script: [{ from: 7, photo: 'data:', lines: [] }] }
     assert.deepEqual(c.blocksOf(test).map((b) => b.key), ['part5'])
     assert.deepEqual(c.blocksOf({ ...test, items: undefined, script: undefined }).map((b) => b.key), ['part2', 'part5'])
@@ -223,7 +223,7 @@ test('phần nghe chỉ còn ở đề giấy, kết quả nghe cũ vẫn tính,
     assert.deepEqual([plain.items, plain.script, plain.key], [{ 101: { text: 'q' } }, [{ from: 7, lines: [] }], test.key])
     assert.equal('script' in c.textOnly({ id: 'y' }), false)
 })
-test('bài nói và viết: dạng câu, lời nhắn, tách điểm', () => {
+test('speaking and writing: groups, prompts, scores', () => {
     const set = { id: 'w', kind: 'writing', items: { 1: { words: ['man', 'read'], scene: 'a man' }, 6: {}, 7: {}, 8: { text: 'Why?' } } }
     assert.deepEqual(c.taskGroups(set).map((g) => [g.key, g.numbers, g.minutes]), [['email', [6, 7], 20], ['essay', [8], 30]])
     assert.equal(c.nextTask([set], [{ setId: 'w', numbers: [6, 7] }], 'writing').group.key, 'essay')
@@ -237,13 +237,13 @@ test('bài nói và viết: dạng câu, lời nhắn, tách điểm', () => {
     assert.deepEqual([...c.studyDays([], [], [{ kind: 'writing', date: 'a' }, { kind: 'dictation', date: 'a' }]).get('a')], ['write', 'listen'])
     assert.deepEqual([1, 4, 5, 7, 8, 10, 11].map((n) => c.speakingTimes(n)[1]), [45, 30, 15, 30, 15, 30, 60])
 })
-test('đọc đáp án dán vào', () => {
+test('pasted answer key is read', () => {
     assert.deepEqual(c.parseKey('101. A 102 (B)\n103-c'), { 101: 'A', 102: 'B', 103: 'C' })
     assert.deepEqual(c.parseKey('ABC D', 101), { 101: 'A', 102: 'B', 103: 'C', 104: 'D' })
     assert.deepEqual(c.parseKey('không có gì'), {})
 })
 
-test('so từ máy nghe được', () => {
+test('compare with the words the device heard', () => {
     const missedWords = (a, b) => c.compareWords(a, b).filter((t) => t.missed).map((t) => t.word)
     assert.deepEqual(missedWords('I’m a web developer.', 'i am a web developer'), [])
     assert.deepEqual(missedWords('She works in a bank.', 'she work in a bank'), ['works'])
@@ -252,7 +252,7 @@ test('so từ máy nghe được', () => {
     assert.deepEqual(missedWords('I don’t work on Sundays.', 'i do not work on sundays'), [])
 })
 
-test('mở bản sao: mục mới hơn thắng, file hỏng thì không ghi', () => {
+test('opening a backup: newer wins, a broken file writes nothing', () => {
     const empty = { topics: [], takes: [], sentences: [], questions: [], tests: [], tasks: [] }
     const existing = { ...empty, sentences: [{ id: 'a', updatedAt: 5 }, { id: 'b', updatedAt: 1 }] }
     const file = { app: 'englishgym', ...empty, sentences: [{ id: 'a', updatedAt: 3 }, { id: 'b', updatedAt: 2 }, { id: 'c', updatedAt: 1 }] }

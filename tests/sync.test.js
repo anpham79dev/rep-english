@@ -35,14 +35,14 @@ const wipe = async () => {
     db.close()
 }
 
-test('đăng nhập: sai mật khẩu hoặc token lạ thì không vào được', async () => {
+test('sign in: a wrong password or unknown token is refused', async () => {
     server()
     await assert.rejects(login(account.email, 'wrong'), { status: 401 })
     await assert.rejects(sync(account.hash), { status: 401 })
     assert.equal(await login(' ME@example.com ', password), derived.toString('hex'))
 })
 
-test('đồng bộ: máy mới nhận đủ bài và bản ghi, không gửi lại thứ không đổi', async () => {
+test('sync: a new device gets records and audio, unchanged files are not resent', async () => {
     const remote = server()
     const token = await login(account.email, password)
     const voice = 'v'.repeat(4 * 1024 * 1024)
@@ -65,7 +65,7 @@ test('đồng bộ: máy mới nhận đủ bài và bản ghi, không gửi l�
     assert.equal([...remote.files.keys()].filter((p) => p.startsWith('part/')).length, 1)
 })
 
-test('xoá toàn bộ: máy khác cũng xoá, bài học sau đó vẫn còn', async () => {
+test('clear all: other devices clear too, later work stays', async () => {
     const remote = server()
     const token = await login(account.email, password)
     await wipe()
@@ -86,7 +86,7 @@ test('xoá toàn bộ: máy khác cũng xoá, bài học sau đó vẫn còn', a
     assert.deepEqual((await store.readAll()).takes, [])
 })
 
-test('đồng bộ: chỉ giữ bản ghi đầu và cuối của mỗi đề', () => {
+test('sync: keeps only the first and last recording of a topic', () => {
     const takes = [1, 2, 3].map((n) => ({ id: n, topicId: 1, createdAt: n }))
     const tasks = [{ id: 's', kind: 'speaking', numbers: [1, 2] }]
     assert.deepEqual([...syncFiles({ takes, tests: [{ id: 'x', pdfSize: 5 }], tasks })], [['1', null], ['3', null], ['x:pdf', 5], ['task-s:1', null], ['task-s:2', null]])

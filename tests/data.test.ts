@@ -10,7 +10,7 @@ import { Later, Never } from '../src/core/errors.ts'
 import type { Job } from '../src/contracts/job.ts'
 
 const rnd = (seed: number) => () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32
-test('phân trang: đi hết không sót, không lặp, kể cả khi trùng thứ hạng và có dòng mới chen vào', async () => {
+test('paging: nothing missed or repeated, even with ties and new rows', async () => {
     const db = await openDb('page')
     const word = (i: number, rank: number): Word => ({
         id: 'w' + String(i).padStart(4, '0'),
@@ -48,7 +48,7 @@ test('phân trang: đi hết không sót, không lặp, kể cả khi trùng th�
         want.slice(0, 100),
     )
 })
-test('hàng đợi: tắt máy bất cứ lúc nào vẫn không mất, không trùng', async () => {
+test('queue: a shutdown at any moment loses and duplicates nothing', async () => {
     class Crash extends Error {
         name = 'Crash'
     }
@@ -126,7 +126,7 @@ test('hàng đợi: tắt máy bất cứ lúc nào vẫn không mất, không t
     console.log(`   đã tắt máy đột ngột ${crashes} lần trong ${calls} lần làm`)
     assert.ok(crashes > 300)
 })
-test('hàng đợi: việc gấp trước, gộp trùng, hết hạn thì bỏ, lỗi không cứu được thì dừng', async () => {
+test('queue: urgent first, duplicates merged, expired dropped, fatal errors stop', async () => {
     const db = await openDb('q-rules')
     let t = 1e12
     const seen: unknown[] = []
@@ -168,7 +168,7 @@ test('hàng đợi: việc gấp trước, gộp trùng, hết hạn thì bỏ, 
     while (await q2.step('net'));
     assert.deepEqual(again, ['đầu', 'mới'])
 })
-test('hàng đợi: dữ liệu mới xếp vào lúc việc cũ hỏng thì vẫn còn', async () => {
+test('queue: data added while an old job fails is kept', async () => {
     const db = await openDb('q-fail')
     const t = 1e12
     for (const error of [new Later(t + 1000), new Error('mạng'), new Never('hỏng')]) {

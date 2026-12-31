@@ -9,7 +9,7 @@ import { page } from '../src/data/page.ts'
 import { makeRecord, rebuild, receive } from '../src/data/record.ts'
 
 const rnd = (seed: number) => () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32
-test('hai máy học khi mất mạng rồi gộp: mọi con số giống hệt nhau và đúng như tính lại từ đầu', async () => {
+test('two devices studying offline then merged give the same numbers as a recount', async () => {
     for (let k = 1; k <= 25; k++) {
         const r = rnd(k),
             dbs = [await openDb(`a${k}`), await openDb(`b${k}`)]
@@ -68,7 +68,7 @@ test('hai máy học khi mất mạng rồi gộp: mọi con số giống hệt 
         for (const d of a!.days) assert.equal(d.n, good.filter((e) => e.day === d.day).length)
     }
 })
-test('nâng cấp kho: thêm ngăn và chỉ mục, việc cũ còn nguyên', async () => {
+test('store upgrade: new stores and indexes, old jobs kept', async () => {
     const old = await openDB('up', 1, {
         upgrade: (d) =>
             void d.createObjectStore('events', { keyPath: 'id' }).createIndex('day', ['day', 'id']),
@@ -85,7 +85,7 @@ test('nâng cấp kho: thêm ngăn và chỉ mục, việc cũ còn nguyên', as
         50,
     )
 })
-test('Sổ lỗi: lấy theo nhóm, lỗi hại nhất đứng đầu', async () => {
+test('error log: by group, the most harmful first', async () => {
     const db = await openDb('log')
     let t = 1e12
     const rec = makeRecord(
@@ -104,7 +104,7 @@ test('Sổ lỗi: lấy theo nhóm, lỗi hại nhất đứng đầu', async ()
         ['nang', 'vua', 'nhe'],
     )
 })
-test('bỏ một việc thì Sổ lỗi và tổng ngày cùng giảm, dù không ghi kèm điểm yếu', async () => {
+test('removing an event lowers the error log and the day totals', async () => {
     const db = await openDb('void')
     let t = 1e12
     const rec = makeRecord(
@@ -116,7 +116,7 @@ test('bỏ một việc thì Sổ lỗi và tổng ngày cùng giảm, dù khôn
     assert.equal((await db.get('points', 'p'))!.wrong, 0)
     assert.equal(await db.get('days', 'd'), undefined)
 })
-test('tính lại từ đầu ra đúng như cộng dồn, và dọn dòng thừa', async () => {
+test('a recount matches the running totals and drops empty rows', async () => {
     const db = await openDb('rebuild')
     const r = rnd(7)
     let t = 1e12

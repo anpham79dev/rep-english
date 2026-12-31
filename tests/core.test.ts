@@ -6,14 +6,14 @@ import { allow, nextReset } from '../src/core/quota.ts'
 import type { StudyEvent } from '../src/contracts/event.ts'
 
 const rnd = (seed: number) => () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 2 ** 32
-test('mã việc luôn tiến, kể cả khi đồng hồ lùi', () => {
+test('job ids only go forward, even if the clock goes back', () => {
     let t = 1798761600000
     const next = makeIds('ph', () => t)
     const ids = [next(), next(), ((t -= 5000), next()), ((t += 9000), next())]
     assert.deepEqual([...ids].sort(), ids)
     assert.equal(new Set(ids).size, 4)
 })
-test('cộng dồn ra đúng như tính lại từ đầu, 300 lịch sử ngẫu nhiên', () => {
+test('running totals match a recount, 300 random histories', () => {
     for (let k = 1; k <= 300; k++) {
         const r = rnd(k)
         let t = 1798761600000
@@ -37,7 +37,7 @@ test('cộng dồn ra đúng như tính lại từ đầu, 300 lịch sử ngẫ
         assert.equal(add(one, log[3]!), null)
     }
 })
-test('bốn bậc và nút Tôi không nói vậy', () => {
+test('four levels and the "I did not say that" button', () => {
     const e = (n: number, day: string, x: Partial<StudyEvent>): StudyEvent => ({
         id: '00' + n,
         day,
@@ -74,12 +74,12 @@ test('bốn bậc và nút Tôi không nói vậy', () => {
         3,
     )
 })
-test('hạn mức ngày trở lại lúc 15 giờ mùa đông, 14 giờ mùa hè ở Việt Nam', () => {
+test('the daily quota resets at 15:00 in winter and 14:00 in summer, Vietnam time', () => {
     const vn = (t: number) => new Date(t).toLocaleString('sv', { timeZone: 'Asia/Ho_Chi_Minh' })
     assert.equal(vn(nextReset(Date.parse('2027-01-04T20:00+07:00'))), '2027-01-05 15:00:00')
     assert.equal(vn(nextReset(Date.parse('2027-07-04T20:00+07:00'))), '2027-07-05 14:00:00')
 })
-test('chừa phần cho lúc đang học, và không gọi quá nhịp mỗi phút', () => {
+test('quota is kept for live use and the per minute limit holds', () => {
     const q = { perMinute: 3, perDay: 100, keep: 40 }
     const now = Date.parse('2027-01-04T20:00+07:00')
     const u = { day: '2027-01-04', count: 60, recent: [] as number[] }
