@@ -1,19 +1,35 @@
-<p align="center">
-  <img src="public/assets/readme-img.png" alt="rep-english" width="100%">
-</p>
+<div align="center">
 
+<img src="docs/banner.png" width="220" alt="A gentleman lifting a barbell made of English books" />
 
-# rep-english
+# Rep English
 
-A static web app (shown as Rep English) for practising reading, speaking and writing over 12 weeks, from 4 January to 28 March 2027. Listening is practised outside the app with books and podcasts. Reading uses ETS tests, speaking uses 15 topics of your own, and TOEIC-style speaking and writing tasks are graded by Gemini. Built with Svelte 5 and Vite. No server of its own. Data lives in IndexedDB on the device, and signing in syncs it between devices through a private Vercel Blob store.
+**Twelve weeks of English reps: read, speak and write a little every day.**
 
-The UI is in Vietnamese. Code comments and documentation are in English.
+[![check](https://github.com/anpham79dev/rep-english/actions/workflows/check.yml/badge.svg)](https://github.com/anpham79dev/rep-english/actions/workflows/check.yml)
+![Svelte 5](https://img.shields.io/badge/Svelte-5-FF3E00?logo=svelte&logoColor=white)
+![Vite 8](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+![Graded by Gemini](https://img.shields.io/badge/Graded%20by-Gemini-8E75B2?logo=googlegemini&logoColor=white)
+![Works offline](https://img.shields.io/badge/Works-offline-2F7D32)
 
-| Document | Contents |
-| --- | --- |
-| README (this file) | How to run it, features, file list, how to add tests and questions |
-| [ARCHITECTURE.md](ARCHITECTURE.md) | How the code is split, where data lives, the main flows |
-| [CLAUDE.md](CLAUDE.md) | Rules for Claude Code when editing the repo |
+[![Get started](https://img.shields.io/badge/GET%20STARTED-RUN%20IT%20LOCALLY-2563EB?style=for-the-badge)](#get-started)
+
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/home-dark.png" />
+    <img src="docs/home-light.png" width="860" alt="Rep English home page with reading, speaking and writing cards" />
+</picture>
+
+</div>
+
+Rep English is a static web app for a 12-week plan, from 4 January to 28 March 2027. Reading uses ETS tests, speaking uses 15 topics of your own, and TOEIC-style speaking and writing tasks are graded by Gemini. Listening is practised outside the app with books and podcasts.
+
+It is built with Svelte 5 and Vite. Data lives in IndexedDB on the device, and signing in syncs it between devices through a private Vercel Blob store. The UI is in Vietnamese; code comments and documentation are in English.
+
+## Screenshots
+
+| Grammar | Practice |
+| :---: | :---: |
+| ![Grammar](docs/grammar.png) | ![Practice](docs/practice.png) |
 
 ## Features
 
@@ -30,41 +46,58 @@ The UI is in Vietnamese. Code comments and documentation are in English.
 | Saved sentences | Spaced review, search, edit |
 | Profile (top bar) | Sign in and sync, save and open backups, delete all data |
 
-**Deploy to Vercel:** import the repository, connect a private Blob store (it adds `BLOB_READ_WRITE_TOKEN`) and set `GEMINI_API_KEY`. To deploy from GitHub Actions instead of the Git integration, add the secrets `VERCEL_TOKEN`, `VERCEL_ORG_ID` and `VERCEL_PROJECT_ID`.
+## Get started
 
-**Gemini in the app:** copy `.env.example` to `.env.local`, set `GEMINI_API_KEY` (from https://aistudio.google.com/apikey) and restart `npm run dev`. On Vercel set the same variables. Without a key the copy and paste flow still works.
-
-## Running
+Requires [Node.js](https://nodejs.org) 24 or later.
 
 ```sh
-npm install                          # once
-(cd tools/crawler && npm install)    # once, only for the crawl buttons under npm run dev
-npm run dev                          # opens http://localhost:3000
-npm test                             # logic tests
-npm run check                        # type check, layer rules, then tests
-npm run build                        # writes dist/
+npm install
+npm run dev
 ```
 
-Needs Node 24 or later.
+Open http://localhost:3000. Keep port 3000, because the data belongs to the address. The copy on Vercel has its own data; move between the two by signing in on both, or with a backup from the profile.
 
-Keep port 3000, because the data belongs to the address. The copy on Vercel has its own data; move between the two by signing in on both, or with a backup from the profile.
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Start the app on http://localhost:3000 |
+| `npm test` | Run the logic tests |
+| `npm run check` | Type check, layer rules, then tests |
+| `npm run build` | Write the static site to `dist/` |
+| `npm version patch` | Release (or `minor`, `major`): checks, builds, bumps the version, commits, tags and pushes. Commit everything first |
 
-To release, commit everything, then run `npm version patch` (or `minor`, `major`). It runs `npm run check`, builds, bumps the number in `package.json`, commits, tags and pushes. The app shows that number.
+The crawl buttons under `npm run dev` need one more install: `(cd tools/crawler && npm install)`.
 
-To deploy on Vercel, create a project from this repo; `vercel.json` already has the build command. Recording on a phone needs HTTPS, so test it on the Vercel copy.
+**Gemini:** copy `.env.example` to `.env.local`, set `GEMINI_API_KEY` (from https://aistudio.google.com/apikey) and restart `npm run dev`. Without a key the copy and paste flow still works.
 
-## Sign-in and sync
+## Deploy to Vercel
+
+1. Create a project from this repository; `vercel.json` already has the build command.
+2. Connect a **private Blob** store, which adds `BLOB_READ_WRITE_TOKEN`.
+3. Set `GEMINI_API_KEY`.
+
+To deploy from GitHub Actions instead of the Git integration, add the secrets `VERCEL_TOKEN`, `VERCEL_ORG_ID` and `VERCEL_PROJECT_ID`. Recording on a phone needs HTTPS, so test it on the Vercel copy.
+
+## Documentation
+
+[ARCHITECTURE.md](ARCHITECTURE.md) covers how the code is split, where data lives and the main flows. [CLAUDE.md](CLAUDE.md) holds the rules for Claude Code when editing the repo.
+
+<details>
+<summary><b>Sign-in and sync</b></summary>
 
 One account, checked by the `/api/sync` function on Vercel. Its email and a hash of its password are in `api/_account.js`. Set up once: in the Vercel project open Storage, create a **private Blob** store, connect it to the project and redeploy. Under `npm run dev` synced files go to `.sync/` on this machine, or to the Blob store when `BLOB_READ_WRITE_TOKEN` is in `.env.local`.
 
 To change the password, put a new hash in `api/_account.js`: `salt` is any random text, `hash` is SHA-256 of `scrypt(password, salt, 32, { N: 2 ** 17 })`. Keep the repository private.
 
-The app opens on a sign-in screen (except `build:personal`, which has no server). The session stays on the device, so it also works offline after the first sign-in. Study records, added tests, recordings and test PDFs then sync when the app opens or goes to the background, or with The sync-now button. Finished steps of today and writing drafts stay on the device. The delete-all button in the profile empties the device and the server, and the other devices clear theirs at their next sync.
+The app opens on a sign-in screen (except `build:personal`, which has no server). The session stays on the device, so it also works offline after the first sign-in. Study records, added tests, recordings and test PDFs then sync when the app opens or goes to the background, or with the sync-now button. Finished steps of today and writing drafts stay on the device. The delete-all button in the profile empties the device and the server, and the other devices clear theirs at their next sync.
 
-## Files
+</details>
+
+<details>
+<summary><b>File map</b></summary>
 
 | File | Job |
 | --- | --- |
+| `index.html` | The page and the loading screen, drawn before any script runs; `src/lib/splash.js` hides it |
 | `src/App.svelte` | Frame: sidebar, top bar, screens, overlays, dialog, toasts |
 | `src/app.svelte.js` | State and actions, the whole app shares one `app` object |
 | `src/state/` | Parts of `app` mixed in: reading tests, speaking and writing, grammar bank, sync |
@@ -91,7 +124,10 @@ The app opens on a sign-in screen (except `build:personal`, which has no server)
 | `tools/crawler/` | The crawler. `vite-plugin.mjs` connects it to the crawl buttons under `npm run dev` |
 | `public/assets/` | Hand-drawn art for the 15 topics, Lucide icons (ISC), one Tabler icon (MIT). The Be Vietnam Pro font (OFL) comes from `@fontsource` |
 
-## Practice tests
+</details>
+
+<details>
+<summary><b>Practice tests</b></summary>
 
 - **ETS tests you own:** on the test practice screen press the add-test button, choose the PDF and paste the answer key. If the key also covers questions 1 to 100, you get a listening answer sheet too.
 - **Crawling:** the crawl-tests button exists only under `npm run dev`. It fetches the official ETS sample test (60 questions), Learn English Feel Good (28 questions), ESL Lounge (14 sets, 612 questions) and 990English (91 tests of 200 questions plus ETS 2016 Test 5 with 195). The app only uses their reading parts. The crawler also combines ESL Lounge exercises with self-written passages into 2 mock tests of 200 questions. The terms of 990English forbid automated downloading.
@@ -100,7 +136,10 @@ The app opens on a sign-in screen (except `build:personal`, which has no server)
 - **Never put tests into `public/` or git.** These sources do not allow republishing, so tests only live in the browser's IndexedDB.
 - **Backups** hold answer keys and results, not PDFs, so after opening one on another device add the PDF again. Signing in syncs the PDFs too.
 
-## Rules easy to forget
+</details>
+
+<details>
+<summary><b>Rules easy to forget</b></summary>
 
 - File, function, variable and CSS class names, comments and documentation are in English. Text on screen is in Vietnamese.
 - Topic status, pass date and streak are derived from speaking takes (`takes`), submitted test blocks (`tests`) and speaking and writing attempts (`tasks`). They are not stored.
@@ -108,7 +147,10 @@ The app opens on a sign-in screen (except `build:personal`, which has no server)
 - Every record has `updatedAt`, the time of the last change. When a backup is opened the newer record wins.
 - `navigator.share()` must be called directly inside the tap, with no `await` before it.
 
-## Adding quiz questions
+</details>
+
+<details>
+<summary><b>Adding quiz questions</b></summary>
 
 The quick way: run `npm run dev`, open the grammar screen, press the crawl-all button, then review each batch right there.
 
@@ -127,3 +169,5 @@ npm test
 ```
 
 Sources: VOA Learning English (public domain) and Tatoeba (CC BY 2.0 France).
+
+</details>
