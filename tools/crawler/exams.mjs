@@ -1,19 +1,17 @@
-// Cào đề luyện thi. Kết quả chỉ trả về cho trình duyệt trên máy này, không ghi vào public/ vì các nguồn này không cho đăng lại.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { load } from 'cheerio'
 import { fullTests } from './full-tests.mjs'
+import { beReadyReading } from './beready.mjs'
 import { extraPapers } from './papers.mjs'
 import { extractText, getDocumentProxy } from 'unpdf'
 import { resolve } from './shared.mjs'
 
 const ETS_PDF = 'https://www.ets.org/content/dam/ets-org/pdfs/toeic/toeic-listening-reading-sample-test.pdf'
 const PRACTICE = 'https://www.learnenglishfeelgood.com/exam-prep/'
-/** Câu đầu của mỗi Part trong đề 200 câu */
 const FIRST_NUMBER = { 3: 32, 4: 71, 5: 101, 6: 131, 7: 147 }
 const UA = 'englishgym/1.0 (personal study)'
 const wait = (ms) => new Promise((r) => setTimeout(r, ms))
 
-/** File có rồi thì không tải lại. Mỗi lần tải cách nhau 2 giây. */
 export async function download(url, name) {
     const file = resolve('raw/exam-' + name)
     if (existsSync(file)) return readFileSync(file)
@@ -26,13 +24,11 @@ export async function download(url, name) {
     return data
 }
 
-/** Bảng đáp án cuối đề mẫu: "1 A 101 D" */
 export function parseEtsKey(text) {
     const table = text.slice(text.lastIndexOf('Correct Answers'))
     return Object.fromEntries([...table.matchAll(/\b(\d{1,3})\s+([A-D])\b/g)].map((m) => [m[1], m[2]]))
 }
 
-/** Lời thoại phần nghe, chia theo nhóm câu. Giọng ghi như trong đề: M-Cn, W-Br, N là người dẫn. */
 export function parseEtsScript(text) {
     const start = text.indexOf('SCRIPT FOR THE LISTENING')
     const body = text.slice(start, text.indexOf('This is the end of the Listening test', start))
@@ -60,7 +56,6 @@ export function parseEtsScript(text) {
     return groups
 }
 
-/** Trang trắc nghiệm của Learn English Feel Good */
 export function parsePracticePage(html, part) {
     const $ = load(html)
     const clean = (e) => $(e).text().replace(/\s+/g, ' ').trim()
@@ -78,14 +73,12 @@ export function parsePracticePage(html, part) {
     return { passage, items, key }
 }
 
-/** Câu nào nằm ở trang PDF nào, tính trang đầu tiên có câu đó */
 export function findPages(pages, numbers) {
     const found = numbers.map((n) => [n, pages.findIndex((text) => new RegExp(`^\\s*${n}\\.\\s`, 'm').test(text)) + 1])
     return Object.fromEntries(found.filter(([, page]) => page))
 }
 
-// The printed sample has two columns. Read each question's rectangle separately
-// so a line from the opposite column never becomes part of an answer.
+// the sample has two columns, read them separately
 async function printedItems(doc, key, pages) {
     const items = {}
     for (let page = 1; page <= doc.numPages; page++) {
@@ -229,5 +222,5 @@ export async function crawlExams() {
     }
     const exercises = await loungeExams()
     const full = await fullTests(exercises.map(({ test }) => test), download)
-    return [{ test: ets, pdf: pdf.toString('base64') }, { test: practice }, ...exercises, ...full, ...await extraPapers()]
+    return [{ test: ets, pdf: pdf.toString('base64') }, { test: practice }, ...exercises, ...full, ...await beReadyReading(download), ...await extraPapers()]
 }
