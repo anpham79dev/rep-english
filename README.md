@@ -30,6 +30,8 @@ The UI is in Vietnamese. Code comments and documentation are in English.
 | Saved sentences | Spaced review, search, edit |
 | Profile (top bar) | Sign in and sync, save and open backups, delete all data |
 
+**Deploy to Vercel:** import the repository, connect a private Blob store (it adds `BLOB_READ_WRITE_TOKEN`) and set `GEMINI_API_KEY`. To deploy from GitHub Actions instead of the Git integration, add the secrets `VERCEL_TOKEN`, `VERCEL_ORG_ID` and `VERCEL_PROJECT_ID`.
+
 **Gemini in the app:** copy `.env.example` to `.env.local`, set `GEMINI_API_KEY` (from https://aistudio.google.com/apikey) and restart `npm run dev`. On Vercel set the same variables. Without a key the copy and paste flow still works.
 
 ## Running

@@ -17,3 +17,24 @@ jobs:
             - run: npm run check
             - run: npm ci && npm test
               working-directory: tools/crawler
+    # Skipped until the VERCEL_TOKEN secret exists. Do not combine with Vercel's own Git integration.
+    deploy:
+        needs: check
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        runs-on: ubuntu-latest
+        env:
+            VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+            VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+            VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+        steps:
+            - uses: actions/checkout@v4
+              if: env.VERCEL_TOKEN != ''
+            - uses: actions/setup-node@v4
+              if: env.VERCEL_TOKEN != ''
+              with:
+                  node-version: 24
+            - run: |
+                  npx --yes vercel@latest pull --yes --environment=production --token="$VERCEL_TOKEN"
+                  npx --yes vercel@latest build --prod --token="$VERCEL_TOKEN"
+                  npx --yes vercel@latest deploy --prebuilt --prod --token="$VERCEL_TOKEN"
+              if: env.VERCEL_TOKEN != ''
