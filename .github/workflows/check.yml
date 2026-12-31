@@ -20,7 +20,7 @@ jobs:
     # Skipped until the VERCEL_TOKEN secret exists. Do not combine with Vercel's own Git integration.
     deploy:
         needs: check
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
         runs-on: ubuntu-latest
         env:
             VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
