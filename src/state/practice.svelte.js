@@ -4,16 +4,14 @@ import * as voice from '../lib/voice.js'
 import { BANK_TYPES, bankItem, cardItems, episodePrompt, seeded, take, gamePrompt, interviewPrompt, mixTypes, parseMistakes, toItem, weekOf } from '../lib/practice.js'
 import { grade } from '../core/grade.ts'
 import { makeDrill } from '../lib/errorlog.js'
-import { copyText } from './shared.js'
+import { loadContent } from './shared.js'
 
-const [plan, samples] = await Promise.all(['plan', 'items'].map(async (name) => (await fetch(`content/${name}.json`)).json()))
-const shuffle = (list) => list.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(([, x]) => x)
+const [plan, samples] = await Promise.all(['plan', 'items'].map(loadContent))
 let bank
-const loadBank = () => (bank ??= (async () => {
-    const lessons = Object.keys(await (await fetch('content/questions/index.json')).json())
-    const files = await Promise.all(lessons.map(async (n) => (await fetch(`content/questions/${n.padStart(2, '0')}.json`)).json()))
-    return files.flat()
-})())
+const loadBank = () => (bank ??= loadContent('questions/index').then(async (index) => (await Promise.all(Object.keys(index).map((n) => loadContent(`questions/${n.padStart(2, '0')}`)))).flat()))
+
+/** Short answers with more than one right wording. */
+const FREE = [15, 57]
 
 export const withPractice = (Base) => class extends Base {
     content = plan
@@ -37,8 +35,18 @@ export const withPractice = (Base) => class extends Base {
     }
     resetDrill() {
         const item = this.drillItem
-        const shuffled = item?.frame === 'order' ? shuffle(item.parts) : []
-        Object.assign(this.drill, { reply: [], texts: [], result: null, hidden: false, shuffled })
+        const shuffled = item?.frame === 'order' ? core.shuffle(item.parts) : []
+        Object.assign(this.drill, { reply: [], texts: [], result: null, verdict: null, unchecked: false, hidden: false, shuffled })
+    }
+    logPlay(type, extra) {
+        return this.save({ plays: [this.newPlay(type, extra)] })
+    }
+    newPlay(type, extra) {
+        return { id: crypto.randomUUID(), type, date: core.localToday(), createdAt: Date.now(), ...extra }
+    }
+    /** The last finished test of this name, to compare with. */
+    lastRun(name) {
+        return this.plays.filter((p) => p.title === name && p.total).at(-1)
     }
     async playBank({ count, weak, missed, heal, lives, monthly }, name, typeId = 0) {
         let pool = await loadBank()
@@ -54,40 +62,40 @@ export const withPractice = (Base) => class extends Base {
         const picked = take(pool, count, random)
         const spare = heal ? take(pool.filter((q) => !picked.includes(q)), 30).map(bankItem) : []
         const items = picked.map((q) => ({ ...bankItem(q), type: name, typeId }))
-        const before = this.plays.filter((p) => p.title === name && p.total).at(-1)
-        this.start(items, { name, typeId, heal, spare, lives, before, scored: true })
+        this.start(items, { name, typeId, heal, spare, lives, before: this.lastRun(name), scored: true })
     }
     playCheck(check) {
         if (check.bank) return this.playBank(check.bank, check.name)
         const items = check.types.flatMap((n) => (samples[n] ?? []).map((raw, i) => toItem(plan.types[n - 1], raw, i)))
-        this.start(take(items, 12), { name: check.name, scored: true, before: this.plays.filter((p) => p.title === check.name && p.total).at(-1) })
+        this.start(take(items, 12), { name: check.name, scored: true, before: this.lastRun(check.name) })
     }
     playType(type) {
         if (type.n in BANK_TYPES) return this.playBank(BANK_TYPES[type.n], type.name, type.n)
         if (this.hasItems(type)) return this.start(take(samples[type.n].map((raw, i) => toItem(type, raw, i)), 5))
-        this.game = { title: type.name, note: type.how, example: type.example, prompt: gamePrompt(type, this.planWeek), type: type.n }
+        this.openGame({ title: type.name, note: type.how, example: type.example, prompt: gamePrompt(type, this.planWeek), type: type.n })
     }
     playMix() {
         const own = makeDrill(this.errorRows).slice(0, 2)
         const types = mixTypes(plan.types.filter((t) => samples[t.n]), this.plays, 6 - own.length)
-        this.start(shuffle([...own, ...types.map((t) => toItem(t, take(samples[t.n], 1)[0]))]))
+        this.start(core.shuffle([...own, ...types.map((t) => toItem(t, take(samples[t.n], 1)[0]))]))
     }
     playCards() {
         this.start(cardItems(this.dueToday, this.sentences))
     }
+    openGame(game) {
+        this.chat = []
+        this.game = game
+    }
     playEpisode() {
         const week = this.planWeek
-        this.game = { title: week.episode.title, note: week.episode.story, example: week.episode.goal, prompt: episodePrompt(week) }
+        this.openGame({ title: week.episode.title, note: week.episode.story, example: week.episode.goal, prompt: episodePrompt(week) })
     }
     playInterview(group) {
-        this.game = { title: `Phỏng vấn: ${group.group}`, note: 'Gemini hỏi từng câu, bạn trả lời bằng giọng nói.', prompt: interviewPrompt(group.questions) }
-    }
-    async copyGame() {
-        this.notify((await copyText(this.game.prompt)) ? 'Đã chép. Mở Gemini rồi dán vào.' : 'Không chép được, hãy bôi đen rồi chép.')
+        this.openGame({ title: `Phỏng vấn: ${group.group}`, note: 'Gemini hỏi từng câu, bạn trả lời bằng giọng nói.', prompt: interviewPrompt(group.questions) })
     }
     async finishGame(pasted) {
         const mistakes = parseMistakes(pasted)
-        await this.save({ plays: [{ id: crypto.randomUUID(), type: this.game.type ?? 0, date: core.localToday(), createdAt: Date.now(), mistakes }] })
+        await this.logPlay(this.game.type ?? 0, { mistakes })
         this.game = null
         this.notify(mistakes.length ? `Đã ghi, ${mistakes.length} lỗi vào Sổ lỗi.` : 'Đã ghi một lượt chơi.')
     }
@@ -128,7 +136,16 @@ export const withPractice = (Base) => class extends Base {
     }
     async checkDrill() {
         const item = this.drillItem
-        const ok = !!grade(item, this.drillAnswer())?.every(Boolean)
+        const reply = this.drillAnswer()
+        let ok = !!grade(item, reply)?.every(Boolean)
+        // free writing: AI decides what rules cannot
+        const free = item.frame === 'type-long' ? item.grade !== 'compare' : FREE.includes(item.typeId)
+        const passed = ok
+        if (free && this.hasAI && (item.grade === 'rule' ? passed : !passed)) {
+            const verdict = await this.judge(item, reply.join(' '))
+            if (verdict) ((ok = verdict.ok), (this.drill.verdict = verdict))
+        }
+        this.drill.unchecked = free && item.grade === 'rule' && ok && !this.drill.verdict
         this.drill.result = ok
         if (ok) this.drill.correct++
         else {
@@ -139,14 +156,14 @@ export const withPractice = (Base) => class extends Base {
         const via = ['choose', 'tap-text', 'pair'].includes(item.frame) ? 'read' : 'write'
         const changes = {}
         if (item.point) changes.drills = [{ id: crypto.randomUUID(), point: item.point, via, ok: ok ? 1 : 0, date }]
-        if (item.typeId) changes.plays = [{ id: crypto.randomUUID(), type: item.typeId, date, createdAt: Date.now() }]
+        if (item.typeId) changes.plays = [this.newPlay(item.typeId)]
         if (item.card) changes.sentences = [core.gradeSentence(item.card, ok, date)]
         if (Object.keys(changes).length) await this.save(changes)
     }
     /** Skipping counts as played, so the mix rests this type. */
     async skipDrill() {
         const { typeId } = this.drillItem
-        if (typeId) await this.save({ plays: [{ id: crypto.randomUUID(), type: typeId, date: core.localToday(), createdAt: Date.now() }] })
+        if (typeId) await this.logPlay(typeId)
         this.nextDrill()
     }
     async nextDrill() {
@@ -154,6 +171,6 @@ export const withPractice = (Base) => class extends Base {
         this.drill.i = out ? this.drill.items.length : this.drill.i + 1
         if (this.drillItem) return this.resetDrill()
         const { scored, name, typeId = 0, correct, wrong } = this.drill
-        if (scored) await this.save({ plays: [{ id: crypto.randomUUID(), type: typeId, title: name, correct, total: correct + wrong, date: core.localToday(), createdAt: Date.now() }] })
+        if (scored) await this.logPlay(typeId, { title: name, correct, total: correct + wrong })
     }
 }

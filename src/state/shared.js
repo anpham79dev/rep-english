@@ -4,6 +4,9 @@ export const local = {
     get: (k) => JSON.parse(localStorage.getItem('eg:' + k) ?? 'null'),
     set: (k, x) => localStorage.setItem('eg:' + k, JSON.stringify(x)),
 }
+/** A JSON file from public/content. */
+export const loadContent = async (name) => (await fetch(`content/${name}.json`)).json()
+export const readClipboard = async () => (await navigator.clipboard?.readText?.().catch(() => '')) ?? ''
 export const copyText = (text) =>
     navigator.clipboard?.writeText(text).then(() => true, () => false) ?? Promise.resolve(false)
 export const emptyBars = () => Array.from({ length: 60 }, () => ({ height: 0, stuck: false }))

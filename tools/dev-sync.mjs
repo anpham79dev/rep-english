@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto'
 import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import { loadEnv } from 'vite'
 import { handle } from '../api/_sync.js'
+import { handle as handleAI } from '../api/_ai.js'
 import { account } from '../api/_account.js'
 
 const folder = new URL('../.sync/', import.meta.url)
@@ -32,18 +33,20 @@ export const devSync = (mode) => ({
             process.env.BLOB_READ_WRITE_TOKEN = env.BLOB_READ_WRITE_TOKEN
             storage = (await import('../api/_blob.js')).blobStorage
         }
-        middlewares.use('/api/sync', async (req, res) => {
+        const route = (path, answer) => middlewares.use(path, async (req, res) => {
             try {
                 const chunks = []
                 for await (const chunk of req) chunks.push(chunk)
                 const body = ['GET', 'HEAD'].includes(req.method) ? undefined : Buffer.concat(chunks)
-                const request = new Request('http://localhost/api/sync' + req.url.replace(/^\//, ''), { method: req.method, headers: req.headers, body })
-                const response = await handle(request, storage, account)
+                const request = new Request('http://localhost' + path + req.url.replace(/^\//, ''), { method: req.method, headers: req.headers, body })
+                const response = await answer(request)
                 res.writeHead(response.status, Object.fromEntries(response.headers))
                 res.end(Buffer.from(await response.arrayBuffer()))
             } catch (e) {
                 res.writeHead(500).end(e.message)
             }
         })
+        route('/api/sync', (request) => handle(request, storage, account))
+        route('/api/ai', (request) => handleAI(request, account, env))
     },
 })

@@ -2,9 +2,9 @@ import * as core from '../lib/core.js'
 import * as store from '../lib/store.js'
 import * as voice from '../lib/voice.js'
 import { recordAudio, audioFile, askMic, mergeToWav } from '../lib/recorder.js'
-import { local, copyText, emptyBars, barAt, raiseBar, canShareFile, wordId } from './shared.js'
+import { local, loadContent, readClipboard, copyText, emptyBars, barAt, raiseBar, canShareFile, wordId } from './shared.js'
 
-const bundledSets = await (await fetch('content/tasks.json')).json()
+const bundledSets = await loadContent('tasks')
 
 export const withTasks = (Base) => class extends Base {
     // ---------- TOEIC speaking and writing ----------
@@ -147,7 +147,7 @@ export const withTasks = (Base) => class extends Base {
         this.notify((await copied) ? 'Đã chép lời nhắn. Dán vào Gemini rồi gửi.' : 'Trình duyệt không cho chép.')
     }
     async pasteReview() {
-        const text = await navigator.clipboard?.readText?.().catch(() => '')
+        const text = await readClipboard()
         if (text) this.taskResult.text = text
         return this.saveReview()
     }

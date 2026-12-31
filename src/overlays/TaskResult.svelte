@@ -28,6 +28,10 @@
         <h3>Câu đã thêm vào danh sách ôn</h3>
         <ul>{#each t.review.sentences as { vi, en }}<li><b lang="en">{en}</b><small class="under">{vi}</small></li>{/each}</ul>
     {:else}
+        {#if app.hasAI}
+            <Button kind="large wide" icon="send" disabled={app.aiBusy || (speaking && !result.hasFile)} onclick={() => app.scoreTask()}>{app.aiBusy ? 'Gemini đang chấm' : 'Chấm ngay trong app'}</Button>
+            <p class="muted">Hoặc làm qua app Gemini như dưới đây.</p>
+        {/if}
         <ol class="numbered">
             <li><p>{speaking ? (result.canShare ? 'Bấm nút dưới, chọn Gemini, rồi dán lời nhắn và gửi.' : 'Bấm nút dưới, mở Gemini, gắn file vừa tải, dán lời nhắn rồi gửi.') : 'Bấm nút dưới, mở Gemini, dán rồi gửi.'}</p>
                 <Button kind="soft" icon="send" disabled={speaking && !result.hasFile} onclick={() => app.sendTask()}>{sendLabel}</Button></li>

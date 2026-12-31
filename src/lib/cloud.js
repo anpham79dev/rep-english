@@ -12,6 +12,17 @@ async function call(token, query = '', options = {}) {
     }
     return response
 }
+const base64 = (blob) => new Promise((done) => {
+    const reader = new FileReader()
+    reader.onload = () => done(reader.result.slice(reader.result.indexOf(',') + 1))
+    reader.readAsDataURL(blob)
+})
+export async function askGemini(token, prompt, audio = []) {
+    const parts = await Promise.all(audio.map(async (b) => ({ mimeType: b.type.split(';')[0], data: await base64(b) })))
+    const response = await fetch('/api/ai', { method: 'POST', headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify({ prompt, audio: parts }) })
+    if (!response.ok) throw new Error((await response.text()) || 'Không gọi được Gemini.')
+    return (await response.json()).text
+}
 export const login = async (email, password) =>
     (await (await call(null, '?op=login', { method: 'POST', body: JSON.stringify({ email, password }) })).json()).token
 

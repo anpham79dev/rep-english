@@ -1,5 +1,5 @@
 // Error log and drills, derived from the stored records
-import { examAnswers } from './core.js'
+import { examAnswers, shuffle } from './core.js'
 import { replay, level } from '../core/levels.ts'
 import { plain } from '../core/grade.ts'
 
@@ -48,14 +48,6 @@ export function wrongWords(wrong, right) {
     return out
 }
 
-const shuffle = (list, random) => {
-    const a = [...list]
-    for (let i = a.length - 1; i > 0; i--) {
-        const j = Math.floor(random() * (i + 1))
-        ;[a[i], a[j]] = [a[j], a[i]]
-    }
-    return a
-}
 const FRAMES = ['choose', 'tap-text', 'order', 'type-short']
 
 /** Up to 5 exercises made from the learner's own mistakes, rotating through four frames. */

@@ -3,6 +3,7 @@
 export const sum = (items, pick) => items.reduce((s, x) => s + pick(x), 0)
 export const minutesOf = (blocks) => sum(blocks, (b) => b.minutes)
 export const countOf = (blocks) => sum(blocks, (b) => b.numbers.length)
+export const shuffle = (list, random = Math.random) => list.map((x) => [random(), x]).sort((a, b) => a[0] - b[0]).map(([, x]) => x)
 
 // ---------- Days ----------
 export const localToday = () => new Date().toLocaleDateString('sv')
@@ -11,6 +12,7 @@ export function addDays(date, n) {
     d.setUTCDate(d.getUTCDate() + n)
     return d.toISOString().slice(0, 10)
 }
+export const daysBetween = (from, to) => Math.round((Date.parse(to) - Date.parse(from)) / 864e5)
 export const mondayOf = (date) => addDays(date, -((new Date(date + 'T00:00Z').getUTCDay() + 6) % 7))
 
 // ---------- Study schedule ----------
@@ -234,7 +236,7 @@ Rules:
 - Simple words about work, coding and daily life.
 - Spread the correct letters evenly from A to D.`
 
-export const questionLine = (c, i) =>
+const questionLine = (c, i) =>
     `${i + 1}. ${c.text} ${c.options.map((x, j) => 'ABCD'[j] + ' ' + x).join(' / ')}`
 export const promptSolveQuiz = (questions) => `Answer these grammar questions yourself. Do not explain.
 Reply with one line per question: number, then the letter.
@@ -609,7 +611,7 @@ export function mergeBackup(current, raw) {
     }
     const isValid = (m) => m && m.id != null && Number.isFinite(m.updatedAt)
     if (backup?.app !== 'englishgym' || !STORES.every((k) => Array.isArray(backup[k]) && backup[k].every(isValid)))
-        throw new Error('Đây không phải bản sao của EnglishGym. Dữ liệu trên máy vẫn giữ nguyên.')
+        throw new Error('Đây không phải bản sao của Rep English. Dữ liệu trên máy vẫn giữ nguyên.')
     return Object.fromEntries(
         STORES.map((k) => {
             const updatedAt = new Map((current[k] ?? []).map((m) => [m.id, m.updatedAt]))

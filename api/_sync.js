@@ -7,7 +7,7 @@ const sha256 = (data) => createHash('sha256').update(data).digest()
 // The token is the key derived from the password. The server only knows its hash, so reading the code cannot forge it.
 const derive = (password, salt) => scryptSync(String(password), salt, 32, { N: 2 ** 17, maxmem: 2 ** 28 })
 const matches = (key, hash) => timingSafeEqual(sha256(key), Buffer.from(hash, 'hex'))
-const isAllowed = (account, header) => matches(Buffer.from((header ?? '').replace('Bearer ', ''), 'hex'), account.hash)
+export const isAllowed = (account, header) => matches(Buffer.from((header ?? '').replace('Bearer ', ''), 'hex'), account.hash)
 const fail = (status, message) => new Response(message, { status })
 
 const markers = async (storage, prefix) =>

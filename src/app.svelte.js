@@ -6,15 +6,16 @@ import * as voice from './lib/voice.js'
 import { recordAudio, audioFile } from './lib/recorder.js'
 import { clock, shortDate } from './lib/format.js'
 import { CARDS, SPARE_TOPICS } from './lib/grammar.js'
-import { local, copyText, emptyBars, barAt, raiseBar, canShareFile } from './state/shared.js'
+import { local, loadContent, readClipboard, copyText, emptyBars, barAt, raiseBar, canShareFile } from './state/shared.js'
 import { withExams } from './state/exams.svelte.js'
 import { withTasks } from './state/tasks.svelte.js'
 import { withGrammar } from './state/grammar.svelte.js'
 import { withSync } from './state/sync.svelte.js'
 import { withErrorLog } from './state/errorlog.svelte.js'
 import { withPractice } from './state/practice.svelte.js'
+import { withAI } from './state/ai.svelte.js'
 
-const [schedule, samples] = await Promise.all(['schedule', 'samples'].map(async (name) => (await fetch(`content/${name}.json`)).json()))
+const [schedule, samples] = await Promise.all(['schedule', 'samples'].map(loadContent))
 const STEP_KEYS = {
     1: ['review', 'card', 'speak', 'send', 'speakAgain'],
     2: ['review', 'read', 'grammar', 'speak'],
@@ -471,7 +472,7 @@ class Base {
         this.feedback.phase = 2
     }
     async pasteFeedback() {
-        const text = await navigator.clipboard?.readText?.().catch(() => '')
+        const text = await readClipboard()
         if (text) this.feedback.text = text
         if (!this.feedback.text.trim()) return (this.feedback.error = 'Chưa có gì để đọc. Dán câu trả lời vào ô bên dưới rồi bấm Lưu.')
         await this.saveFeedback()
@@ -669,6 +670,6 @@ class Base {
     }
 }
 
-class App extends withPractice(withErrorLog(withSync(withGrammar(withTasks(withExams(Base)))))) {}
+class App extends withAI(withPractice(withErrorLog(withSync(withGrammar(withTasks(withExams(Base))))))) {}
 
 export const app = new App()

@@ -8,6 +8,11 @@
 </script>
 
 <div class="narrow">
+    {#if app.hasAI && feedback.hasFile && feedback.phase === 1}
+        <Button kind="large wide" icon="send" disabled={app.aiBusy} onclick={() => app.correctTake()}>{app.aiBusy ? 'Gemini đang nghe' : 'Sửa ngay trong app'}</Button>
+        {#if feedback.error}<p class="error" role="alert">{feedback.error}</p>{/if}
+        <p class="muted">Hoặc làm qua app Gemini như dưới đây.</p>
+    {/if}
     {#if feedback.phase === 1}
         <h2>Nhờ Gemini sửa bài nói</h2>
         <p>App đã soạn sẵn lời nhắn cho Gemini. Bạn làm 3 việc:</p>
@@ -39,6 +44,7 @@
         <summary>Gemini không nghe được file<Icon name="chevron-down" /></summary>
         <p>Gõ các ý chưa nói được bằng tiếng Việt, mỗi dòng một ý. Gemini sẽ viết câu tiếng Anh.</p>
         <textarea rows="4" bind:value={feedback.ideas} name="stuck-ideas" placeholder="Ghi lại ý bạn bị bí" aria-label="Các chỗ bí"></textarea>
+        {#if app.hasAI}<Button disabled={app.aiBusy} onclick={() => app.correctIdeas()}>{app.aiBusy ? 'Gemini đang viết' : 'Viết câu giúp tôi'}</Button>{/if}
         <Button kind="soft" icon="clipboard-copy" onclick={() => app.copyTypedPrompt()}>Chép lời nhắn không cần file</Button>
     </details>
 </div>

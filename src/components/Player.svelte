@@ -65,12 +65,13 @@
             {/each}
         {/if}
         {#if done}
-            <p class="drill-result {drill.result ? 'right' : 'wrong'}" role="status">{drill.result ? 'Đúng.' : 'Chưa đúng.'} <span lang="en">{drill.result ? '' : app.drillSolution}</span></p>
+            <p class="drill-result {drill.result ? 'right' : 'wrong'}" role="status">{drill.unchecked ? 'Đạt luật, chưa kiểm ngữ pháp.' : drill.result ? 'Đúng.' : 'Chưa đúng.'} <span lang="en">{drill.result ? '' : drill.verdict?.right || app.drillSolution}</span></p>
+            {#if drill.verdict?.why}<p class="muted">{drill.verdict.why}</p>{/if}
             {#if item.why}<p class="muted">{item.why}</p>{/if}
         {/if}
         <div class="row">
             {#if done}<Button onclick={() => app.nextDrill()}>Tiếp</Button>
-            {:else}<Button disabled={!ready} onclick={() => app.checkDrill()}>Kiểm tra</Button>{/if}
+            {:else}<Button disabled={!ready || app.aiBusy} onclick={() => app.checkDrill()}>{app.aiBusy ? 'Gemini đang chấm' : 'Kiểm tra'}</Button>{/if}
             {#if !done && !drill.scored}<Button kind="soft" onclick={() => app.skipDrill()}>Bỏ qua</Button>{/if}
             <Button kind="plain" onclick={() => (app.drill = null)}>Dừng</Button>
         </div>

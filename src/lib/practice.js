@@ -1,14 +1,12 @@
 // Exercises: the 100 task types, smart cards and the 52-week plan
-import { addDays } from './core.js'
-
-const daysBetween = (from, to) => Math.round((Date.parse(to) - Date.parse(from)) / 864e5)
+import { addDays, daysBetween, shuffle } from './core.js'
 
 /** The fields every item shares, filled in so each file stays short. */
 export function toItem(type, raw, i = 0) {
     return { id: `t${type.n}-${i}`, type: type.name, level: 1, ...raw, frame: type.frame, grade: raw.grade ?? (type.frame === 'type-long' ? 'match' : 'rule'), typeId: type.n }
 }
 
-export const PLAN_START = '2027-01-04'
+const PLAN_START = '2027-01-04'
 export const weekOf = (date) => Math.min(52, Math.max(1, Math.floor(daysBetween(PLAN_START, date) / 7) + 1))
 export const weekStart = (week) => addDays(PLAN_START, (week - 1) * 7)
 
@@ -23,13 +21,15 @@ export function mixTypes(types, plays, count = 5, random = Math.random) {
     return picked
 }
 
+export const MISTAKE_LINE = `list at most 3 of my mistakes, one per line, exactly like this:
+LOI: what I said => the correct sentence => lý do bằng tiếng Việt`
+
 export function gamePrompt(type, week) {
     return `Play one short English practice game with me. I am a Vietnamese learner, around TOEIC 550.
 Game: ${type.name}. Rules (in Vietnamese): ${type.how}. Example: ${type.example}
 This week's grammar: ${week.grammar}. Situation: ${week.situation || 'daily work'}. Words: ${week.words || 'office'}.
 Give one turn at a time and wait for my answer. Keep your English simple.
-When we finish, list at most 3 of my mistakes, one per line, exactly like this:
-LOI: what I said => the correct sentence => lý do bằng tiếng Việt`
+When we finish, ${MISTAKE_LINE}`
 }
 
 export function episodePrompt(week) {
@@ -37,14 +37,24 @@ export function episodePrompt(week) {
     return `Role-play with me in simple English. I am a new developer at Quillport, a 14-person event rental company.
 Episode: ${episode.title}. What happens (in Vietnamese): ${episode.story}. My goal (in Vietnamese): ${episode.goal}.
 Grammar to use: ${week.grammar}. You play the other people. Say one short turn and wait for me. Do not solve the goal for me.
-When I reach the goal, list at most 3 of my mistakes, one per line, exactly like this:
-LOI: what I said => the correct sentence => lý do bằng tiếng Việt`
+When I reach the goal, ${MISTAKE_LINE}`
 }
 
 export const interviewPrompt = (questions) => `Interview me for a junior web developer job. Ask these questions one at a time, with one follow-up each, and wait for my answer:
 ${questions.join('\n')}
-At the end list at most 3 of my mistakes, one per line, exactly like this:
-LOI: what I said => the correct sentence => lý do bằng tiếng Việt`
+At the end ${MISTAKE_LINE}`
+
+/** Asks whether a free answer is right. */
+export const verdictPrompt = (item, said) => `A Vietnamese learner did an English exercise.
+Task (may be in Vietnamese): ${item.ask ?? item.steps?.[0]?.ask}
+${item.source ? `Source: ${item.source}\n` : ''}${item.answers ? `One accepted answer: ${item.answers[0]}\n` : ''}Learner wrote: ${said}
+Reply in exactly three lines: DUNG or SAI (SAI if the task is not done or the English has a mistake); the corrected sentence; one short reason in Vietnamese.`
+
+export function parseVerdict(text) {
+    const [first, right = '', why = ''] = text.replace(/\*/g, '').split('\n').map((s) => s.trim()).filter(Boolean)
+    const verdict = /^(DUNG|ĐÚNG|SAI)\b/i.exec(first ?? '')?.[1]
+    return verdict ? { ok: !/^SAI/i.test(verdict), right, why } : null
+}
 
 /** Reads the "LOI: wrong => right => reason" lines of a pasted answer. */
 export const parseMistakes = (text) =>
@@ -52,8 +62,6 @@ export const parseMistakes = (text) =>
         const [wrong, right, vi] = line.replace(/^[\s*-]*LOI\s*:?/i, '').split(/=>|⇒|→/).map((s) => s.replace(/\*/g, '').trim())
         return wrong && right ? [{ wrong, right, vi: vi ?? '' }] : []
     })
-
-const shuffle = (list, random) => list.map((x) => [random(), x]).sort((a, b) => a[0] - b[0]).map(([, x]) => x)
 
 /** One exercise per saved sentence, harder as its review level goes up. */
 export function cardItems(cards, all, random = Math.random) {
