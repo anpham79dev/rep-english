@@ -21,7 +21,7 @@
 
 <StepPage title={test.name} action={setup.real ? `Thi thử, ${minutes} phút` : `Làm ${picked.length} phần`} onaction={() => app.startExam()}>
     {#if test.id.startsWith('gym-mock-')}
-        <p class="muted">Đề mô phỏng của EnglishGym, dùng lại bài tập ESL Lounge và thêm bài đọc mới.</p>
+        <p class="muted">Đề mô phỏng của Rep English, dùng lại bài tập ESL Lounge và thêm bài đọc mới.</p>
     {:else if test.format === 'toeic-lr'}
         <p class="muted">Mức {test.level.toLowerCase()} ước tính theo độ dài bài đọc ({test.readingWords} từ) và lời thoại. <a href={test.source} target="_blank" rel="noopener">Nguồn 990English</a></p>
     {/if}

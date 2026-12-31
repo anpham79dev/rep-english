@@ -47,7 +47,7 @@
                 <div class="row"><Button onclick={() => location.reload()}>Tải lại trang</Button></div>
             </Panel></main>
         {/if}
-        <footer class="foot">© {new Date().getFullYear()} EnglishGym<span class="badge">{VERSION}</span></footer>
+        <footer class="foot">© {new Date().getFullYear()} Rep English<span class="badge">{VERSION}</span></footer>
     </div>
     {#if app.ready && app.overlay}<Overlay />{/if}
 {/if}

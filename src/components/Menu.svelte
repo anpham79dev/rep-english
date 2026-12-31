@@ -5,7 +5,7 @@
 </script>
 
 <nav aria-label="Các màn hình">
-    <strong class="brand"><img src="assets/icon-192.png" alt="" /><span>EnglishGym</span></strong>
+    <strong class="brand"><img src="assets/logo.svg" alt="" /><span>Rep English</span></strong>
     {#each SCREENS as [key, name, icon, group] (key)}
         {#if group}<p class="menu-group">{group}</p>{/if}
         <button class="to-{key}" title={app.look.folded ? name : null} aria-current={app.screen === key ? 'page' : null} onclick={() => app.goTo(key)}><Icon name={icon} /><span>{name}</span></button>

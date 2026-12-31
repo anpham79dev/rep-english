@@ -11,7 +11,7 @@
 </script>
 
 <main class="login">
-    <h1 class="brand"><img src="assets/icon-192.png" alt="" />EnglishGym</h1>
+    <h1 class="brand"><img src="assets/logo.svg" alt="" />Rep English</h1>
     <Panel title="Đăng nhập">
         <form onsubmit={signIn}>
             <label>Email<input type="email" name="email" placeholder="ten@gmail.com" autocomplete="username" required bind:value={email} /></label>

@@ -10,7 +10,7 @@
     }
 </script>
 
-<StepPage title="EnglishGym dùng thế nào" hint="Mỗi ngày ba việc: đọc, nói và viết. Nghe thì luyện ở ngoài bằng sách và podcast. Mở màn Hôm nay rồi bấm nút xanh. Ngày bận làm một việc cũng được, phần còn lại để hôm sau." action="Chỉ tôi từng bước" onaction={showTour}>
+<StepPage title="Rep English dùng thế nào" hint="Mỗi ngày ba việc: đọc, nói và viết. Nghe thì luyện ở ngoài bằng sách và podcast. Mở màn Hôm nay rồi bấm nút xanh. Ngày bận làm một việc cũng được, phần còn lại để hôm sau." action="Chỉ tôi từng bước" onaction={showTour}>
     <h3>Đọc: luyện đề ETS</h3>
     <p>Phần đọc chia theo Part 5, 6, 7, mỗi ngày làm một phần. Đề giấy của bạn thì có thêm phiếu để gõ đáp án phần nghe. App bấm giờ, chấm điểm và cho biết Part nào hay sai. Bôi đen một chữ trong bài để tô, ghi chú hoặc lưu từ.</p>
     <h3>Nói: mỗi đề học trong 3 ngày</h3>

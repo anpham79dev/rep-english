@@ -8,7 +8,7 @@
 </script>
 
 <header class="topbar">
-    <strong class="brand"><img src="assets/icon-192.png" alt="" /><span>EnglishGym</span></strong>
+    <strong class="brand"><img src="assets/logo.svg" alt="" /><span>Rep English</span></strong>
     <IconButton icon="panel-left" label={foldLabel} title={foldLabel} class="icon-btn fold" onclick={() => app.setLook({ folded: !app.look.folded })} />
     <IconButton icon={app.isDark ? 'sun' : 'moon'} label={themeLabel} title={themeLabel} onclick={() => app.setLook({ dark: !app.isDark })} />
     <IconButton icon="user" label="Hồ sơ" title="Hồ sơ" class="icon-btn to-profile" onclick={() => (app.overlay = 'profile')} />

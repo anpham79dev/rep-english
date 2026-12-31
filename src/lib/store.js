@@ -63,7 +63,7 @@ export async function clearUpTo(time) {
 }
 export async function createBackup() {
     const text = JSON.stringify({ app: 'englishgym', createdAt: new Date().toISOString(), ...(await readAll()) })
-    return new File([text], `englishgym-${new Date().toLocaleDateString('sv')}.txt`, { type: 'text/plain' })
+    return new File([text], `rep-english-${new Date().toLocaleDateString('sv')}.txt`, { type: 'text/plain' })
 }
 export async function openBackup(file) {
     const incoming = mergeBackup(await readAll(), await file.text())
