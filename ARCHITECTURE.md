@@ -1,4 +1,4 @@
-# EnglishGym architecture
+# Rep English architecture
 
 How the code is split, where data lives and which steps it goes through. For running the app and the file list see [README.md](README.md). Vietnamese words in `code` or in quotes are UI text or data values.
 
@@ -44,7 +44,7 @@ Only under npm run dev:
 
 `core.js` is where the running app's unit-tested rules are, so new rules go there.
 
-`app` is one object built from `Base` in `app.svelte.js` plus the mixins in `src/state/`: `withExams`, `withTasks`, `withGrammar`, `withSync`, `withErrorLog`, `withPractice`.
+`app` is one object built from `Base` in `app.svelte.js` plus the mixins in `src/state/`: `withExams`, `withTasks`, `withGrammar`, `withSync`, `withErrorLog`, `withPractice`, `withAI`.
 
 ## 3. Screens and overlays
 
@@ -121,9 +121,9 @@ Automatic sync runs on open and when the app is hidden, never with an overlay op
 
 | Card | Comes from |
 | --- | --- |
-| Đọc (read) | `nextBlock()`: the next unfinished reading block |
-| Nói (speak) | `todayPlan()`: the next unstudied session in the 15-topic schedule |
-| Viết (write) | `nextTask()`: the next unfinished writing task type |
+| Read | `nextBlock()`: the next unfinished reading block |
+| Speak | `todayPlan()`: the next unstudied session in the 15-topic schedule |
+| Write | `nextTask()`: the next unfinished writing task type |
 
 The task is always "the next unfinished one", not tied to a date, so a missed day does not pile up. `studyDays()` tells which skills were studied on which day. A week with 4 study days extends the streak by one.
 
@@ -152,7 +152,7 @@ openExamSetup ─► startExam ─► mergeBlocks ─► openExam ─► submitE
 - **Redoing wrong questions** (`retry`) is practice only and is not written to the results.
 - **Highlights and notes:** `marks` holds character positions inside an element with `data-mark`. `marks.js` paints them with CSS Highlight without inserting elements into content Svelte owns. On browsers without support there is no colour, but notes are still saved.
 - Loaded tests go through `textOnly()` to drop pictures. Explanations are in `explanation`.
-- `level` (`Cơ bản`, `Trung bình`, `Nâng cao`: basic, intermediate, advanced) is estimated from the word count of passages and scripts, and filters the list.
+- `level` (basic, intermediate or advanced) is estimated from the word count of passages and scripts, and filters the list.
 
 ### 5.4. TOEIC speaking and writing
 
@@ -183,6 +183,8 @@ A new sentence is due the next day. Each correct recall pushes it out by 1, 3, 7
 
 ## 6. Crawling
 
+`POST /api/ai` (`api/ai.js`, in dev `tools/dev-sync.mjs`) takes `{ prompt, audio }` with the sign-in token, calls Gemini with `GEMINI_API_KEY` and returns `{ text }`.
+
 `tools/crawler/vite-plugin.mjs` adds routes to the Vite server. The plugin has `apply: 'serve'`, so the build does not contain them. Running a crawl needs the `x-englishgym` header, so other sites cannot trigger it.
 
 | Route | Runs | Result |
@@ -203,7 +205,7 @@ A new sentence is due the next day. Each correct recall pushes it out by 1, 3, 7
 - `vite.config.js` builds into `dist/`, then writes the file list and a content hash into `sw.js`.
 - `vite.config.js` loads the crawler plugin only for the dev server, so a build needs neither `tools/` (left out by `.vercelignore`) nor the crawler libraries.
 - Vercel serves `api/sync.js` as a function; `npm run dev` serves the same code through `tools/dev-sync.mjs`.
-- `sw.js` serves the app from cache first, so it opens at once on a slow or missing network. A new version downloads in the background and waits. When `watchForUpdate()` in `main.js` sees it, it sets `app.waitingUpdate` and the screen shows "Có bản mới" (new version). Tapping "Dùng ngay" swaps versions and reloads. It is hidden while an overlay is open, so work is not interrupted.
+- `sw.js` serves the app from cache first, so it opens at once on a slow or missing network. A new version downloads in the background and waits. When `watchForUpdate()` in `main.js` sees it, it sets `app.waitingUpdate` and the screen shows a new-version notice. Tapping its button swaps versions and reloads. It is hidden while an overlay is open, so work is not interrupted.
 - Under `npm run dev` the service worker is removed.
 - Vercel runs `npm run build` as set in `vercel.json`. Recording needs HTTPS or `localhost`.
 - Keep port 3000 locally, because IndexedDB belongs to the address. Changing it hides the old data. `localhost` and the Vercel copy are also separate stores; move between them by signing in on both, or with a backup.

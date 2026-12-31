@@ -5,7 +5,7 @@
 
 # rep-english
 
-A static web app (shown as EnglishGym) for practising reading, speaking and writing over 12 weeks, from 4 January to 28 March 2027. Listening is practised outside the app with books and podcasts. Reading uses ETS tests, speaking uses 15 topics of your own, and TOEIC-style speaking and writing tasks are graded by Gemini. Built with Svelte 5 and Vite. No server of its own. Data lives in IndexedDB on the device, and signing in syncs it between devices through a private Vercel Blob store.
+A static web app (shown as Rep English) for practising reading, speaking and writing over 12 weeks, from 4 January to 28 March 2027. Listening is practised outside the app with books and podcasts. Reading uses ETS tests, speaking uses 15 topics of your own, and TOEIC-style speaking and writing tasks are graded by Gemini. Built with Svelte 5 and Vite. No server of its own. Data lives in IndexedDB on the device, and signing in syncs it between devices through a private Vercel Blob store.
 
 The UI is in Vietnamese. Code comments and documentation are in English.
 
@@ -19,16 +19,18 @@ The UI is in Vietnamese. Code comments and documentation are in English.
 
 | Screen | What you can do |
 | --- | --- |
-| Hôm nay (Today) | Three cards, Đọc, Nói and Viết (read, speak, write), each with the next task. The steps of the speaking session, this week, the 15 topics |
-| Luyện đề, Đọc (test practice, reading) | Pick reading blocks, set a time limit or sit a full mock test. Filter tests by estimated level. Flag, highlight, take notes, save words, redo wrong questions. Your own paper tests also get a sheet for typing listening answers |
-| Luyện đề, Nói (speaking) | 9 TOEIC Speaking questions (no picture description), timed and recorded, graded by Gemini |
-| Luyện đề, Viết (writing) | 3 long TOEIC Writing questions: 2 emails and 1 opinion essay. Saved as you type, graded by Gemini |
-| Nói 15 đề (15 topics) | 3 days per topic: first talk, read the sample passage, talk for the full time |
-| Ngữ pháp (grammar) | 32 lessons, 479 multiple-choice questions, including 8 lessons on grammar in TOEIC workplace contexts |
-| Thống kê (stats) | Right and wrong by day, weakest Parts, speaking and writing scores, most missed grammar lessons, stuck points. Tab Sổ lỗi (error log): mistakes from tests, quizzes and Gemini corrections grouped by weak point, with drills made from them. Tab Nghe ngoài: minutes listened and missed phrases |
-| Luyện thêm (practice) | 100 task types (56 play in the app, the rest through a Gemini prompt), tests of any time, a mix that includes your own mistakes, smart cards from due sentences, the 52-week plan with Quillport episodes, interview questions, pronunciation |
-| Câu đã lưu (saved sentences) | Spaced review, search, edit |
-| Hồ sơ (profile, top bar) | Sign in and sync, save and open backups, delete all data |
+| Today | Three cards, read, speak and write, each with the next task. The steps of the speaking session, this week, the 15 topics |
+| Test practice: reading | Pick reading blocks, set a time limit or sit a full mock test. Filter tests by estimated level. Flag, highlight, take notes, save words, redo wrong questions. Your own paper tests also get a sheet for typing listening answers |
+| Test practice: speaking | 9 TOEIC Speaking questions (no picture description), timed and recorded, graded by Gemini |
+| Test practice: writing | 3 long TOEIC Writing questions: 2 emails and 1 opinion essay. Saved as you type, graded by Gemini |
+| 15 topics | 3 days per topic: first talk, read the sample passage, talk for the full time |
+| Grammar | 32 lessons, 479 multiple-choice questions, including 8 lessons on grammar in TOEIC workplace contexts |
+| Stats | Right and wrong by day, weakest Parts, speaking and writing scores, most missed grammar lessons, stuck points. The error log tab: mistakes from tests, quizzes and Gemini corrections grouped by weak point, with drills made from them. The listening tab: minutes listened and missed phrases |
+| Practice | 100 task types (56 play in the app, the rest through a Gemini prompt), tests of any time, a mix that includes your own mistakes, smart cards from due sentences, the 52-week plan with Quillport episodes, interview questions, pronunciation |
+| Saved sentences | Spaced review, search, edit |
+| Profile (top bar) | Sign in and sync, save and open backups, delete all data |
+
+**Gemini in the app:** copy `.env.example` to `.env.local`, set `GEMINI_API_KEY` (from https://aistudio.google.com/apikey) and restart `npm run dev`. On Vercel set the same variables. Without a key the copy and paste flow still works.
 
 ## Running
 
@@ -55,7 +57,7 @@ One account, checked by the `/api/sync` function on Vercel. Its email and a hash
 
 To change the password, put a new hash in `api/_account.js`: `salt` is any random text, `hash` is SHA-256 of `scrypt(password, salt, 32, { N: 2 ** 17 })`. Keep the repository private.
 
-The app opens on a sign-in screen (except `build:personal`, which has no server). The session stays on the device, so it also works offline after the first sign-in. Study records, added tests, recordings and test PDFs then sync when the app opens or goes to the background, or with "Đồng bộ ngay" (sync now). Finished steps of today and writing drafts stay on the device. "Xoá toàn bộ dữ liệu" (delete all data) in the profile empties the device and the server, and the other devices clear theirs at their next sync.
+The app opens on a sign-in screen (except `build:personal`, which has no server). The session stays on the device, so it also works offline after the first sign-in. Study records, added tests, recordings and test PDFs then sync when the app opens or goes to the background, or with The sync-now button. Finished steps of today and writing drafts stay on the device. The delete-all button in the profile empties the device and the server, and the other devices clear theirs at their next sync.
 
 ## Files
 
@@ -80,7 +82,7 @@ The app opens on a sign-in screen (except `build:personal`, which has no server)
 | `src/lib/marks.js` | Highlighting in passages with CSS Highlight |
 | `src/lib/tour.js` | A tour pointing at elements on screen, using driver.js. Add or edit steps in `STEPS` |
 | `src/style.css` | All CSS and colours |
-| `src/sw.js` | Serves the app from the device so it works offline. When a new version is ready the app shows a "Dùng ngay" (use now) button. `vite.config.js` fills in the file list at build time |
+| `src/sw.js` | Serves the app from the device so it works offline. When a new version is ready the app shows a button to switch to it. `vite.config.js` fills in the file list at build time |
 | `src/contracts/`, `core/`, `data/`, `jobs/`, `ai/`, `ui/`, `app/`, `worker.ts`, `calc.ts` | TypeScript base of the next version, not wired to any screen yet. See section 10 of ARCHITECTURE |
 | `tools/check-imports.ts` | Checks that each layer of the TypeScript base only imports the layers it may |
 | `public/content/` | The 84-day schedule, sample passages and speaking prompts, the other 9 grammar cards (`lessons/`), quiz questions (`questions/`), speaking and writing sets (`tasks.json`). Read-only |
@@ -89,10 +91,10 @@ The app opens on a sign-in screen (except `build:personal`, which has no server)
 
 ## Practice tests
 
-- **ETS tests you own:** on the Luyện đề screen press Thêm đề (add test), choose the PDF and paste the answer key. If the key also covers questions 1 to 100, you get a listening answer sheet too.
-- **Crawling:** the Cào đề (crawl tests) button exists only under `npm run dev`. It fetches the official ETS sample test (60 questions), Learn English Feel Good (28 questions), ESL Lounge (14 sets, 612 questions) and 990English (91 tests of 200 questions plus ETS 2016 Test 5 with 195). The app only uses their reading parts. The crawler also combines ESL Lounge exercises with self-written passages into 2 mock tests of 200 questions. The terms of 990English forbid automated downloading.
+- **ETS tests you own:** on the test practice screen press the add-test button, choose the PDF and paste the answer key. If the key also covers questions 1 to 100, you get a listening answer sheet too.
+- **Crawling:** the crawl-tests button exists only under `npm run dev`. It fetches the official ETS sample test (60 questions), Learn English Feel Good (28 questions), ESL Lounge (14 sets, 612 questions) and 990English (91 tests of 200 questions plus ETS 2016 Test 5 with 195). The app only uses their reading parts. The crawler also combines ESL Lounge exercises with self-written passages into 2 mock tests of 200 questions. The terms of 990English forbid automated downloading.
 - **Preloading:** `npm run exams:sync` writes the crawled tests to `tools/crawler/raw/exams.json`, and `npm run dev` then loads them on start. `npm run build:personal` bundles the tests into `dist/`; use that only on your own machine and never deploy it.
-- **Speaking and writing:** 36 self-written sets (12 speaking, 24 writing) are in `public/content/tasks.json`. Picture questions are skipped because the app has no pictures. The Nói and Viết tabs have a button that crawls the ETS sample. When done, copy the prompt into Gemini and paste the answer back.
+- **Speaking and writing:** 36 self-written sets (12 speaking, 24 writing) are in `public/content/tasks.json`. Picture questions are skipped because the app has no pictures. The speaking and writing tabs have a button that crawls the ETS sample. When done, copy the prompt into Gemini and paste the answer back.
 - **Never put tests into `public/` or git.** These sources do not allow republishing, so tests only live in the browser's IndexedDB.
 - **Backups** hold answer keys and results, not PDFs, so after opening one on another device add the PDF again. Signing in syncs the PDFs too.
 
@@ -106,7 +108,7 @@ The app opens on a sign-in screen (except `build:personal`, which has no server)
 
 ## Adding quiz questions
 
-The quick way: run `npm run dev`, open the Ngữ pháp screen, press Cào cả loạt (crawl all), then review each batch right there.
+The quick way: run `npm run dev`, open the grammar screen, press the crawl-all button, then review each batch right there.
 
 By hand, work in `tools/crawler`:
 
