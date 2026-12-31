@@ -8,6 +8,10 @@
     import Icon from '../components/Icon.svelte'
     import Panel from '../components/Panel.svelte'
     import Quiz from './Quiz.svelte'
+    import ErrorLog from './ErrorLog.svelte'
+    import Listening from './Listening.svelte'
+
+    const TABS = [['stats', 'Thống kê'], ['log', 'Sổ lỗi'], ['listening', 'Nghe ngoài']]
 
     const stats = $derived(app.quizStats)
     const highest = $derived(Math.max(1, ...stats.days.map((d) => d.right + d.wrong)))
@@ -24,9 +28,17 @@
     </button>
 {/snippet}
 
-<PageHead title="Thống kê" />
+<PageHead title="Thống kê">
+    {#snippet tabs()}
+        <div class="tabs">
+            {#each TABS as [key, name] (key)}<button aria-current={app.statsTab === key ? 'true' : null} onclick={() => (app.statsTab = key)}>{name}</button>{/each}
+        </div>
+    {/snippet}
+</PageHead>
 
-{#if app.quiz}
+{#if app.statsTab === 'log'}<ErrorLog />
+{:else if app.statsTab === 'listening'}<Listening />
+{:else if app.quiz}
     <Panel class="narrow">
         <Button kind="plain back" icon="arrow-left" onclick={() => (app.quiz = null)}>Về thống kê</Button>
         <Quiz />

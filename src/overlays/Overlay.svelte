@@ -7,6 +7,7 @@
     import Finished from './Finished.svelte'
     import Guide from './Guide.svelte'
     import HandsFree from './HandsFree.svelte'
+    import Profile from './Profile.svelte'
     import Review from './Review.svelte'
     import Send from './Send.svelte'
     import Speak from './Speak.svelte'
@@ -17,7 +18,7 @@
     import Topic from './Topic.svelte'
     import Writing from './Writing.svelte'
 
-    const VIEWS = { calendar: Calendar, exam: Exam, examSetup: ExamSetup, finished: Finished, guide: Guide, handsFree: HandsFree, review: Review, send: Send, speak: Speak, speaking: Speaking, step: Step, taskResult: TaskResult, testForm: TestForm, topic: Topic, writing: Writing }
+    const VIEWS = { calendar: Calendar, exam: Exam, examSetup: ExamSetup, finished: Finished, guide: Guide, handsFree: HandsFree, profile: Profile, review: Review, send: Send, speak: Speak, speaking: Speaking, step: Step, taskResult: TaskResult, testForm: TestForm, topic: Topic, writing: Writing }
     const View = $derived(VIEWS[app.overlay])
 </script>
 

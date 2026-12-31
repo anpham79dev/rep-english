@@ -1,4 +1,3 @@
-// IndexedDB: 4 loại dữ liệu và một kho ghi âm riêng, khoá là id của take.
 import { STORES, mergeBackup } from './core.js'
 
 const request = (r) => new Promise((ok, fail) => ((r.onsuccess = () => ok(r.result)), (r.onerror = () => fail(r.error))))
@@ -6,7 +5,7 @@ const missingStores = (d) => [...STORES, 'audio'].filter((k) => !d.objectStoreNa
 const connect = (version) =>
     new Promise((ok, fail) => {
         const r = indexedDB.open('englishgym', version)
-        // Chỉ thêm kho còn thiếu, không đụng dữ liệu cũ.
+        // only add missing stores
         r.onupgradeneeded = () =>
             missingStores(r.result).forEach((k) => r.result.createObjectStore(k, k === 'audio' ? undefined : { keyPath: 'id' }))
         r.onblocked = () => fail(new Error('App đang mở ở tab khác. Đóng các tab đó rồi tải lại trang.'))
@@ -16,7 +15,7 @@ const connect = (version) =>
         }
         r.onerror = () => fail(r.error)
     })
-// Không ghi cứng số phiên bản: app Nuxt cũ dùng chung tên kho và đã ở phiên bản 10.
+// no fixed version: the old Nuxt app used this name at version 10
 const openLatest = async () => {
     const d = await connect()
     if (!missingStores(d).length) return d
@@ -26,7 +25,6 @@ const openLatest = async () => {
 let db
 const open = () => (db ??= openLatest())
 
-/** Ghi nhiều kho trong một transaction: hoặc vào hết, hoặc không vào gì. */
 async function write(byStore) {
     const names = Object.keys(byStore).filter((k) => byStore[k].length)
     if (!names.length) return
@@ -46,10 +44,23 @@ export async function readAll() {
 }
 
 const audio = async (mode, action) => request(action((await open()).transaction('audio', mode).objectStore('audio')))
-export const saveAudio = (id, o) => audio('readwrite', (s) => s.put(o, id)) // o: { blob, seconds, ... }
+export const saveAudio = (id, o) => audio('readwrite', (s) => s.put(o, id))
 export const getAudio = (id) => audio('readonly', (s) => s.get(id))
 export const deleteAudio = (id) => audio('readwrite', (s) => s.delete(id))
 
+const ids = (d, name) => request(d.transaction(name).objectStore(name).getAllKeys())
+export async function clearAll() {
+    const d = await open()
+    for (const name of [...STORES, 'audio']) await request(d.transaction(name, 'readwrite').objectStore(name).clear())
+}
+export async function clearUpTo(time) {
+    const d = await open()
+    const all = await readAll()
+    const gone = Object.fromEntries(STORES.map((k) => [k, all[k].filter((m) => m.updatedAt <= time)]))
+    const owners = new Set([...gone.takes, ...gone.tests].map((m) => String(m.id)).concat(gone.tasks.map((t) => 'task-' + t.id), 'draft'))
+    for (const key of await ids(d, 'audio')) if (owners.has(String(key).split(':')[0])) await deleteAudio(key)
+    for (const k of STORES) for (const m of gone[k]) await request(d.transaction(k, 'readwrite').objectStore(k).delete(m.id))
+}
 export async function createBackup() {
     const text = JSON.stringify({ app: 'englishgym', createdAt: new Date().toISOString(), ...(await readAll()) })
     return new File([text], `englishgym-${new Date().toLocaleDateString('sv')}.txt`, { type: 'text/plain' })
@@ -67,7 +78,7 @@ export function download(file) {
     a.click()
     setTimeout(() => URL.revokeObjectURL(a.href), 60000)
 }
-/** Gọi thẳng trong lúc bấm nút. Trả về 'shared', 'downloaded' hoặc 'cancelled'. */
+/* call inside the tap */
 export async function share(file) {
     if (navigator.canShare?.({ files: [file] })) {
         try {

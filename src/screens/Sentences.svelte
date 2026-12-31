@@ -27,11 +27,3 @@
         <div class="row"><Button onclick={() => app.goTo('home')}>Về Hôm nay</Button></div>
     </Panel>
 {/if}
-
-<Panel title="Sao lưu">
-    <p>Dữ liệu chỉ nằm trên máy này. Mỗi tuần nên lưu một file vào Drive, file không kèm ghi âm.</p>
-    <div class="row">
-        {#if app.backupFile}<Button icon="send" onclick={() => app.saveBackup()}>Chọn chỗ cất file</Button>{:else}<Button icon="download" onclick={() => app.prepareBackup()}>Lưu bản sao</Button>{/if}
-        <label class="btn soft"><Icon name="upload" />Mở bản sao<input type="file" name="backup" accept=".txt,.json,text/plain" onchange={(e) => app.openBackup(e)} /></label>
-    </div>
-</Panel>

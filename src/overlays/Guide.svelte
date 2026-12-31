@@ -21,6 +21,8 @@
     </ol>
     <h3>Viết và thi nói theo dạng TOEIC</h3>
     <p>Mở Luyện đề, chọn Nói hoặc Viết. App đếm giờ từng câu như thi thật. Làm xong thì chép lời nhắn sang Gemini, rồi dán câu trả lời về để lưu điểm.</p>
+    <h3>Luyện thêm</h3>
+    <p>100 dạng bài ngắn, lịch 52 tuần, câu hỏi phỏng vấn và phần phát âm. Dạng có chữ Gemini thì chép lời nhắn sang Gemini để chơi, xong dán các lỗi về Sổ lỗi.</p>
     <h3>Từ hay gặp trong app</h3>
     <dl class="rules">
         <dt>Bí</dt><dd>Chỗ bạn quên từ và phải chen tiếng Việt. Số chỗ bí giảm dần là bạn đang tiến bộ.</dd>

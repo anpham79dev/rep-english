@@ -1,4 +1,3 @@
-// Tour chỉ từng chỗ trên màn hình thật, đi qua mọi tab.
 import { tick } from 'svelte'
 import { driver } from 'driver.js'
 import 'driver.js/dist/driver.css'
@@ -15,14 +14,13 @@ const STEPS = [
     ['grammar', '.groups .panel', 'Ngữ pháp để tra khi cần', 'Mỗi bài có công thức, lỗi hay gặp và 4 câu luyện nói.'],
     ['stats', 'main > :nth-child(2)', 'Xem mình sai ở đâu', 'Biểu đồ đúng sai theo ngày, Part hay sai, điểm nói và viết, bài ngữ pháp hay sai và số chỗ bí.'],
     ['sentences', '.page-head', 'Câu đã lưu', 'Câu Gemini sửa cho bạn, câu ngữ pháp và từ bạn lưu khi làm đề nằm ở đây. App tự nhắc ôn đúng ngày.'],
-    ['sentences', 'main > .panel:last-child', 'Mỗi tuần sao lưu một lần', 'Dữ liệu chỉ nằm trên máy này. Lưu một file ra chỗ khác để không bị mất.'],
+    ['home', '.topbar .to-profile', 'Hồ sơ', 'Đồng bộ, đăng xuất, lưu bản sao hoặc xoá dữ liệu.'],
     ['home', '.head-actions', 'Quên thì xem lại ở đây', 'Lịch cho biết ngày nào học đề nào. Muốn xem lại hướng dẫn thì bấm Cách dùng.'],
 ]
 
 export async function startTour() {
     app.goTo('home')
     await tick()
-    // Màn Hôm nay đổi theo ngày, chỗ nào không có thì bỏ qua.
     const steps = STEPS.filter(([screen, element]) => screen !== 'home' || document.querySelector(element))
     const move = async (tour, by) => {
         const index = tour.getActiveIndex() + by

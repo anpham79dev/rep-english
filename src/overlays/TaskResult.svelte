@@ -1,5 +1,4 @@
 <script>
-    // Bài nói hoặc viết đã nộp: nhờ Gemini chấm, rồi xem điểm và câu sửa
     import { app } from '../app.svelte.js'
     import { maxScore, taskScore } from '../lib/core.js'
     import Button from '../components/Button.svelte'
@@ -36,7 +35,7 @@
         </ol>
         {#if result.error}<p class="error" role="alert">{result.error}</p>{/if}
         <details open={!!result.error}><summary>Dán bằng tay<Icon name="chevron-down" /></summary>
-            <textarea rows="5" name="review" aria-label="Câu trả lời của Gemini" bind:value={app.taskResult.text}></textarea>
+            <textarea rows="5" name="review" placeholder="Dán câu trả lời vào đây" aria-label="Câu trả lời của Gemini" bind:value={app.taskResult.text}></textarea>
             <Button kind="soft" onclick={() => app.saveReview()}>Lưu điểm</Button>
         </details>
     {/if}

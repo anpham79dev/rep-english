@@ -13,8 +13,10 @@
     import Grammar from './screens/Grammar.svelte'
     import Sentences from './screens/Sentences.svelte'
     import Stats from './screens/Stats.svelte'
+    import Login from './screens/Login.svelte'
+    import Practice from './screens/Practice.svelte'
 
-    const VIEWS = { home: Home, exams: Exams, topics: Topics, grammar: Grammar, sentences: Sentences, stats: Stats }
+    const VIEWS = { home: Home, exams: Exams, topics: Topics, grammar: Grammar, sentences: Sentences, stats: Stats, practice: Practice }
     const View = $derived(VIEWS[app.screen])
 
     app.init()
@@ -29,22 +31,26 @@
     })
 </script>
 
-<svelte:window onkeydown={(e) => e.key === 'Escape' && app.dismiss()} />
+<svelte:window onkeydown={(e) => e.key === 'Escape' && !app.locked && app.dismiss()} />
 
-<Menu />
-<div class={['page', { folded: app.look.folded }]}>
-    <Topbar />
-    {#if app.ready}
-        <main class={app.screen}><View /></main>
-    {:else if app.loadError}
-        <main><Panel title="Không đọc được dữ liệu trên máy">
-            <p>{app.loadError}</p>
-            <div class="row"><Button onclick={() => location.reload()}>Tải lại trang</Button></div>
-        </Panel></main>
-    {/if}
-    <footer class="foot">© {new Date().getFullYear()} EnglishGym<span class="badge">{VERSION}</span></footer>
-</div>
-{#if app.ready && app.overlay}<Overlay />{/if}
+{#if app.locked}
+    <Login />
+{:else}
+    <Menu />
+    <div class={['page', { folded: app.look.folded }]}>
+        <Topbar />
+        {#if app.ready}
+            <main class={app.screen}><View /></main>
+        {:else if app.loadError}
+            <main><Panel title="Không đọc được dữ liệu trên máy">
+                <p>{app.loadError}</p>
+                <div class="row"><Button onclick={() => location.reload()}>Tải lại trang</Button></div>
+            </Panel></main>
+        {/if}
+        <footer class="foot">© {new Date().getFullYear()} EnglishGym<span class="badge">{VERSION}</span></footer>
+    </div>
+    {#if app.ready && app.overlay}<Overlay />{/if}
+{/if}
 {#if app.waitingUpdate && !app.overlay}
     <div class="update" role="status"><p>Có bản mới.</p><Button kind="soft" onclick={() => app.useUpdate()}>Dùng ngay</Button></div>
 {/if}

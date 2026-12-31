@@ -38,7 +38,7 @@
     <details>
         <summary>Gemini không nghe được file<Icon name="chevron-down" /></summary>
         <p>Gõ các ý chưa nói được bằng tiếng Việt, mỗi dòng một ý. Gemini sẽ viết câu tiếng Anh.</p>
-        <textarea rows="4" bind:value={feedback.ideas} name="stuck-ideas" aria-label="Các chỗ bí"></textarea>
+        <textarea rows="4" bind:value={feedback.ideas} name="stuck-ideas" placeholder="Ghi lại ý bạn bị bí" aria-label="Các chỗ bí"></textarea>
         <Button kind="soft" icon="clipboard-copy" onclick={() => app.copyTypedPrompt()}>Chép lời nhắn không cần file</Button>
     </details>
 </div>

@@ -1,11 +1,10 @@
-// Toàn bộ logic thuần của web, không đụng DOM hay IndexedDB. Test: npm test
+// Pure logic, no DOM or IndexedDB
 
 export const sum = (items, pick) => items.reduce((s, x) => s + pick(x), 0)
-/** Tổng phút và tổng câu của nhiều phần */
 export const minutesOf = (blocks) => sum(blocks, (b) => b.minutes)
 export const countOf = (blocks) => sum(blocks, (b) => b.numbers.length)
 
-// ---------- Ngày ----------
+// ---------- Days ----------
 export const localToday = () => new Date().toLocaleDateString('sv')
 export function addDays(date, n) {
     const d = new Date(date + 'T00:00Z')
@@ -14,8 +13,7 @@ export function addDays(date, n) {
 }
 export const mondayOf = (date) => addDays(date, -((new Date(date + 'T00:00Z').getUTCDay() + 6) % 7))
 
-// ---------- Lịch học ----------
-// takes: [{ topicId, kind, date }] xếp theo thời gian, kind là 1, 2, 3 (ngày của đề) hoặc 'recheck'
+// ---------- Study schedule ----------
 export function planFor(schedule, takes, date) {
     if (date < schedule.start) return { kind: 'notStarted' }
 
@@ -39,7 +37,6 @@ export function remainingSessions(schedule, takes) {
     return schedule.sessions.filter((b) => !studied.has(b.topicId + '-' + b.day))
 }
 
-/** Như planFor, thêm nút "Học luôn buổi kế" và "Học lại": choice là true hoặc { topicId, day }. */
 export function todayPlan(schedule, takes, date, choice) {
     const r = planFor(schedule, takes, date)
     if (r.kind === 'session') return r
@@ -50,13 +47,11 @@ export function todayPlan(schedule, takes, date, choice) {
     return session ? { kind: 'session', session, done: !!spoken, lateCount: r.lateCount ?? 0, extras: session.extras } : r
 }
 
-/** Bước kế là bước chưa xong đầu tiên sau bước đã xong gần nhất, nên bước đã bỏ qua không bị nhắc lại. -1 là hết. */
 export const nextStepIndex = (done) => {
     const i = done.lastIndexOf(true) + 1
     return i < done.length ? i : -1
 }
 
-// passedDates: { 1: '2027-01-06' } là ngày đạt của từng đề
 export function topicToRecheck(takes, passedDates, date) {
     const cutoff = addDays(date, -14)
     const rechecked = new Set(takes.filter((t) => t.kind === 'recheck').map((t) => t.topicId))
@@ -65,7 +60,6 @@ export function topicToRecheck(takes, passedDates, date) {
         .find((topicId) => passedDates[topicId] <= cutoff && !rechecked.has(topicId))
 }
 
-/** 84 ô của nút Cả lịch. Các buổi sắp tới được xếp lại theo số buổi đang trễ. */
 export function buildCalendar(schedule, takes, date) {
     const simulated = [...takes]
     const cells = []
@@ -87,7 +81,7 @@ export function buildCalendar(schedule, takes, date) {
     return cells
 }
 
-// ---------- Tiến độ ----------
+// ---------- Progress ----------
 export const targetSeconds = (topicId, kind) => (kind === 'recheck' || topicId >= 6 ? 120 : 60)
 const meetsGoal = (t) => t.stuckCount <= 1 && t.seconds >= targetSeconds(t.topicId, t.kind) - 1
 
@@ -109,13 +103,10 @@ export function topicProgress(takes, topicId) {
     }
 }
 
-/** Ba ngày của một đề, ngày nào đã nói thì true. */
 export const spokenDays = (takes, topicId) => [1, 2, 3].map((day) => takes.some((t) => t.topicId === topicId && t.kind === day))
 
-/** Nói chưa tới nửa thời gian thì hỏi lại trước khi tính là xong buổi. */
 export const isTooShort = (seconds, maxSeconds) => seconds < maxSeconds / 2
 
-/** Con số của cửa 2 và cửa 3. */
 export function gateStats(schedule, takes, grammarSentences, date) {
     const inWindow = takes.filter((t) => t.date >= schedule.start && t.date <= addDays(schedule.start, 13))
     const stuckOf = (topicId, kind) => inWindow.find((t) => t.topicId === topicId && t.kind === kind)?.stuckCount
@@ -130,7 +121,6 @@ export function gateStats(schedule, takes, grammarSentences, date) {
     }
 }
 
-/** Tuần nào học đủ 4 ngày thì chuỗi thêm 1. Mỗi tháng được nghỉ một tuần, tuần Tết không tính. */
 export function weekStreak(dates, date, schedule) {
     const tetWeeks = new Set(
         Object.entries(schedule.specialDays)
@@ -153,16 +143,14 @@ export function weekStreak(dates, date, schedule) {
     return { weeks: streak, daysThisWeek: counts[thisWeek] ?? 0 }
 }
 
-/** 5 đề ngẫu nhiên của cửa 3, cùng một ngày thì mở lại vẫn ra đúng 5 đề đó. */
 export const pickTopics = (date, n = 5) =>
     Array.from({ length: 15 }, (_, i) => i + 1)
         .sort((a, b) => (hash(date + a) < hash(date + b) ? -1 : 1))
         .slice(0, n)
 
-// ---------- Ôn câu ----------
+// ---------- Sentence review ----------
 const INTERVALS = [1, 3, 7, 16, 35]
 export const newSentence = (o, date) => ({ ...o, level: 0, dueDate: addDays(date, 1), reviewCount: 0, correct: null, hidden: false })
-/** Bật ra ở bậc 35 ngày là thuộc, dueDate thành null nên không hẹn nữa. */
 export function gradeSentence(c, correct, date) {
     const level = correct ? c.level + 1 : 0
     const dueDate = level < INTERVALS.length ? addDays(date, INTERVALS[level]) : null
@@ -256,13 +244,12 @@ If the English sounds unnatural, write X.
 
 ${questions.map(questionLine).join('\n')}`
 
-// ---------- Tách kết quả Gemini ----------
+// ---------- Parsing Gemini answers ----------
 const stripAccents = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/gi, 'd').toUpperCase()
 const SECTIONS = { TRANSCRIPT: 'transcript', CAU: 'sentences', LOI: 'mistakes', 'SO CHO BI': 'stuckCount', BAI: 'passage', HOI: 'questions', TU: 'words' }
 const stripParens = (s) => s.trim().replace(/^\((.*)\)$/, '$1').trim()
 const splitLine = (s) => s.split(/\s*(?:=>|=&gt;|⇒|→)\s*/).map(stripParens)
 
-/** missing liệt kê phần chưa đọc được. Có phần thiếu thì không lưu gì. */
 export function parseFeedback(text, firstDay) {
     const parts = {}
     let section = null
@@ -297,8 +284,7 @@ export function parseFeedback(text, firstDay) {
 
 export const splitSentences = (passage) => passage.match(/[^.!?]+(?:[.!?]+["”’]?|$)/g)?.map((s) => s.trim()).filter(Boolean) ?? []
 
-// ---------- Câu trắc nghiệm ----------
-/** Mã băm cố định theo nội dung câu, để xuất lại nhiều lần vẫn ra cùng một id. */
+// ---------- Quiz questions ----------
 export function hash(s) {
     let a = 0xdeadbeef
     let b = 0x41c6ce57
@@ -311,7 +297,6 @@ export function hash(s) {
 }
 export const questionId = (lesson, text) => String(lesson).padStart(2, '0') + '-' + hash(text.toLowerCase().trim())
 
-/** Đọc 10 dòng Gemini ra đề, bỏ câu hỏng. */
 export function parseQuiz(raw, lesson, knownIds) {
     const seen = new Set(knownIds)
     const good = []
@@ -338,7 +323,6 @@ export function parseQuiz(raw, lesson, knownIds) {
     return { good: good.slice(0, 10), skipped }
 }
 
-/** Đọc các dòng "số, rồi mã" của lượt duyệt. */
 export function parseAnswers(raw) {
     const result = {}
     for (const m of raw.toUpperCase().matchAll(/^[ \t*-]*(\d+)[ \t.):,-]+([A-DXVN0][A-DXVN0 \t,/]*)\**[ \t]*$/gm))
@@ -350,7 +334,6 @@ export const keepMatching = (questions, raw) => {
     return questions.filter((c, i) => codes[i + 1] === 'ABCD'[c.answer])
 }
 
-/** 10 câu cho một lượt: câu vừa sai trước, rồi câu chưa làm, rồi câu làm lâu nhất. */
 export const pickQuestions = (questions, n = 10) => {
     const rank = (c) => (!c.attempts ? 1 : c.lastCorrect ? 2 : 0)
     return questions
@@ -359,7 +342,6 @@ export const pickQuestions = (questions, n = 10) => {
         .slice(0, n)
 }
 
-/** Ghi một lượt trả lời. history: { ngày: [số lượt, số lượt đúng] } */
 export function recordAnswer(question, correct, date) {
     const [attempts, right] = question.history?.[date] ?? [0, 0]
     return {
@@ -370,7 +352,6 @@ export function recordAnswer(question, correct, date) {
         history: { ...question.history, [date]: [attempts + 1, right + correct] },
     }
 }
-/** Số liệu cho màn Thống kê, gồm trắc nghiệm ngữ pháp và câu đã nộp trong đề. Câu đã bỏ thì không tính. */
 export function quizStats(questions, date, examAnswers = [], dayCount = 14) {
     const done = questions.filter((x) => x.attempts && !x.discarded)
     const attempts = sum(done, (x) => x.attempts) + examAnswers.length
@@ -403,11 +384,9 @@ export function quizStats(questions, date, examAnswers = [], dayCount = 14) {
     }
 }
 
-// ---------- Đề đọc, và phiếu đáp án nghe của đề giấy ----------
-/** Part, câu đầu, câu cuối, số phút cho mỗi câu */
+// ---------- Reading tests ----------
 const PARTS = [[1, 1, 6, 0.4], [2, 7, 31, 0.4], [3, 32, 70, 0.5], [4, 71, 100, 0.5], [5, 101, 130, 0.4], [6, 131, 146, 0.5], [7, 147, 200, 1]]
 const partOf = (n) => PARTS.find(([, , last]) => n <= last)
-/** Đề 200 câu chia thành 4 phần nghe và 4 phần đọc, mỗi ngày làm một phần. */
 const BLOCKS = [
     ['l1', 'listen', 'Part 1 và 2', 1, 31], ['l2', 'listen', 'Part 3, nửa đầu', 32, 49], ['l3', 'listen', 'Part 3, nửa sau', 50, 70], ['l4', 'listen', 'Part 4', 71, 100],
     ['r1', 'read', 'Part 5', 101, 130], ['r2', 'read', 'Part 6', 131, 146], ['r3', 'read', 'Part 7, bài đơn', 147, 175], ['r4', 'read', 'Part 7, bài đôi và ba', 176, 200],
@@ -417,7 +396,6 @@ const MOCK_PARTS = PARTS.map(([part, first, last]) => [
     'Part ' + part + ' · ' + ['Mô tả ảnh', 'Hỏi đáp', 'Hội thoại', 'Bài nói', 'Hoàn thành câu', 'Hoàn thành văn bản', 'Đọc hiểu'][part - 1],
     first, last, [3, 9, 18, 15, 12, 8, 55][part - 1],
 ])
-/** Mọi phần của một đề, gồm cả phần nghe đã làm từ trước. Đề có đáp án thì chỉ lấy những câu có trong đáp án. */
 const allBlocksOf = (test) =>
     (test.format === 'toeic-lr' || test.id?.startsWith('gym-mock-') ? MOCK_PARTS : BLOCKS).map(([key, skill, name, first, last, minutes]) => {
         const all = Array.from({ length: last - first + 1 }, (_, i) => first + i)
@@ -425,15 +403,12 @@ const allBlocksOf = (test) =>
         const duration = minutes && numbers.length === all.length ? minutes : Math.ceil(sum(numbers, (n) => partOf(n)[3]))
         return { key, skill, name, numbers, minutes: duration }
     }).filter((b) => b.numbers.length)
-/** Các phần làm được trong web. Phần nghe chỉ còn ở đề giấy, để gõ đáp án sau khi nghe ở ngoài. */
 export const blocksOf = (test) => allBlocksOf(test).filter((b) => b.skill === 'read' || (!test.items && !test.script))
-/** Đề cào về chỉ giữ phần chữ. */
 export const textOnly = ({ items, script, ...test }) => {
     const plain = ({ photo, ...x }) => x
     const texts = items && Object.fromEntries(Object.entries(items).map(([n, x]) => [n, plain(x)]))
     return { ...test, ...(items && { items: texts }), ...(script && { script: script.map(plain) }) }
 }
-/** Phần kế tiếp của một kĩ năng: làm hết đề cũ rồi mới sang đề mới. */
 export function nextBlock(tests, skill) {
     for (const test of [...tests].sort((a, b) => a.createdAt - b.createdAt)) {
         const block = blocksOf(test).find((b) => b.skill === skill && !test.done[b.key])
@@ -443,14 +418,12 @@ export function nextBlock(tests, skill) {
 }
 export const gradeBlock = (test, block, answers = test.answers) =>
     block.numbers.map((n) => ({ n, part: partOf(n)[0], picked: answers[n] ?? null, answer: test.key[n] ?? null, right: answers[n] === test.key[n] }))
-/** Mọi câu đã nộp và chấm được, kể cả các lần làm trước. */
 export const examAnswers = (tests) =>
     tests.flatMap((test) =>
         [...(test.past ?? []), { answers: test.answers, done: test.done }].flatMap(({ answers, done }) =>
             allBlocksOf(test).filter((b) => done[b.key]).flatMap((b) => gradeBlock(test, b, answers).filter((x) => x.answer).map((x) => ({ ...x, date: done[b.key].date }))),
         ),
     )
-/** Làm lại một phần: cất kết quả cũ vào past để thống kê vẫn tính. */
 export function restartBlock(test, block) {
     const { [block.key]: finished, ...done } = test.done
     const own = (n) => block.numbers.includes(+n)
@@ -462,7 +435,6 @@ export function restartBlock(test, block) {
         past: [...(test.past ?? []), { answers: Object.fromEntries(entries.filter(([n]) => own(n))), done: { [block.key]: finished } }],
     }
 }
-/** Gộp nhiều phần để làm liền một mạch, dùng khi thi cả đề hoặc tự chọn phần. */
 export function mergeBlocks(blocks) {
     const keys = blocks.map((b) => b.key)
     if (keys.length === 1) return { ...blocks[0], keys }
@@ -471,12 +443,10 @@ export function mergeBlocks(blocks) {
     const whole = numbers.length === 200 ? 'Cả đề' : numbers.length === 100 && skill === 'read' ? 'Trọn phần đọc' : ''
     return { key: keys.join('+'), keys, skill, name: whole || blocks.map((b) => b.name).join(', '), numbers, minutes: minutesOf(blocks) }
 }
-/** Làm chung nhiều phần thì chia thời gian theo số câu của từng phần. */
 export const doneTimes = (blocks, date, seconds) => {
     const total = countOf(blocks)
     return Object.fromEntries(blocks.map((b) => [b.key, { date, seconds: Math.round((seconds * b.numbers.length) / total) }]))
 }
-/** Đọc đáp án dán vào: "101. A 102 (B)" hoặc chỉ một dãy chữ, bắt đầu từ câu first. */
 export function parseKey(text, first = 1) {
     const numbered = [...text.matchAll(/(\d{1,3})\s*[.):-]?\s*\(?([A-D])\b/gi)].filter((m) => +m[1] >= 1 && +m[1] <= 200)
     if (numbered.length) return Object.fromEntries(numbered.map((m) => [+m[1], m[2].toUpperCase()]))
@@ -484,7 +454,6 @@ export function parseKey(text, first = 1) {
     return /^[A-D]+$/.test(letters) ? Object.fromEntries([...letters].slice(0, 201 - first).map((x, i) => [first + i, x])) : {}
 }
 const TASK_SKILLS = { speaking: 'speak', writing: 'write', dictation: 'listen' }
-/** Ngày nào đã học kĩ năng gì: Map ngày -> Set('listen', 'read', 'speak', 'write') */
 export function studyDays(takes, tests, tasks = []) {
     const days = new Map()
     const add = (date, skill) => days.set(date, (days.get(date) ?? new Set()).add(skill))
@@ -494,22 +463,18 @@ export function studyDays(takes, tests, tasks = []) {
     return days
 }
 
-// ---------- Bài nói và viết TOEIC ----------
-/** Khoá, tên, câu đầu, câu cuối, điểm tối đa mỗi câu, số phút. Theo cấu trúc đề của ETS. */
+// ---------- TOEIC speaking and writing ----------
 const TASKS = {
     speaking: [['read', 'Đọc to', 1, 2, 3, 3], ['picture', 'Tả ảnh', 3, 4, 3, 3], ['respond', 'Trả lời câu hỏi', 5, 7, 3, 2], ['info', 'Trả lời theo thông tin', 8, 10, 3, 2], ['opinion', 'Nêu ý kiến', 11, 11, 5, 2]],
     writing: [['sentence', 'Viết câu theo ảnh', 1, 5, 3, 8], ['email', 'Trả lời email', 6, 7, 4, 20], ['essay', 'Viết bài nêu ý kiến', 8, 8, 5, 30]],
 }
-/** Giây chuẩn bị và giây nói của từng câu trong đề nói */
 export const speakingTimes = (n) => (n < 3 ? [45, 45] : n < 5 ? [45, 30] : n < 11 ? [3, n === 7 || n === 10 ? 30 : 15] : [45, 60])
 export const maxScore = (kind, n) => TASKS[kind].find(([, , , last]) => n <= last)[4]
-/** Các dạng câu có trong một bộ. Bộ mẫu của ETS không đủ mọi câu nên chỉ lấy câu có thật. Câu phải nhìn hình thì bỏ. */
 export const taskGroups = (set) =>
     TASKS[set.kind].map(([key, name, first, last, , minutes]) => {
         const numbers = Object.keys(set.items).map(Number).filter((n) => n >= first && n <= last && !set.items[n].scene && !set.items[n].stored)
         return { key, name, numbers, minutes: Math.max(1, Math.round((minutes * numbers.length) / (last - first + 1))) }
     }).filter((g) => g.numbers.length)
-/** Dạng câu kế tiếp chưa làm, hết bộ này thì sang bộ sau. */
 export function nextTask(sets, tasks, kind) {
     for (const set of sets.filter((s) => s.kind === kind)) {
         const done = new Set(tasks.filter((t) => t.setId === set.id).flatMap((t) => t.numbers))
@@ -553,7 +518,6 @@ Rules:
 - Exactly 4 lines in CAU.
 - ${speaking ? 'If you cannot hear a part, write [khong ro]. Do not guess.' : 'Keep my ideas. Do not add facts.'}`
 }
-/** Nhờ Gemini giảng một câu trong đề */
 export const promptExplain = (item, answer, picked) => `Explain this TOEIC question to me in simple Vietnamese, at most 6 short sentences.
 ${item.passage ? '\n' + item.passage + '\n' : ''}
 ${item.text}
@@ -562,7 +526,6 @@ ${item.options.map((x, i) => `${'ABCD'[i]}. ${x}`).join('\n')}
 Correct answer: ${answer}. I picked: ${picked ?? 'nothing'}.
 Say why the correct answer is right, why mine is wrong, and one tip to spot this type of question.`
 
-/** Tách câu trả lời của Gemini cho bài nói, viết. Thiếu phần nào thì báo phần đó. */
 export function parseReview(text, kind, numbers) {
     const parts = {}
     let section = null
@@ -590,13 +553,12 @@ export function parseReview(text, kind, numbers) {
         sentences: rows('CAU').map(([vi, en]) => ({ vi, en })),
     }
 }
-/** Điểm của một lần làm, null là Gemini chưa chấm. */
 export function taskScore(t) {
     if (!t.review) return null
     return { got: sum(t.numbers, (n) => t.review.scores[n].score), max: sum(t.numbers, (n) => maxScore(t.kind, n)) }
 }
 
-// ---------- So từ máy nghe được ----------
+// ---------- Comparing recognised words ----------
 const NUMBERS = 'zero one two three four five six seven eight nine ten eleven twelve'.split(' ')
 const CONTRACTIONS = { "won't": 'will not', "can't": 'can not', cannot: 'can not', "let's": 'let us' }
 const normalizeWord = (word) => {
@@ -611,7 +573,6 @@ const normalizeWord = (word) => {
         .replace(/^(he|she|it|that|there|what|where|who)'s$/, '$1 is')
     return expanded.split(' ').filter(Boolean).map((x) => (NUMBERS.includes(x) ? String(NUMBERS.indexOf(x)) : x))
 }
-/** Trả về từng từ của đáp án, missed = true là từ máy không nghe ra. */
 export function compareWords(answer, heard) {
     const words = answer.split(/\s+/).filter(Boolean)
     const a = words.flatMap((t, i) => normalizeWord(t).map((x) => ({ x, i })))
@@ -629,9 +590,8 @@ export function compareWords(answer, heard) {
     return words.map((t, i) => ({ word: t, missed: missed.has(i) }))
 }
 
-// ---------- Bản sao ----------
-export const STORES = ['topics', 'takes', 'sentences', 'questions', 'tests', 'tasks']
-/** Trả về các mục trong bản sao mới hơn mục đang có. File lạ hoặc hỏng thì báo lỗi, không ghi gì. */
+// ---------- Backups ----------
+export const STORES = ['topics', 'takes', 'sentences', 'questions', 'tests', 'tasks', 'drills', 'listens', 'plays']
 export function mergeBackup(current, raw) {
     let backup
     try {
@@ -639,18 +599,35 @@ export function mergeBackup(current, raw) {
     } catch {
         throw new Error('File này không đọc được. Dữ liệu trên máy vẫn giữ nguyên.')
     }
-    // Bản sao từ trước khi có đề nghe đọc, nói và viết.
+    // old backups lack these
     if (backup) {
         backup.tests ??= []
         backup.tasks ??= []
+        backup.drills ??= []
+        backup.listens ??= []
+        backup.plays ??= []
     }
     const isValid = (m) => m && m.id != null && Number.isFinite(m.updatedAt)
     if (backup?.app !== 'englishgym' || !STORES.every((k) => Array.isArray(backup[k]) && backup[k].every(isValid)))
         throw new Error('Đây không phải bản sao của EnglishGym. Dữ liệu trên máy vẫn giữ nguyên.')
     return Object.fromEntries(
         STORES.map((k) => {
-            const updatedAt = new Map(current[k].map((m) => [m.id, m.updatedAt]))
+            const updatedAt = new Map((current[k] ?? []).map((m) => [m.id, m.updatedAt]))
             return [k, backup[k].filter((m) => !(updatedAt.get(m.id) >= m.updatedAt))]
         }),
     )
+}
+
+// ---------- Sync ----------
+export const stampOf = (items) => `${items.length}-${hash(items.map((m) => `${m.id}:${m.updatedAt}`).sort().join())}`
+export function syncFiles({ takes, tests, tasks }) {
+    const files = new Map()
+    const spoken = takes.filter((t) => !t.discarded).sort((a, b) => a.createdAt - b.createdAt)
+    for (const topicId of new Set(spoken.map((t) => t.topicId))) {
+        const ofTopic = spoken.filter((t) => t.topicId === topicId)
+        for (const t of [ofTopic[0], ofTopic.at(-1)]) files.set(String(t.id), null)
+    }
+    for (const t of tests) if (!t.discarded) files.set(t.id + ':pdf', t.pdfSize ?? null)
+    for (const t of tasks) if (!t.discarded && t.kind === 'speaking') for (const n of t.numbers) files.set(`task-${t.id}:${n}`, null)
+    return files
 }

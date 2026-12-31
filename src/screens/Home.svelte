@@ -75,7 +75,7 @@
         {#if app.backupDue}
             <Panel title="Sao lưu">
                 <p class="muted">Đã một tuần chưa lưu bản sao. Dữ liệu chỉ nằm trên máy này.</p>
-                <div class="row"><Button kind="soft" onclick={() => app.goTo('sentences')}>Đi lưu</Button></div>
+                <div class="row"><Button kind="soft" onclick={() => (app.overlay = 'profile')}>Đi lưu</Button></div>
             </Panel>
         {/if}
         {#if extras.length || hasLive}

@@ -25,8 +25,8 @@
     <Thumb id={s.topicId} />
     {#if editing}
         <form onsubmit={submit}>
-            <label>Tiếng Anh <input name="en" bind:value={draft.en} required /></label>
-            <label>Tiếng Việt <input name="vi" bind:value={draft.vi} required /></label>
+            <label>Tiếng Anh <input name="en" placeholder="Câu tiếng Anh" bind:value={draft.en} required /></label>
+            <label>Tiếng Việt <input name="vi" placeholder="Nghĩa tiếng Việt" bind:value={draft.vi} required /></label>
             <div class="row"><Button type="submit">Lưu</Button><Button kind="plain" onclick={() => (editing = false)}>Huỷ</Button></div>
         </form>
     {:else}
