@@ -27,5 +27,5 @@
             </Panel>
         {/each}
     </div>
-    <p class="muted small">Nguồn: VOA Learning English. Câu bài tập từ Tatoeba, CC BY.</p>
+    <p class="muted small">Bài học từ VOA Learning English và EnglishGym. Câu luyện từ Tatoeba (CC BY) và câu TOEIC do EnglishGym biên soạn.</p>
 {/if}

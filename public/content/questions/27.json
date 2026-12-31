@@ -1,0 +1,90 @@
+[
+ {
+  "id": "27-toeic-01",
+  "lesson": 27,
+  "text": "Guests [...] for the shuttle should meet in the lobby.",
+  "options": [
+   "wait",
+   "waited",
+   "to be waited",
+   "waiting"
+  ],
+  "answer": 3,
+  "explanation": "Guests là người thực hiện hành động chờ.",
+  "translation": "Khách đang đợi xe đưa đón nên tập trung ở sảnh.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "27-toeic-02",
+  "lesson": 27,
+  "text": "Invoices [...] before noon will be processed today.",
+  "options": [
+   "receiving",
+   "receive",
+   "received",
+   "receives"
+  ],
+  "answer": 2,
+  "explanation": "Hóa đơn được nhận, tương ứng với which are received.",
+  "translation": "Hóa đơn nhận được trước trưa sẽ được xử lý hôm nay.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "27-toeic-03",
+  "lesson": 27,
+  "text": "The team [...] the new branch needs two more analysts.",
+  "options": [
+   "managed",
+   "managing",
+   "manages",
+   "manage"
+  ],
+  "answer": 1,
+  "explanation": "Team thực hiện việc quản lý. Needs đã là động từ chính.",
+  "translation": "Nhóm quản lý chi nhánh mới cần thêm hai chuyên viên phân tích.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "27-toeic-04",
+  "lesson": 27,
+  "text": "Products [...] in this catalogue include free installation.",
+  "options": [
+   "listing",
+   "listed",
+   "list",
+   "lists"
+  ],
+  "answer": 1,
+  "explanation": "Sản phẩm được liệt kê trong danh mục.",
+  "translation": "Các sản phẩm được liệt kê trong danh mục này có kèm dịch vụ lắp đặt miễn phí.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "27-toeic-05",
+  "lesson": 27,
+  "text": "The memo [...] to all branches yesterday contains a pricing error.",
+  "options": [
+   "sent",
+   "sending",
+   "sends",
+   "send"
+  ],
+  "answer": 0,
+  "explanation": "Memo nhận hành động gửi. Contains là động từ chính.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "27-toeic-06",
+  "lesson": 27,
+  "text": "Employees [...] to transfer must contact HR by Friday.",
+  "options": [
+   "wished",
+   "wishes",
+   "wish",
+   "wishing"
+  ],
+  "answer": 3,
+  "explanation": "Employees là người mong muốn chuyển công tác.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ }
+]

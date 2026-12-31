@@ -1,0 +1,28 @@
+{
+    "id": 30,
+    "name": "Cấu trúc song song và liên từ cặp",
+    "selfWritten": true,
+    "formula": "Both … and, either … or, neither … nor và not only … but also nối các thành phần cùng chức năng. Trong một danh sách, kiểm tra dạng của từng thành phần.",
+    "usage": "So sánh hai phía của liên từ khi đọc mô tả công việc, quyền lợi hoặc lựa chọn giao hàng.",
+    "pitfall": "Sau duties include filing and …, từ còn thiếu phải song song với filing, chẳng hạn scanning.",
+    "examples": [
+        [
+            "Thẻ dùng được cho cả xe buýt và phà.",
+            "The pass covers both bus travel and ferry crossings."
+        ],
+        [
+            "Bạn có thể nhận bưu kiện hôm nay hoặc ngày mai.",
+            "You may collect the parcel either today or tomorrow."
+        ],
+        [
+            "Cả phí đặt chỗ lẫn tiền đặt cọc đều không được hoàn lại.",
+            "Neither the booking fee nor the deposit is refundable."
+        ],
+        [
+            "Nhiệm vụ của cô ấy bao gồm lưu biên lai và cập nhật hồ sơ nhà cung cấp.",
+            "Her duties include filing receipts and updating supplier records."
+        ]
+    ],
+    "focus": "parallel lists and paired conjunctions",
+    "link": []
+}

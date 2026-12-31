@@ -1,0 +1,90 @@
+[
+ {
+  "id": "29-toeic-01",
+  "lesson": 29,
+  "text": "Applications must reach us [...] noon at the latest.",
+  "options": [
+   "since",
+   "by",
+   "during",
+   "for"
+  ],
+  "answer": 1,
+  "explanation": "At the latest cho biết đây là hạn chót.",
+  "translation": "Hồ sơ phải đến chỗ chúng tôi chậm nhất vào buổi trưa.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "29-toeic-02",
+  "lesson": 29,
+  "text": "The support desk has been open [...] six this morning.",
+  "options": [
+   "since",
+   "for",
+   "during",
+   "within"
+  ],
+  "answer": 0,
+  "explanation": "Six this morning là mốc bắt đầu.",
+  "translation": "Quầy hỗ trợ đã mở cửa từ sáu giờ sáng nay.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "29-toeic-03",
+  "lesson": 29,
+  "text": "The warranty covers repairs [...] two years from purchase.",
+  "options": [
+   "since",
+   "during",
+   "by",
+   "for"
+  ],
+  "answer": 3,
+  "explanation": "Two years là độ dài bảo hành.",
+  "translation": "Bảo hành bao gồm việc sửa chữa trong hai năm kể từ khi mua.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "29-toeic-04",
+  "lesson": 29,
+  "text": "Please keep your badge on [...] the tour is over.",
+  "options": [
+   "during",
+   "within",
+   "since",
+   "until"
+  ],
+  "answer": 3,
+  "explanation": "Until dẫn mệnh đề chỉ thời điểm kết thúc yêu cầu.",
+  "translation": "Vui lòng đeo thẻ cho đến khi chuyến tham quan kết thúc.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "29-toeic-05",
+  "lesson": 29,
+  "text": "Taking photographs is prohibited [...] the ceremony.",
+  "options": [
+   "while",
+   "since when",
+   "during",
+   "as soon as"
+  ],
+  "answer": 2,
+  "explanation": "During đứng trước tên sự kiện the ceremony.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "29-toeic-06",
+  "lesson": 29,
+  "text": "A refund will appear [...] three business days of approval.",
+  "options": [
+   "since",
+   "within",
+   "until",
+   "during"
+  ],
+  "answer": 1,
+  "explanation": "Within đặt giới hạn tối đa tính từ lúc khoản hoàn được duyệt.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ }
+]

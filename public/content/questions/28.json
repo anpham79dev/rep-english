@@ -1,0 +1,90 @@
+[
+ {
+  "id": "28-toeic-01",
+  "lesson": 28,
+  "text": "[...] the road closure, all deliveries arrived on time.",
+  "options": [
+   "Despite",
+   "Although",
+   "Even though",
+   "However"
+  ],
+  "answer": 0,
+  "explanation": "The road closure là cụm danh từ. Despite diễn tả sự tương phản.",
+  "translation": "Dù đường bị đóng, tất cả hàng giao đều đến đúng giờ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "28-toeic-02",
+  "lesson": 28,
+  "text": "The workshop moved online [...] the venue lost power.",
+  "options": [
+   "because of",
+   "despite",
+   "during",
+   "because"
+  ],
+  "answer": 3,
+  "explanation": "The venue lost power là mệnh đề nêu nguyên nhân.",
+  "translation": "Buổi tập huấn chuyển sang trực tuyến vì địa điểm tổ chức bị mất điện.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "28-toeic-03",
+  "lesson": 28,
+  "text": "[...] demand was high, the store did not raise its prices.",
+  "options": [
+   "Despite",
+   "Because of",
+   "Although",
+   "During"
+  ],
+  "answer": 2,
+  "explanation": "Demand was high có chủ ngữ và động từ. Hai vế mang ý tương phản.",
+  "translation": "Dù nhu cầu cao, cửa hàng vẫn không tăng giá.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "28-toeic-04",
+  "lesson": 28,
+  "text": "The hall is fully booked. [...] the lecture will take place online.",
+  "options": [
+   "Despite",
+   "Because of",
+   "Therefore,",
+   "Whereas"
+  ],
+  "answer": 2,
+  "explanation": "Câu thứ hai nêu kết quả của việc hội trường đã kín lịch.",
+  "translation": "Hội trường đã kín lịch. Vì vậy buổi thuyết trình sẽ diễn ra trực tuyến.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "28-toeic-05",
+  "lesson": 28,
+  "text": "The doors opened late [...] a problem with the lock.",
+  "options": [
+   "because",
+   "because of",
+   "although",
+   "whereas"
+  ],
+  "answer": 1,
+  "explanation": "A problem with the lock là cụm danh từ nêu nguyên nhân.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "28-toeic-06",
+  "lesson": 28,
+  "text": "Sales rose in the north, [...] they fell in the south.",
+  "options": [
+   "whereas",
+   "despite",
+   "because of",
+   "during"
+  ],
+  "answer": 0,
+  "explanation": "Whereas nối hai mệnh đề có kết quả đối lập.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ }
+]

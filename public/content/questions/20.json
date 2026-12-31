@@ -1,1 +1,86 @@
-[]
+[
+ {
+  "id": "20-toeic-01",
+  "lesson": 20,
+  "text": "The seminar is [...] the third floor.",
+  "options": [
+   "on",
+   "at",
+   "into",
+   "between"
+  ],
+  "answer": 0,
+  "explanation": "Vị trí theo tầng dùng on the third floor.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "20-toeic-02",
+  "lesson": 20,
+  "text": "Please meet the driver [...] the entrance to Hall B.",
+  "options": [
+   "onto",
+   "between",
+   "into",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "At the entrance xác định điểm hẹn ngay lối vào.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "20-toeic-03",
+  "lesson": 20,
+  "text": "The spare keys are [...] the locked drawer.",
+  "options": [
+   "onto",
+   "among",
+   "in",
+   "between"
+  ],
+  "answer": 2,
+  "explanation": "Dùng in cho vật nằm bên trong ngăn kéo.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "20-toeic-04",
+  "lesson": 20,
+  "text": "The kiosk is [...] the bakery and the pharmacy.",
+  "options": [
+   "among",
+   "into",
+   "between",
+   "through"
+  ],
+  "answer": 2,
+  "explanation": "Between … and … chỉ vị trí giữa hai địa điểm.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "20-toeic-05",
+  "lesson": 20,
+  "text": "The invoice is in the envelope directly [...] the stack of folders resting on it.",
+  "options": [
+   "into",
+   "under",
+   "onto",
+   "among"
+  ],
+  "answer": 1,
+  "explanation": "Chồng hồ sơ đè lên phong bì, nên phong bì nằm bên dưới.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "20-toeic-06",
+  "lesson": 20,
+  "text": "Please stand next [...] the reception desk for your photo.",
+  "options": [
+   "to",
+   "at",
+   "by",
+   "of"
+  ],
+  "answer": 0,
+  "explanation": "Next to là cụm giới từ có nghĩa là ngay bên cạnh.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ }
+]

@@ -1,0 +1,28 @@
+{
+    "id": 29,
+    "name": "Giới từ chỉ hạn chót và khoảng thời gian",
+    "selfWritten": true,
+    "formula": "By đánh dấu hạn chót. Until chỉ thời điểm kết thúc một trạng thái. During đi với tên sự kiện, for đi với độ dài thời gian, since đi với mốc bắt đầu.",
+    "usage": "Phân biệt việc cần hoàn tất với trạng thái kéo dài trong lịch giao hàng, thông báo nghỉ và hợp đồng.",
+    "pitfall": "Submit the form by Friday yêu cầu nộp chậm nhất vào thứ Sáu. Keep the form until Friday yêu cầu giữ nó đến thứ Sáu.",
+    "examples": [
+        [
+            "Hồ sơ phải đến chỗ chúng tôi chậm nhất vào buổi trưa.",
+            "Applications must reach us by noon at the latest."
+        ],
+        [
+            "Quầy hỗ trợ đã mở cửa từ sáu giờ sáng nay.",
+            "The support desk has been open since six this morning."
+        ],
+        [
+            "Bảo hành bao gồm việc sửa chữa trong hai năm kể từ khi mua.",
+            "The warranty covers repairs for two years from purchase."
+        ],
+        [
+            "Vui lòng đeo thẻ cho đến khi chuyến tham quan kết thúc.",
+            "Please keep your badge on until the tour is over."
+        ]
+    ],
+    "focus": "by, until, during, for, since and within",
+    "link": []
+}

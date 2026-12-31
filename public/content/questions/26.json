@@ -1,0 +1,90 @@
+[
+ {
+  "id": "26-toeic-01",
+  "lesson": 26,
+  "text": "The carrier agreed [...] the damaged crates.",
+  "options": [
+   "replacing",
+   "replaced",
+   "to replace",
+   "replacement"
+  ],
+  "answer": 2,
+  "explanation": "Agree đi với to V.",
+  "translation": "Đơn vị vận chuyển đồng ý thay các thùng bị hỏng.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "26-toeic-02",
+  "lesson": 26,
+  "text": "We look forward to [...] your design team.",
+  "options": [
+   "meet",
+   "meeting",
+   "met",
+   "be met"
+  ],
+  "answer": 1,
+  "explanation": "To trong look forward to là giới từ.",
+  "translation": "Chúng tôi mong được gặp nhóm thiết kế của bạn.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "26-toeic-03",
+  "lesson": 26,
+  "text": "Please avoid [...] personal files on this drive.",
+  "options": [
+   "storing",
+   "to store",
+   "store",
+   "stored"
+  ],
+  "answer": 0,
+  "explanation": "Avoid đi với V-ing.",
+  "translation": "Vui lòng tránh lưu tệp cá nhân trên ổ đĩa này.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "26-toeic-04",
+  "lesson": 26,
+  "text": "The guard let the courier [...] the side entrance.",
+  "options": [
+   "use",
+   "to use",
+   "using",
+   "used"
+  ],
+  "answer": 0,
+  "explanation": "Let + người + động từ nguyên mẫu.",
+  "translation": "Bảo vệ cho phép người giao hàng dùng lối vào bên hông.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "26-toeic-05",
+  "lesson": 26,
+  "text": "The director suggested [...] the trial by two weeks.",
+  "options": [
+   "to extend",
+   "extend",
+   "extended",
+   "extending"
+  ],
+  "answer": 3,
+  "explanation": "Suggest đi với V-ing khi đề xuất một hành động.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "26-toeic-06",
+  "lesson": 26,
+  "text": "The team decided [...] the launch until May.",
+  "options": [
+   "postponing",
+   "postponed",
+   "to postpone",
+   "postponement"
+  ],
+  "answer": 2,
+  "explanation": "Decide đi với to V để diễn đạt quyết định.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ }
+]

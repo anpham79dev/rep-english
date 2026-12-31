@@ -43,5 +43,61 @@
   "explanation": "Câu bị động: be + dạng thứ ba của động từ. By cho biết ai làm.",
   "translation": "Lá thư được viết bởi Tom.",
   "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #1027319 (CK) & #5161368 (truongap)"
+ },
+ {
+  "id": "15-toeic-01",
+  "lesson": 15,
+  "text": "All visitor badges must [...] returned before departure.",
+  "options": [
+   "been",
+   "being",
+   "have",
+   "be"
+  ],
+  "answer": 3,
+  "explanation": "Bị động sau must dùng be + phân từ quá khứ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "15-toeic-02",
+  "lesson": 15,
+  "text": "The revised figures were [...] at the meeting yesterday.",
+  "options": [
+   "presenting",
+   "present",
+   "presented",
+   "presents"
+  ],
+  "answer": 2,
+  "explanation": "Số liệu được trình bày nên dùng were presented.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "15-toeic-03",
+  "lesson": 15,
+  "text": "Once verified, your refund will be [...] to the original card.",
+  "options": [
+   "credit",
+   "credited",
+   "credits",
+   "crediting"
+  ],
+  "answer": 1,
+  "explanation": "Sau will be cần phân từ quá khứ để chỉ khoản tiền được hoàn vào thẻ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "15-toeic-04",
+  "lesson": 15,
+  "text": "Three new branches have [...] opened this quarter.",
+  "options": [
+   "be",
+   "been",
+   "being",
+   "are"
+  ],
+  "answer": 1,
+  "explanation": "Hiện tại hoàn thành bị động dùng have been + phân từ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
  }
 ]

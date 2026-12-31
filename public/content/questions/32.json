@@ -1,0 +1,90 @@
+[
+ {
+  "id": "32-toeic-01",
+  "lesson": 32,
+  "text": "The board requests that each applicant [...] two references.",
+  "options": [
+   "provide",
+   "provides",
+   "providing",
+   "to provide"
+  ],
+  "answer": 0,
+  "explanation": "Sau requests that, dùng dạng nguyên mẫu provide.",
+  "translation": "Hội đồng yêu cầu mỗi ứng viên cung cấp hai người tham chiếu.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "32-toeic-02",
+  "lesson": 32,
+  "text": "It is essential that the exit [...] kept clear at all times.",
+  "options": [
+   "being",
+   "to be",
+   "has",
+   "be"
+  ],
+  "answer": 3,
+  "explanation": "Mệnh đề giả định bị động dùng be + phân từ.",
+  "translation": "Điều thiết yếu là lối ra luôn phải thông thoáng.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "32-toeic-03",
+  "lesson": 32,
+  "text": "If I had a larger van, I [...] carry all the boxes in one trip.",
+  "options": [
+   "can have",
+   "had",
+   "could",
+   "were"
+  ],
+  "answer": 2,
+  "explanation": "Had ở đây là quá khứ đơn diễn đạt giả thiết hiện tại. Could chỉ khả năng trong tình huống đó.",
+  "translation": "Nếu có xe tải lớn hơn, tôi có thể chở hết các thùng trong một chuyến.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "32-toeic-04",
+  "lesson": 32,
+  "text": "If the driver had seen the sign, she would have [...] the detour.",
+  "options": [
+   "take",
+   "took",
+   "taken",
+   "taking"
+  ],
+  "answer": 2,
+  "explanation": "Would have cần phân từ quá khứ taken.",
+  "translation": "Nếu đã nhìn thấy biển báo, tài xế hẳn đã đi đường vòng.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "32-toeic-05",
+  "lesson": 32,
+  "text": "Had we known about the strike, we [...] have booked a taxi.",
+  "options": [
+   "had",
+   "would",
+   "were",
+   "do"
+  ],
+  "answer": 1,
+  "explanation": "Had we known là dạng đảo của if we had known. Kết quả giả định dùng would have.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "32-toeic-06",
+  "lesson": 32,
+  "text": "The manager insisted that the receipt [...] attached to the claim.",
+  "options": [
+   "be",
+   "being",
+   "has",
+   "to be"
+  ],
+  "answer": 0,
+  "explanation": "Insisted that diễn đạt yêu cầu. Receipt nhận hành động nên dùng be attached.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ }
+]

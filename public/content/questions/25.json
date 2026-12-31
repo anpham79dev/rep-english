@@ -1,0 +1,90 @@
+[
+ {
+  "id": "25-toeic-01",
+  "lesson": 25,
+  "text": "The list of approved vendors [...] on the procurement desk.",
+  "options": [
+   "are",
+   "is",
+   "have",
+   "were"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ chính là list, số ít.",
+  "translation": "Danh sách nhà cung cấp được duyệt nằm trên bàn của bộ phận thu mua.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "25-toeic-02",
+  "lesson": 25,
+  "text": "Each of the lockers [...] a separate key.",
+  "options": [
+   "has",
+   "have",
+   "are",
+   "were"
+  ],
+  "answer": 0,
+  "explanation": "Each là chủ ngữ số ít.",
+  "translation": "Mỗi tủ có một chìa khóa riêng.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "25-toeic-03",
+  "lesson": 25,
+  "text": "A number of tenants [...] requested longer opening hours.",
+  "options": [
+   "has",
+   "is",
+   "was",
+   "have"
+  ],
+  "answer": 3,
+  "explanation": "A number of tenants chỉ nhiều người thuê.",
+  "translation": "Một số người thuê mặt bằng đã đề nghị kéo dài giờ mở cửa.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "25-toeic-04",
+  "lesson": 25,
+  "text": "The number of online orders [...] risen since June.",
+  "options": [
+   "have",
+   "are",
+   "were",
+   "has"
+  ],
+  "answer": 3,
+  "explanation": "Chủ ngữ là the number, chỉ một con số.",
+  "translation": "Số đơn hàng trực tuyến đã tăng từ tháng Sáu.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "25-toeic-05",
+  "lesson": 25,
+  "text": "The technicians, together with their supervisor, [...] attending today's briefing.",
+  "options": [
+   "is",
+   "has",
+   "are",
+   "was"
+  ],
+  "answer": 2,
+  "explanation": "Together with không thay đổi chủ ngữ số nhiều technicians.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "25-toeic-06",
+  "lesson": 25,
+  "text": "Neither of these printers [...] equipped with a scanner.",
+  "options": [
+   "has",
+   "is",
+   "does",
+   "be"
+  ],
+  "answer": 1,
+  "explanation": "Neither of đi với is trong cách viết trang trọng. Equipped cần trợ động từ be.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ }
+]

@@ -1,0 +1,28 @@
+{
+    "id": 32,
+    "name": "Giả định sau yêu cầu và câu điều kiện trái thực tế",
+    "selfWritten": true,
+    "formula": "Sau recommend, insist hoặc essential + that, có thể dùng động từ nguyên mẫu cho mọi chủ ngữ. If + quá khứ đơn đi với would + V. If + had + phân từ đi với would have + phân từ.",
+    "usage": "Phân biệt yêu cầu trong quy định với giả thiết về hiện tại và giả thiết về việc đã qua.",
+    "pitfall": "The board requests that the fee be waived dùng be dù fee là danh từ số ít. Trong giả thiết đã qua, dùng had ở vế if.",
+    "examples": [
+        [
+            "Hội đồng yêu cầu mỗi ứng viên cung cấp hai người tham chiếu.",
+            "The board requests that each applicant provide two references."
+        ],
+        [
+            "Điều thiết yếu là lối ra luôn phải thông thoáng.",
+            "It is essential that the exit be kept clear at all times."
+        ],
+        [
+            "Nếu có xe tải lớn hơn, tôi có thể chở hết các thùng trong một chuyến.",
+            "If I had a larger van, I could carry all the boxes in one trip."
+        ],
+        [
+            "Nếu đã nhìn thấy biển báo, tài xế hẳn đã đi đường vòng.",
+            "If the driver had seen the sign, she would have taken the detour."
+        ]
+    ],
+    "focus": "mandative subjunctive and unreal conditionals",
+    "link": []
+}

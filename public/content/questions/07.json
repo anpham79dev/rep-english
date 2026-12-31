@@ -43,5 +43,61 @@
   "explanation": "Việc đang diễn ra lúc đó thì dùng was, were + động từ thêm ing.",
   "translation": "Tôi đang định ra ngoài thì chuông điện thoại reo lên.",
   "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #256631 (CK) & #9038122 (dotheduyet1999)"
+ },
+ {
+  "id": "7-toeic-01",
+  "lesson": 7,
+  "text": "At nine yesterday, the technician was [...] the alarm.",
+  "options": [
+   "test",
+   "tests",
+   "tested",
+   "testing"
+  ],
+  "answer": 3,
+  "explanation": "Was + V-ing diễn tả việc đang diễn ra tại một giờ xác định trong quá khứ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "7-toeic-02",
+  "lesson": 7,
+  "text": "While I [...] checking the totals, the phone rang.",
+  "options": [
+   "were",
+   "am",
+   "was",
+   "have"
+  ],
+  "answer": 2,
+  "explanation": "I đi với was ở quá khứ tiếp diễn. Cuộc gọi xen vào lúc tôi đang kiểm tra.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "7-toeic-03",
+  "lesson": 7,
+  "text": "The guests were [...] in the lobby when the lights went out.",
+  "options": [
+   "wait",
+   "waiting",
+   "waits",
+   "waited"
+  ],
+  "answer": 1,
+  "explanation": "Hành động chờ đang tiếp diễn khi điện tắt.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "7-toeic-04",
+  "lesson": 7,
+  "text": "What [...] the drivers doing when you called yesterday?",
+  "options": [
+   "was",
+   "were",
+   "are",
+   "have"
+  ],
+  "answer": 1,
+  "explanation": "Câu hỏi quá khứ tiếp diễn đảo were lên trước chủ ngữ drivers.",
+  "source": "Bài luyện TOEIC tự biên soạn."
  }
 ]

@@ -1,1 +1,86 @@
-[]
+[
+ {
+  "id": "16-toeic-01",
+  "lesson": 16,
+  "text": "The merger requires board [...].",
+  "options": [
+   "approval",
+   "approve",
+   "approved",
+   "approvingly"
+  ],
+  "answer": 0,
+  "explanation": "Sau board cần danh từ approval để tạo cụm board approval.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "16-toeic-02",
+  "lesson": 16,
+  "text": "Read the instructions [...] before assembly.",
+  "options": [
+   "careful",
+   "care",
+   "carefulness",
+   "carefully"
+  ],
+  "answer": 3,
+  "explanation": "Chỗ trống bổ nghĩa cho hành động read nên cần trạng từ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "16-toeic-03",
+  "lesson": 16,
+  "text": "The new scanner is more [...] than the old one.",
+  "options": [
+   "reliably",
+   "reliability",
+   "reliable",
+   "rely"
+  ],
+  "answer": 2,
+  "explanation": "Sau is more cần tính từ miêu tả máy quét.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "16-toeic-04",
+  "lesson": 16,
+  "text": "The company will [...] its delivery area in June.",
+  "options": [
+   "expansion",
+   "expansive",
+   "expand",
+   "expansively"
+  ],
+  "answer": 2,
+  "explanation": "Sau will dùng động từ nguyên mẫu.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "16-toeic-05",
+  "lesson": 16,
+  "text": "We noticed a significant [...] in fuel costs.",
+  "options": [
+   "reduce",
+   "reduction",
+   "reduced",
+   "reductive"
+  ],
+  "answer": 1,
+  "explanation": "A significant đứng trước danh từ chỉ sự sụt giảm.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "16-toeic-06",
+  "lesson": 16,
+  "text": "The consultant gave a remarkably [...] explanation of the charges.",
+  "options": [
+   "detailed",
+   "detail",
+   "details",
+   "in detail"
+  ],
+  "answer": 0,
+  "explanation": "Giữa a và explanation cần tính từ detailed.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ }
+]

@@ -1,0 +1,28 @@
+{
+    "id": 28,
+    "name": "Liên từ, giới từ và trạng từ nối",
+    "selfWritten": true,
+    "formula": "Because và although dẫn mệnh đề có chủ ngữ và động từ. Because of và despite đứng trước cụm danh từ. However và therefore nối ý qua ranh giới câu.",
+    "usage": "Đọc cả phần sau chỗ trống để xác định cấu trúc, sau đó chọn quan hệ nguyên nhân, tương phản hoặc kết quả.",
+    "pitfall": "Despite the delay và although delivery was delayed diễn đạt cùng ý nhưng cần hai cấu trúc khác nhau.",
+    "examples": [
+        [
+            "Dù đường bị đóng, tất cả hàng giao đều đến đúng giờ.",
+            "Despite the road closure, all deliveries arrived on time."
+        ],
+        [
+            "Buổi tập huấn chuyển sang trực tuyến vì địa điểm tổ chức bị mất điện.",
+            "The workshop moved online because the venue lost power."
+        ],
+        [
+            "Dù nhu cầu cao, cửa hàng vẫn không tăng giá.",
+            "Although demand was high, the store did not raise its prices."
+        ],
+        [
+            "Hội trường đã kín lịch. Vì vậy buổi thuyết trình sẽ diễn ra trực tuyến.",
+            "The hall is fully booked. Therefore, the lecture will take place online."
+        ]
+    ],
+    "focus": "conjunctions, prepositions and sentence transitions",
+    "link": []
+}

@@ -1,0 +1,28 @@
+{
+    "id": 27,
+    "name": "Phân từ và mệnh đề quan hệ rút gọn",
+    "selfWritten": true,
+    "formula": "Dùng V-ing khi danh từ thực hiện hành động. Dùng phân từ quá khứ khi danh từ nhận hành động, như invoices issued in May.",
+    "usage": "Khôi phục who hoặc which và động từ đã chia để kiểm tra quan hệ giữa danh từ với hành động.",
+    "pitfall": "Trong customers waiting outside, khách tự chờ. Trong orders placed online, người mua đặt hàng.",
+    "examples": [
+        [
+            "Khách đang đợi xe đưa đón nên tập trung ở sảnh.",
+            "Guests waiting for the shuttle should meet in the lobby."
+        ],
+        [
+            "Hóa đơn nhận được trước trưa sẽ được xử lý hôm nay.",
+            "Invoices received before noon will be processed today."
+        ],
+        [
+            "Nhóm quản lý chi nhánh mới cần thêm hai chuyên viên phân tích.",
+            "The team managing the new branch needs two more analysts."
+        ],
+        [
+            "Các sản phẩm được liệt kê trong danh mục này có kèm dịch vụ lắp đặt miễn phí.",
+            "Products listed in this catalogue include free installation."
+        ]
+    ],
+    "focus": "participles and reduced relative clauses",
+    "link": []
+}

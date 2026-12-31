@@ -1,1 +1,86 @@
-[]
+[
+ {
+  "id": "22-toeic-01",
+  "lesson": 22,
+  "text": "Visitors are [...] allowed into the archive. The door is sealed at all times.",
+  "options": [
+   "always",
+   "often",
+   "never",
+   "usually"
+  ],
+  "answer": 2,
+  "explanation": "Cửa luôn được niêm phong nên never phù hợp với ngữ cảnh.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "22-toeic-02",
+  "lesson": 22,
+  "text": "The safety team checks the lifts twice [...] month.",
+  "options": [
+   "at",
+   "a",
+   "on",
+   "of"
+  ],
+  "answer": 1,
+  "explanation": "Twice a month nghĩa là mỗi tháng hai lần.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "22-toeic-03",
+  "lesson": 22,
+  "text": "Inventory is checked [...] every quarter, without exception.",
+  "options": [
+   "once",
+   "almost",
+   "hardly",
+   "rarely"
+  ],
+  "answer": 0,
+  "explanation": "Once every quarter diễn đạt mỗi quý một lần, phù hợp với without exception.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "22-toeic-04",
+  "lesson": 22,
+  "text": "How [...] does the shuttle leave during peak hours?",
+  "options": [
+   "often",
+   "many",
+   "long ago",
+   "much time"
+  ],
+  "answer": 0,
+  "explanation": "How often hỏi tần suất.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "22-toeic-05",
+  "lesson": 22,
+  "text": "The backup runs [...] other Friday, about twice a month.",
+  "options": [
+   "each",
+   "all",
+   "both",
+   "every"
+  ],
+  "answer": 3,
+  "explanation": "Every other Friday nghĩa là cách một ngày thứ Sáu mới chạy một lần.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "22-toeic-06",
+  "lesson": 22,
+  "text": "The branch opens seven days [...] week.",
+  "options": [
+   "of",
+   "to",
+   "a",
+   "with"
+  ],
+  "answer": 2,
+  "explanation": "Seven days a week là cách diễn đạt tần suất mở cửa cả tuần.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ }
+]

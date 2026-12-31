@@ -1,0 +1,28 @@
+{
+    "id": 25,
+    "name": "Hòa hợp chủ ngữ và động từ",
+    "selfWritten": true,
+    "formula": "Tìm danh từ chính trước khi chia động từ. Each of và the number of đi với động từ số ít. A number of đi với danh từ và động từ số nhiều.",
+    "usage": "Khi chủ ngữ và động từ bị ngăn bởi cụm of, with hoặc together with, hãy tạm bỏ cụm chen giữa rồi đọc lại.",
+    "pitfall": "Trong The list of suppliers is ready, list quyết định dạng is dù suppliers đứng ngay sát động từ.",
+    "examples": [
+        [
+            "Danh sách nhà cung cấp được duyệt nằm trên bàn của bộ phận thu mua.",
+            "The list of approved vendors is on the procurement desk."
+        ],
+        [
+            "Mỗi tủ có một chìa khóa riêng.",
+            "Each of the lockers has a separate key."
+        ],
+        [
+            "Một số người thuê mặt bằng đã đề nghị kéo dài giờ mở cửa.",
+            "A number of tenants have requested longer opening hours."
+        ],
+        [
+            "Số đơn hàng trực tuyến đã tăng từ tháng Sáu.",
+            "The number of online orders has risen since June."
+        ]
+    ],
+    "focus": "subject–verb agreement with intervening phrases and quantifiers",
+    "link": []
+}

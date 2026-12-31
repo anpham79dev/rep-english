@@ -1,4 +1,3 @@
-// 15 thẻ ngữ pháp và 60 câu luyện nói, viết sẵn. 9 bài còn lại nằm ở content/lessons/16.json đến 24.json.
 export const CORE_RULES = [
     {
         "name": "Câu nào cũng phải có chủ ngữ và động từ.",
@@ -20,8 +19,11 @@ export const CORE_RULES = [
 
 export const WORD_TYPES = [["Danh từ (người, vật, việc)","tion, ment, ness, er","solution, improvement, developer"],["Động từ (hành động)","Thường là từ gốc của cả họ","solve, improve, develop"],["Tính từ (tả danh từ)","ful, ive, able, al","useful, effective, technical"],["Trạng từ (tả hành động)","ly","quickly, clearly, carefully"]]
 
-// Số bài 1 đến 15 trùng số đề.
-export const LESSON_GROUPS = [["Gốc câu",[16,17,18]],["Danh từ",[3,19,20]],["Thì",[1,2,8,5,6,7,11,21]],["Động từ và cách tả",[4,9,22,23,12]],["Ghép câu",[10,13,14,15,24]]]
+export const LESSON_GROUPS = [
+    ["Gốc câu", [16,17,18]], ["Danh từ", [3,19,20]], ["Thì", [1,2,8,5,6,7,11,21]],
+    ["Động từ và cách tả", [4,9,22,23,12]], ["Ghép câu", [10,13,14,15,24]],
+    ["Ngữ pháp TOEIC trong công việc", [25,26,27,28,29,30,31,32]],
+]
 
 export const EXTRA_LESSON_NAMES = {
     "16": "Từ loại và bốn quy tắc gốc",
@@ -32,7 +34,15 @@ export const EXTRA_LESSON_NAMES = {
     "21": "Used to",
     "22": "Từ chỉ mức thường xuyên",
     "23": "Too và enough",
-    "24": "Kể lại lời người khác"
+    "24": "Kể lại lời người khác",
+    "25": "Hòa hợp chủ ngữ và động từ",
+    "26": "V-ing, to V và động từ nguyên mẫu",
+    "27": "Phân từ và mệnh đề quan hệ rút gọn",
+    "28": "Liên từ, giới từ và trạng từ nối",
+    "29": "Giới từ chỉ hạn chót và khoảng thời gian",
+    "30": "Cấu trúc song song và liên từ cặp",
+    "31": "Quá khứ hoàn thành và tương lai hoàn thành",
+    "32": "Giả định sau yêu cầu và câu điều kiện trái thực tế",
 }
 
 export const SPARE_TOPICS = [

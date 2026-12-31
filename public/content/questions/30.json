@@ -1,0 +1,90 @@
+[
+ {
+  "id": "30-toeic-01",
+  "lesson": 30,
+  "text": "The pass covers both bus travel [...] ferry crossings.",
+  "options": [
+   "or",
+   "nor",
+   "and",
+   "but"
+  ],
+  "answer": 2,
+  "explanation": "Both đi thành cặp với and.",
+  "translation": "Thẻ dùng được cho cả xe buýt và phà.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "30-toeic-02",
+  "lesson": 30,
+  "text": "You may collect the parcel either today [...] tomorrow.",
+  "options": [
+   "and",
+   "or",
+   "nor",
+   "so"
+  ],
+  "answer": 1,
+  "explanation": "Either đi với or để đưa ra hai lựa chọn.",
+  "translation": "Bạn có thể nhận bưu kiện hôm nay hoặc ngày mai.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "30-toeic-03",
+  "lesson": 30,
+  "text": "Neither the booking fee [...] the deposit is refundable.",
+  "options": [
+   "nor",
+   "or",
+   "and",
+   "so"
+  ],
+  "answer": 0,
+  "explanation": "Neither đi với nor.",
+  "translation": "Cả phí đặt chỗ lẫn tiền đặt cọc đều không được hoàn lại.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "30-toeic-04",
+  "lesson": 30,
+  "text": "Her duties include filing receipts and [...] supplier records.",
+  "options": [
+   "updating",
+   "update",
+   "updated",
+   "to update"
+  ],
+  "answer": 0,
+  "explanation": "Sau include, updating song song với filing.",
+  "translation": "Nhiệm vụ của cô ấy bao gồm lưu biên lai và cập nhật hồ sơ nhà cung cấp.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "30-toeic-05",
+  "lesson": 30,
+  "text": "The package includes not only installation [...] staff training.",
+  "options": [
+   "or else",
+   "nor yet",
+   "so that",
+   "but also"
+  ],
+  "answer": 3,
+  "explanation": "Vế sau của not only là but also.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "30-toeic-06",
+  "lesson": 30,
+  "text": "The clerk must print the form, sign it, and [...] a copy.",
+  "options": [
+   "retains",
+   "retained",
+   "retain",
+   "retaining"
+  ],
+  "answer": 2,
+  "explanation": "Ba động từ print, sign và retain cùng phụ thuộc vào must.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ }
+]

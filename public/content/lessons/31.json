@@ -1,0 +1,28 @@
+{
+    "id": 31,
+    "name": "Quá khứ hoàn thành và tương lai hoàn thành",
+    "selfWritten": true,
+    "formula": "Had + phân từ quá khứ đặt sự việc trước một mốc quá khứ. Will have + phân từ quá khứ nhìn lại từ một mốc tương lai.",
+    "usage": "Xác định mốc tham chiếu trong câu trước khi chọn thì cho sự việc đã hoàn tất tính đến mốc đó.",
+    "pitfall": "Trong by the time the office opens tomorrow, opens dùng hiện tại đơn dù mốc nằm ở tương lai.",
+    "examples": [
+        [
+            "Khi đợt kiểm toán bắt đầu, nhân viên đã lưu các biên lai rồi.",
+            "By the time the audit began, the clerk had already filed the receipts."
+        ],
+        [
+            "Đến giờ này ngày mai, đội thi công sẽ lắp xong biển hiệu mới.",
+            "By this time tomorrow, the crew will have installed the new sign."
+        ],
+        [
+            "Khi chúng tôi đến hôm qua, chuyến tàu cuối đã rời ga.",
+            "When we arrived yesterday, the last train had already left."
+        ],
+        [
+            "Đến tháng Năm tới, kiến trúc sư sẽ hoàn thành hợp đồng năm năm.",
+            "By next May, the architect will have completed her five-year contract."
+        ]
+    ],
+    "focus": "past perfect and future perfect relative to a reference time",
+    "link": []
+}

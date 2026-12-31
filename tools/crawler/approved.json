@@ -6365,5 +6365,1157 @@
   "translation": "Tom đã quá già để làm điều đó",
   "source": "CC-BY 2.0 (France) Attribution: tatoeba.org #3408873 (CK) & #4332930 (truongdathuong)",
   "word": "too"
+ },
+ {
+  "id": "7-toeic-01",
+  "lesson": 7,
+  "text": "At nine yesterday, the technician was [...] the alarm.",
+  "options": [
+   "test",
+   "tests",
+   "tested",
+   "testing"
+  ],
+  "answer": 3,
+  "explanation": "Was + V-ing diễn tả việc đang diễn ra tại một giờ xác định trong quá khứ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "7-toeic-02",
+  "lesson": 7,
+  "text": "While I [...] checking the totals, the phone rang.",
+  "options": [
+   "were",
+   "am",
+   "was",
+   "have"
+  ],
+  "answer": 2,
+  "explanation": "I đi với was ở quá khứ tiếp diễn. Cuộc gọi xen vào lúc tôi đang kiểm tra.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "7-toeic-03",
+  "lesson": 7,
+  "text": "The guests were [...] in the lobby when the lights went out.",
+  "options": [
+   "wait",
+   "waiting",
+   "waits",
+   "waited"
+  ],
+  "answer": 1,
+  "explanation": "Hành động chờ đang tiếp diễn khi điện tắt.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "7-toeic-04",
+  "lesson": 7,
+  "text": "What [...] the drivers doing when you called yesterday?",
+  "options": [
+   "was",
+   "were",
+   "are",
+   "have"
+  ],
+  "answer": 1,
+  "explanation": "Câu hỏi quá khứ tiếp diễn đảo were lên trước chủ ngữ drivers.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "15-toeic-01",
+  "lesson": 15,
+  "text": "All visitor badges must [...] returned before departure.",
+  "options": [
+   "been",
+   "being",
+   "have",
+   "be"
+  ],
+  "answer": 3,
+  "explanation": "Bị động sau must dùng be + phân từ quá khứ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "15-toeic-02",
+  "lesson": 15,
+  "text": "The revised figures were [...] at the meeting yesterday.",
+  "options": [
+   "presenting",
+   "present",
+   "presented",
+   "presents"
+  ],
+  "answer": 2,
+  "explanation": "Số liệu được trình bày nên dùng were presented.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "15-toeic-03",
+  "lesson": 15,
+  "text": "Once verified, your refund will be [...] to the original card.",
+  "options": [
+   "credit",
+   "credited",
+   "credits",
+   "crediting"
+  ],
+  "answer": 1,
+  "explanation": "Sau will be cần phân từ quá khứ để chỉ khoản tiền được hoàn vào thẻ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "15-toeic-04",
+  "lesson": 15,
+  "text": "Three new branches have [...] opened this quarter.",
+  "options": [
+   "be",
+   "been",
+   "being",
+   "are"
+  ],
+  "answer": 1,
+  "explanation": "Hiện tại hoàn thành bị động dùng have been + phân từ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "16-toeic-01",
+  "lesson": 16,
+  "text": "The merger requires board [...].",
+  "options": [
+   "approval",
+   "approve",
+   "approved",
+   "approvingly"
+  ],
+  "answer": 0,
+  "explanation": "Sau board cần danh từ approval để tạo cụm board approval.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "16-toeic-02",
+  "lesson": 16,
+  "text": "Read the instructions [...] before assembly.",
+  "options": [
+   "careful",
+   "care",
+   "carefulness",
+   "carefully"
+  ],
+  "answer": 3,
+  "explanation": "Chỗ trống bổ nghĩa cho hành động read nên cần trạng từ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "16-toeic-03",
+  "lesson": 16,
+  "text": "The new scanner is more [...] than the old one.",
+  "options": [
+   "reliably",
+   "reliability",
+   "reliable",
+   "rely"
+  ],
+  "answer": 2,
+  "explanation": "Sau is more cần tính từ miêu tả máy quét.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "16-toeic-04",
+  "lesson": 16,
+  "text": "The company will [...] its delivery area in June.",
+  "options": [
+   "expansion",
+   "expansive",
+   "expand",
+   "expansively"
+  ],
+  "answer": 2,
+  "explanation": "Sau will dùng động từ nguyên mẫu.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "16-toeic-05",
+  "lesson": 16,
+  "text": "We noticed a significant [...] in fuel costs.",
+  "options": [
+   "reduce",
+   "reduction",
+   "reduced",
+   "reductive"
+  ],
+  "answer": 1,
+  "explanation": "A significant đứng trước danh từ chỉ sự sụt giảm.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "16-toeic-06",
+  "lesson": 16,
+  "text": "The consultant gave a remarkably [...] explanation of the charges.",
+  "options": [
+   "detailed",
+   "detail",
+   "details",
+   "in detail"
+  ],
+  "answer": 0,
+  "explanation": "Giữa a và explanation cần tính từ detailed.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "20-toeic-01",
+  "lesson": 20,
+  "text": "The seminar is [...] the third floor.",
+  "options": [
+   "on",
+   "at",
+   "into",
+   "between"
+  ],
+  "answer": 0,
+  "explanation": "Vị trí theo tầng dùng on the third floor.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "20-toeic-02",
+  "lesson": 20,
+  "text": "Please meet the driver [...] the entrance to Hall B.",
+  "options": [
+   "onto",
+   "between",
+   "into",
+   "at"
+  ],
+  "answer": 3,
+  "explanation": "At the entrance xác định điểm hẹn ngay lối vào.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "20-toeic-03",
+  "lesson": 20,
+  "text": "The spare keys are [...] the locked drawer.",
+  "options": [
+   "onto",
+   "among",
+   "in",
+   "between"
+  ],
+  "answer": 2,
+  "explanation": "Dùng in cho vật nằm bên trong ngăn kéo.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "20-toeic-04",
+  "lesson": 20,
+  "text": "The kiosk is [...] the bakery and the pharmacy.",
+  "options": [
+   "among",
+   "into",
+   "between",
+   "through"
+  ],
+  "answer": 2,
+  "explanation": "Between … and … chỉ vị trí giữa hai địa điểm.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "20-toeic-05",
+  "lesson": 20,
+  "text": "The invoice is in the envelope directly [...] the stack of folders resting on it.",
+  "options": [
+   "into",
+   "under",
+   "onto",
+   "among"
+  ],
+  "answer": 1,
+  "explanation": "Chồng hồ sơ đè lên phong bì, nên phong bì nằm bên dưới.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "20-toeic-06",
+  "lesson": 20,
+  "text": "Please stand next [...] the reception desk for your photo.",
+  "options": [
+   "to",
+   "at",
+   "by",
+   "of"
+  ],
+  "answer": 0,
+  "explanation": "Next to là cụm giới từ có nghĩa là ngay bên cạnh.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "22-toeic-01",
+  "lesson": 22,
+  "text": "Visitors are [...] allowed into the archive. The door is sealed at all times.",
+  "options": [
+   "always",
+   "often",
+   "never",
+   "usually"
+  ],
+  "answer": 2,
+  "explanation": "Cửa luôn được niêm phong nên never phù hợp với ngữ cảnh.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "22-toeic-02",
+  "lesson": 22,
+  "text": "The safety team checks the lifts twice [...] month.",
+  "options": [
+   "at",
+   "a",
+   "on",
+   "of"
+  ],
+  "answer": 1,
+  "explanation": "Twice a month nghĩa là mỗi tháng hai lần.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "22-toeic-03",
+  "lesson": 22,
+  "text": "Inventory is checked [...] every quarter, without exception.",
+  "options": [
+   "once",
+   "almost",
+   "hardly",
+   "rarely"
+  ],
+  "answer": 0,
+  "explanation": "Once every quarter diễn đạt mỗi quý một lần, phù hợp với without exception.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "22-toeic-04",
+  "lesson": 22,
+  "text": "How [...] does the shuttle leave during peak hours?",
+  "options": [
+   "often",
+   "many",
+   "long ago",
+   "much time"
+  ],
+  "answer": 0,
+  "explanation": "How often hỏi tần suất.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "22-toeic-05",
+  "lesson": 22,
+  "text": "The backup runs [...] other Friday, about twice a month.",
+  "options": [
+   "each",
+   "all",
+   "both",
+   "every"
+  ],
+  "answer": 3,
+  "explanation": "Every other Friday nghĩa là cách một ngày thứ Sáu mới chạy một lần.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "22-toeic-06",
+  "lesson": 22,
+  "text": "The branch opens seven days [...] week.",
+  "options": [
+   "of",
+   "to",
+   "a",
+   "with"
+  ],
+  "answer": 2,
+  "explanation": "Seven days a week là cách diễn đạt tần suất mở cửa cả tuần.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "24-toeic-01",
+  "lesson": 24,
+  "text": "On Friday Mia said, “I am busy now.” Recalling that moment on Monday, she said she had been busy [...].",
+  "options": [
+   "then",
+   "tomorrow",
+   "in two days",
+   "next week"
+  ],
+  "answer": 0,
+  "explanation": "Khi kể lại sau đó, then chỉ đúng thời điểm Mia phát biểu.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "24-toeic-02",
+  "lesson": 24,
+  "text": "The client asked where [...] the signed contract.",
+  "options": [
+   "had we filed",
+   "did we file",
+   "have we file",
+   "we had filed"
+  ],
+  "answer": 3,
+  "explanation": "Câu hỏi gián tiếp dùng trật tự chủ ngữ rồi đến động từ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "24-toeic-03",
+  "lesson": 24,
+  "text": "The supervisor told the crew [...] the main entrance.",
+  "options": [
+   "use",
+   "using",
+   "to use",
+   "used"
+  ],
+  "answer": 2,
+  "explanation": "Tell + người nghe + to V dùng để thuật lại chỉ dẫn.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "24-toeic-04",
+  "lesson": 24,
+  "text": "“Do you issue receipts?” The guest asked [...] we issued receipts.",
+  "options": [
+   "what",
+   "which",
+   "whether",
+   "whose"
+  ],
+  "answer": 2,
+  "explanation": "Câu hỏi có hoặc không chuyển thành whether hoặc if.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "24-toeic-05",
+  "lesson": 24,
+  "text": "The notice warned staff [...] share their access codes.",
+  "options": [
+   "to not have",
+   "not to",
+   "not for",
+   "do not"
+  ],
+  "answer": 1,
+  "explanation": "Warn + người + not to V thuật lại lời cảnh báo.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "24-toeic-06",
+  "lesson": 24,
+  "text": "“Where is the loading bay?” He asked where the loading bay [...].",
+  "options": [
+   "was",
+   "did",
+   "has",
+   "were"
+  ],
+  "answer": 0,
+  "explanation": "Trong câu hỏi gián tiếp, was đứng sau chủ ngữ số ít the loading bay.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "25-toeic-01",
+  "lesson": 25,
+  "text": "The list of approved vendors [...] on the procurement desk.",
+  "options": [
+   "are",
+   "is",
+   "have",
+   "were"
+  ],
+  "answer": 1,
+  "explanation": "Danh từ chính là list, số ít.",
+  "translation": "Danh sách nhà cung cấp được duyệt nằm trên bàn của bộ phận thu mua.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "25-toeic-02",
+  "lesson": 25,
+  "text": "Each of the lockers [...] a separate key.",
+  "options": [
+   "has",
+   "have",
+   "are",
+   "were"
+  ],
+  "answer": 0,
+  "explanation": "Each là chủ ngữ số ít.",
+  "translation": "Mỗi tủ có một chìa khóa riêng.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "25-toeic-03",
+  "lesson": 25,
+  "text": "A number of tenants [...] requested longer opening hours.",
+  "options": [
+   "has",
+   "is",
+   "was",
+   "have"
+  ],
+  "answer": 3,
+  "explanation": "A number of tenants chỉ nhiều người thuê.",
+  "translation": "Một số người thuê mặt bằng đã đề nghị kéo dài giờ mở cửa.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "25-toeic-04",
+  "lesson": 25,
+  "text": "The number of online orders [...] risen since June.",
+  "options": [
+   "have",
+   "are",
+   "were",
+   "has"
+  ],
+  "answer": 3,
+  "explanation": "Chủ ngữ là the number, chỉ một con số.",
+  "translation": "Số đơn hàng trực tuyến đã tăng từ tháng Sáu.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "25-toeic-05",
+  "lesson": 25,
+  "text": "The technicians, together with their supervisor, [...] attending today's briefing.",
+  "options": [
+   "is",
+   "has",
+   "are",
+   "was"
+  ],
+  "answer": 2,
+  "explanation": "Together with không thay đổi chủ ngữ số nhiều technicians.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "25-toeic-06",
+  "lesson": 25,
+  "text": "Neither of these printers [...] equipped with a scanner.",
+  "options": [
+   "has",
+   "is",
+   "does",
+   "be"
+  ],
+  "answer": 1,
+  "explanation": "Neither of đi với is trong cách viết trang trọng. Equipped cần trợ động từ be.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "26-toeic-01",
+  "lesson": 26,
+  "text": "The carrier agreed [...] the damaged crates.",
+  "options": [
+   "replacing",
+   "replaced",
+   "to replace",
+   "replacement"
+  ],
+  "answer": 2,
+  "explanation": "Agree đi với to V.",
+  "translation": "Đơn vị vận chuyển đồng ý thay các thùng bị hỏng.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "26-toeic-02",
+  "lesson": 26,
+  "text": "We look forward to [...] your design team.",
+  "options": [
+   "meet",
+   "meeting",
+   "met",
+   "be met"
+  ],
+  "answer": 1,
+  "explanation": "To trong look forward to là giới từ.",
+  "translation": "Chúng tôi mong được gặp nhóm thiết kế của bạn.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "26-toeic-03",
+  "lesson": 26,
+  "text": "Please avoid [...] personal files on this drive.",
+  "options": [
+   "storing",
+   "to store",
+   "store",
+   "stored"
+  ],
+  "answer": 0,
+  "explanation": "Avoid đi với V-ing.",
+  "translation": "Vui lòng tránh lưu tệp cá nhân trên ổ đĩa này.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "26-toeic-04",
+  "lesson": 26,
+  "text": "The guard let the courier [...] the side entrance.",
+  "options": [
+   "use",
+   "to use",
+   "using",
+   "used"
+  ],
+  "answer": 0,
+  "explanation": "Let + người + động từ nguyên mẫu.",
+  "translation": "Bảo vệ cho phép người giao hàng dùng lối vào bên hông.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "26-toeic-05",
+  "lesson": 26,
+  "text": "The director suggested [...] the trial by two weeks.",
+  "options": [
+   "to extend",
+   "extend",
+   "extended",
+   "extending"
+  ],
+  "answer": 3,
+  "explanation": "Suggest đi với V-ing khi đề xuất một hành động.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "26-toeic-06",
+  "lesson": 26,
+  "text": "The team decided [...] the launch until May.",
+  "options": [
+   "postponing",
+   "postponed",
+   "to postpone",
+   "postponement"
+  ],
+  "answer": 2,
+  "explanation": "Decide đi với to V để diễn đạt quyết định.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "27-toeic-01",
+  "lesson": 27,
+  "text": "Guests [...] for the shuttle should meet in the lobby.",
+  "options": [
+   "wait",
+   "waited",
+   "to be waited",
+   "waiting"
+  ],
+  "answer": 3,
+  "explanation": "Guests là người thực hiện hành động chờ.",
+  "translation": "Khách đang đợi xe đưa đón nên tập trung ở sảnh.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "27-toeic-02",
+  "lesson": 27,
+  "text": "Invoices [...] before noon will be processed today.",
+  "options": [
+   "receiving",
+   "receive",
+   "received",
+   "receives"
+  ],
+  "answer": 2,
+  "explanation": "Hóa đơn được nhận, tương ứng với which are received.",
+  "translation": "Hóa đơn nhận được trước trưa sẽ được xử lý hôm nay.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "27-toeic-03",
+  "lesson": 27,
+  "text": "The team [...] the new branch needs two more analysts.",
+  "options": [
+   "managed",
+   "managing",
+   "manages",
+   "manage"
+  ],
+  "answer": 1,
+  "explanation": "Team thực hiện việc quản lý. Needs đã là động từ chính.",
+  "translation": "Nhóm quản lý chi nhánh mới cần thêm hai chuyên viên phân tích.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "27-toeic-04",
+  "lesson": 27,
+  "text": "Products [...] in this catalogue include free installation.",
+  "options": [
+   "listing",
+   "listed",
+   "list",
+   "lists"
+  ],
+  "answer": 1,
+  "explanation": "Sản phẩm được liệt kê trong danh mục.",
+  "translation": "Các sản phẩm được liệt kê trong danh mục này có kèm dịch vụ lắp đặt miễn phí.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "27-toeic-05",
+  "lesson": 27,
+  "text": "The memo [...] to all branches yesterday contains a pricing error.",
+  "options": [
+   "sent",
+   "sending",
+   "sends",
+   "send"
+  ],
+  "answer": 0,
+  "explanation": "Memo nhận hành động gửi. Contains là động từ chính.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "27-toeic-06",
+  "lesson": 27,
+  "text": "Employees [...] to transfer must contact HR by Friday.",
+  "options": [
+   "wished",
+   "wishes",
+   "wish",
+   "wishing"
+  ],
+  "answer": 3,
+  "explanation": "Employees là người mong muốn chuyển công tác.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "28-toeic-01",
+  "lesson": 28,
+  "text": "[...] the road closure, all deliveries arrived on time.",
+  "options": [
+   "Despite",
+   "Although",
+   "Even though",
+   "However"
+  ],
+  "answer": 0,
+  "explanation": "The road closure là cụm danh từ. Despite diễn tả sự tương phản.",
+  "translation": "Dù đường bị đóng, tất cả hàng giao đều đến đúng giờ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "28-toeic-02",
+  "lesson": 28,
+  "text": "The workshop moved online [...] the venue lost power.",
+  "options": [
+   "because of",
+   "despite",
+   "during",
+   "because"
+  ],
+  "answer": 3,
+  "explanation": "The venue lost power là mệnh đề nêu nguyên nhân.",
+  "translation": "Buổi tập huấn chuyển sang trực tuyến vì địa điểm tổ chức bị mất điện.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "28-toeic-03",
+  "lesson": 28,
+  "text": "[...] demand was high, the store did not raise its prices.",
+  "options": [
+   "Despite",
+   "Because of",
+   "Although",
+   "During"
+  ],
+  "answer": 2,
+  "explanation": "Demand was high có chủ ngữ và động từ. Hai vế mang ý tương phản.",
+  "translation": "Dù nhu cầu cao, cửa hàng vẫn không tăng giá.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "28-toeic-04",
+  "lesson": 28,
+  "text": "The hall is fully booked. [...] the lecture will take place online.",
+  "options": [
+   "Despite",
+   "Because of",
+   "Therefore,",
+   "Whereas"
+  ],
+  "answer": 2,
+  "explanation": "Câu thứ hai nêu kết quả của việc hội trường đã kín lịch.",
+  "translation": "Hội trường đã kín lịch. Vì vậy buổi thuyết trình sẽ diễn ra trực tuyến.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "28-toeic-05",
+  "lesson": 28,
+  "text": "The doors opened late [...] a problem with the lock.",
+  "options": [
+   "because",
+   "because of",
+   "although",
+   "whereas"
+  ],
+  "answer": 1,
+  "explanation": "A problem with the lock là cụm danh từ nêu nguyên nhân.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "28-toeic-06",
+  "lesson": 28,
+  "text": "Sales rose in the north, [...] they fell in the south.",
+  "options": [
+   "whereas",
+   "despite",
+   "because of",
+   "during"
+  ],
+  "answer": 0,
+  "explanation": "Whereas nối hai mệnh đề có kết quả đối lập.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "29-toeic-01",
+  "lesson": 29,
+  "text": "Applications must reach us [...] noon at the latest.",
+  "options": [
+   "since",
+   "by",
+   "during",
+   "for"
+  ],
+  "answer": 1,
+  "explanation": "At the latest cho biết đây là hạn chót.",
+  "translation": "Hồ sơ phải đến chỗ chúng tôi chậm nhất vào buổi trưa.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "29-toeic-02",
+  "lesson": 29,
+  "text": "The support desk has been open [...] six this morning.",
+  "options": [
+   "since",
+   "for",
+   "during",
+   "within"
+  ],
+  "answer": 0,
+  "explanation": "Six this morning là mốc bắt đầu.",
+  "translation": "Quầy hỗ trợ đã mở cửa từ sáu giờ sáng nay.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "29-toeic-03",
+  "lesson": 29,
+  "text": "The warranty covers repairs [...] two years from purchase.",
+  "options": [
+   "since",
+   "during",
+   "by",
+   "for"
+  ],
+  "answer": 3,
+  "explanation": "Two years là độ dài bảo hành.",
+  "translation": "Bảo hành bao gồm việc sửa chữa trong hai năm kể từ khi mua.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "29-toeic-04",
+  "lesson": 29,
+  "text": "Please keep your badge on [...] the tour is over.",
+  "options": [
+   "during",
+   "within",
+   "since",
+   "until"
+  ],
+  "answer": 3,
+  "explanation": "Until dẫn mệnh đề chỉ thời điểm kết thúc yêu cầu.",
+  "translation": "Vui lòng đeo thẻ cho đến khi chuyến tham quan kết thúc.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "29-toeic-05",
+  "lesson": 29,
+  "text": "Taking photographs is prohibited [...] the ceremony.",
+  "options": [
+   "while",
+   "since when",
+   "during",
+   "as soon as"
+  ],
+  "answer": 2,
+  "explanation": "During đứng trước tên sự kiện the ceremony.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "29-toeic-06",
+  "lesson": 29,
+  "text": "A refund will appear [...] three business days of approval.",
+  "options": [
+   "since",
+   "within",
+   "until",
+   "during"
+  ],
+  "answer": 1,
+  "explanation": "Within đặt giới hạn tối đa tính từ lúc khoản hoàn được duyệt.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "30-toeic-01",
+  "lesson": 30,
+  "text": "The pass covers both bus travel [...] ferry crossings.",
+  "options": [
+   "or",
+   "nor",
+   "and",
+   "but"
+  ],
+  "answer": 2,
+  "explanation": "Both đi thành cặp với and.",
+  "translation": "Thẻ dùng được cho cả xe buýt và phà.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "30-toeic-02",
+  "lesson": 30,
+  "text": "You may collect the parcel either today [...] tomorrow.",
+  "options": [
+   "and",
+   "or",
+   "nor",
+   "so"
+  ],
+  "answer": 1,
+  "explanation": "Either đi với or để đưa ra hai lựa chọn.",
+  "translation": "Bạn có thể nhận bưu kiện hôm nay hoặc ngày mai.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "30-toeic-03",
+  "lesson": 30,
+  "text": "Neither the booking fee [...] the deposit is refundable.",
+  "options": [
+   "nor",
+   "or",
+   "and",
+   "so"
+  ],
+  "answer": 0,
+  "explanation": "Neither đi với nor.",
+  "translation": "Cả phí đặt chỗ lẫn tiền đặt cọc đều không được hoàn lại.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "30-toeic-04",
+  "lesson": 30,
+  "text": "Her duties include filing receipts and [...] supplier records.",
+  "options": [
+   "updating",
+   "update",
+   "updated",
+   "to update"
+  ],
+  "answer": 0,
+  "explanation": "Sau include, updating song song với filing.",
+  "translation": "Nhiệm vụ của cô ấy bao gồm lưu biên lai và cập nhật hồ sơ nhà cung cấp.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "30-toeic-05",
+  "lesson": 30,
+  "text": "The package includes not only installation [...] staff training.",
+  "options": [
+   "or else",
+   "nor yet",
+   "so that",
+   "but also"
+  ],
+  "answer": 3,
+  "explanation": "Vế sau của not only là but also.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "30-toeic-06",
+  "lesson": 30,
+  "text": "The clerk must print the form, sign it, and [...] a copy.",
+  "options": [
+   "retains",
+   "retained",
+   "retain",
+   "retaining"
+  ],
+  "answer": 2,
+  "explanation": "Ba động từ print, sign và retain cùng phụ thuộc vào must.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "31-toeic-01",
+  "lesson": 31,
+  "text": "By the time the audit began, the clerk [...] already filed the receipts.",
+  "options": [
+   "has",
+   "will have",
+   "is",
+   "had"
+  ],
+  "answer": 3,
+  "explanation": "Began là mốc quá khứ. Việc lưu biên lai xảy ra trước mốc đó.",
+  "translation": "Khi đợt kiểm toán bắt đầu, nhân viên đã lưu các biên lai rồi.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "31-toeic-02",
+  "lesson": 31,
+  "text": "By this time tomorrow, the crew will have [...] the new sign.",
+  "options": [
+   "install",
+   "installing",
+   "installed",
+   "installs"
+  ],
+  "answer": 2,
+  "explanation": "Will have đứng trước phân từ quá khứ installed.",
+  "translation": "Đến giờ này ngày mai, đội thi công sẽ lắp xong biển hiệu mới.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "31-toeic-03",
+  "lesson": 31,
+  "text": "When we arrived yesterday, the last train had already [...].",
+  "options": [
+   "leave",
+   "left",
+   "leaving",
+   "leaves"
+  ],
+  "answer": 1,
+  "explanation": "Sau had already cần phân từ quá khứ của leave.",
+  "translation": "Khi chúng tôi đến hôm qua, chuyến tàu cuối đã rời ga.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "31-toeic-04",
+  "lesson": 31,
+  "text": "By next May, the architect [...] have completed her five-year contract.",
+  "options": [
+   "had",
+   "will",
+   "was",
+   "has"
+  ],
+  "answer": 1,
+  "explanation": "By next May đặt mốc ở tương lai. Dùng will have completed.",
+  "translation": "Đến tháng Năm tới, kiến trúc sư sẽ hoàn thành hợp đồng năm năm.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "31-toeic-05",
+  "lesson": 31,
+  "text": "By the time the shop [...] tomorrow, we will have finished the repairs.",
+  "options": [
+   "opens",
+   "will open",
+   "opening",
+   "to open"
+  ],
+  "answer": 0,
+  "explanation": "Mệnh đề thời gian sau by the time dùng hiện tại đơn cho mốc tương lai.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "31-toeic-06",
+  "lesson": 31,
+  "text": "The seats were gone when we called. The agent [...] sold the last pair an hour earlier.",
+  "options": [
+   "has",
+   "will have",
+   "is",
+   "had"
+  ],
+  "answer": 3,
+  "explanation": "An hour earlier xác định việc bán xảy ra trước cuộc gọi trong quá khứ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "32-toeic-01",
+  "lesson": 32,
+  "text": "The board requests that each applicant [...] two references.",
+  "options": [
+   "provide",
+   "provides",
+   "providing",
+   "to provide"
+  ],
+  "answer": 0,
+  "explanation": "Sau requests that, dùng dạng nguyên mẫu provide.",
+  "translation": "Hội đồng yêu cầu mỗi ứng viên cung cấp hai người tham chiếu.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "32-toeic-02",
+  "lesson": 32,
+  "text": "It is essential that the exit [...] kept clear at all times.",
+  "options": [
+   "being",
+   "to be",
+   "has",
+   "be"
+  ],
+  "answer": 3,
+  "explanation": "Mệnh đề giả định bị động dùng be + phân từ.",
+  "translation": "Điều thiết yếu là lối ra luôn phải thông thoáng.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "32-toeic-03",
+  "lesson": 32,
+  "text": "If I had a larger van, I [...] carry all the boxes in one trip.",
+  "options": [
+   "can have",
+   "had",
+   "could",
+   "were"
+  ],
+  "answer": 2,
+  "explanation": "Had ở đây là quá khứ đơn diễn đạt giả thiết hiện tại. Could chỉ khả năng trong tình huống đó.",
+  "translation": "Nếu có xe tải lớn hơn, tôi có thể chở hết các thùng trong một chuyến.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "32-toeic-04",
+  "lesson": 32,
+  "text": "If the driver had seen the sign, she would have [...] the detour.",
+  "options": [
+   "take",
+   "took",
+   "taken",
+   "taking"
+  ],
+  "answer": 2,
+  "explanation": "Would have cần phân từ quá khứ taken.",
+  "translation": "Nếu đã nhìn thấy biển báo, tài xế hẳn đã đi đường vòng.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "32-toeic-05",
+  "lesson": 32,
+  "text": "Had we known about the strike, we [...] have booked a taxi.",
+  "options": [
+   "had",
+   "would",
+   "were",
+   "do"
+  ],
+  "answer": 1,
+  "explanation": "Had we known là dạng đảo của if we had known. Kết quả giả định dùng would have.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "32-toeic-06",
+  "lesson": 32,
+  "text": "The manager insisted that the receipt [...] attached to the claim.",
+  "options": [
+   "be",
+   "being",
+   "has",
+   "to be"
+  ],
+  "answer": 0,
+  "explanation": "Insisted that diễn đạt yêu cầu. Receipt nhận hành động nên dùng be attached.",
+  "source": "Bài luyện TOEIC tự biên soạn."
  }
 ]

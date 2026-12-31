@@ -1,1 +1,86 @@
-[]
+[
+ {
+  "id": "24-toeic-01",
+  "lesson": 24,
+  "text": "On Friday Mia said, “I am busy now.” Recalling that moment on Monday, she said she had been busy [...].",
+  "options": [
+   "then",
+   "tomorrow",
+   "in two days",
+   "next week"
+  ],
+  "answer": 0,
+  "explanation": "Khi kể lại sau đó, then chỉ đúng thời điểm Mia phát biểu.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "24-toeic-02",
+  "lesson": 24,
+  "text": "The client asked where [...] the signed contract.",
+  "options": [
+   "had we filed",
+   "did we file",
+   "have we file",
+   "we had filed"
+  ],
+  "answer": 3,
+  "explanation": "Câu hỏi gián tiếp dùng trật tự chủ ngữ rồi đến động từ.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "24-toeic-03",
+  "lesson": 24,
+  "text": "The supervisor told the crew [...] the main entrance.",
+  "options": [
+   "use",
+   "using",
+   "to use",
+   "used"
+  ],
+  "answer": 2,
+  "explanation": "Tell + người nghe + to V dùng để thuật lại chỉ dẫn.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "24-toeic-04",
+  "lesson": 24,
+  "text": "“Do you issue receipts?” The guest asked [...] we issued receipts.",
+  "options": [
+   "what",
+   "which",
+   "whether",
+   "whose"
+  ],
+  "answer": 2,
+  "explanation": "Câu hỏi có hoặc không chuyển thành whether hoặc if.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "24-toeic-05",
+  "lesson": 24,
+  "text": "The notice warned staff [...] share their access codes.",
+  "options": [
+   "to not have",
+   "not to",
+   "not for",
+   "do not"
+  ],
+  "answer": 1,
+  "explanation": "Warn + người + not to V thuật lại lời cảnh báo.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ },
+ {
+  "id": "24-toeic-06",
+  "lesson": 24,
+  "text": "“Where is the loading bay?” He asked where the loading bay [...].",
+  "options": [
+   "was",
+   "did",
+   "has",
+   "were"
+  ],
+  "answer": 0,
+  "explanation": "Trong câu hỏi gián tiếp, was đứng sau chủ ngữ số ít the loading bay.",
+  "source": "Bài luyện TOEIC tự biên soạn."
+ }
+]
