@@ -1,6 +1,7 @@
 <script>
     import { app } from './app.svelte.js'
     import { VERSION } from './lib/labels.js'
+    import { hideSplash } from './lib/splash.js'
     import Button from './components/Button.svelte'
     import Menu from './components/Menu.svelte'
     import Panel from './components/Panel.svelte'
@@ -20,6 +21,9 @@
     const View = $derived(VIEWS[app.screen])
 
     app.init()
+    $effect(() => {
+        if (app.locked || app.ready || app.loadError) hideSplash()
+    })
     $effect(() => {
         document.documentElement.classList.toggle('no-scroll', !!app.overlay)
     })

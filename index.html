@@ -11,8 +11,55 @@
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/assets/icon-192.png" />
+    <style>
+        #splash { position: fixed; inset: 0; z-index: 1000; display: grid; place-content: center; justify-items: center; gap: 4px; background: var(--page, Canvas); color: var(--ink, CanvasText); }
+        #splash svg { width: 168px; margin-bottom: 20px; overflow: visible; }
+        #splash b { font-size: var(--lg, 1.25rem); }
+        #splash small { font-size: var(--sm, 0.875rem); }
+        #splash i { position: relative; width: 192px; height: 4px; margin-top: 16px; border-radius: 2px; background: var(--line, #e2e8f0); overflow: hidden; }
+        #splash i::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 35%; border-radius: 2px; background: var(--fill, #2563eb); animation: splash-bar 1.2s ease-in-out infinite; }
+        .splash-flag { transform-box: fill-box; transform-origin: center; animation: splash-flag 2.8s infinite both; }
+        .splash-ring { transform-origin: center; animation: splash-ring 2.8s ease-out infinite both; }
+        .splash-ring + .splash-ring { animation-delay: 0.25s; }
+        @keyframes splash-flag {
+            0% { clip-path: inset(18% round 14%) fill-box; transform: scale(0.6); }
+            10% { clip-path: inset(18% round 14%) fill-box; transform: scale(1.06); }
+            16% { clip-path: inset(18% round 14%) fill-box; transform: none; }
+            28%, 84% { clip-path: inset(0 round 50%) fill-box; transform: none; }
+            32% { transform: scale(1.05); }
+            36% { transform: none; }
+            94%, 100% { clip-path: inset(18% round 14%) fill-box; transform: scale(0.6); }
+        }
+        @keyframes splash-ring {
+            0%, 26% { opacity: 0; transform: scale(0.92); }
+            34% { opacity: 1; }
+            62%, 100% { opacity: 0; transform: scale(1.35); }
+        }
+        @keyframes splash-bar { from { left: -35%; } to { left: 100%; } }
+        @media (prefers-reduced-motion: reduce) {
+            .splash-flag, #splash i::before { animation: none; }
+            .splash-flag { clip-path: circle(50%) fill-box; }
+            .splash-ring { display: none; }
+        }
+    </style>
 </head>
 <body>
+    <div id="splash" role="status">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+            <circle class="splash-ring" cx="60" cy="60" r="60" fill="none" stroke="#c8102e" stroke-width="3" stroke-dasharray="40 7" />
+            <circle class="splash-ring" cx="60" cy="60" r="60" fill="none" stroke="#2f4a9e" stroke-width="3" stroke-dasharray="24 7" />
+            <g class="splash-flag">
+                <path fill="#1f3a8a" d="M0 0h120v120H0z" />
+                <path stroke="#fff" stroke-width="22" d="M0 0l120 120M120 0L0 120" />
+                <path stroke="#c8102e" stroke-width="8" d="M0 0l120 120M120 0L0 120" />
+                <path stroke="#fff" stroke-width="36" d="M60 0v120M0 60h120" />
+                <path stroke="#c8102e" stroke-width="22" d="M60 0v120M0 60h120" />
+            </g>
+        </svg>
+        <b>Rep English</b>
+        <small>Đang mở bài học…</small>
+        <i></i>
+    </div>
     <script type="module" src="/src/main.js"></script>
 </body>
 </html>
