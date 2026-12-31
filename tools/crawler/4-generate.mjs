@@ -23,7 +23,7 @@ function fixIng() {
 function fixPp() {
     return { get: 'gotten', have: 'had', do: 'done', go: 'gone', be: 'been', come: 'come', run: 'run', begin: 'begun', dream: 'dreamed' }
 }
-export const verbForms = FORMS
+const verbForms = FORMS
 const byForm = (k) => Object.fromEntries(Object.values(FORMS).map((d) => [d[k], d]))
 const [S, PAST, ING, PP] = ['s', 'past', 'ing', 'pp'].map(byForm)
 
@@ -102,5 +102,5 @@ if (isMain(import.meta.url)) {
     const items = readFileSync(resolve('raw/vie.txt'), 'utf8').split('\n').filter(Boolean)
         .flatMap((d) => generateQuestions(...d.split('\t')))
     write('work/questions-raw.json', items)
-    console.log(`${items.length} câu thô`, Object.groupBy ? Object.fromEntries(Object.entries(Object.groupBy(items, (c) => c.lesson)).map(([k, v]) => [k, v.length])) : '')
+    console.log(`${items.length} raw questions`, Object.groupBy ? Object.fromEntries(Object.entries(Object.groupBy(items, (c) => c.lesson)).map(([k, v]) => [k, v.length])) : '')
 }

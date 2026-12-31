@@ -4,13 +4,12 @@ import { fullTests } from './full-tests.mjs'
 import { beReadyReading } from './beready.mjs'
 import { extraPapers } from './papers.mjs'
 import { extractText, getDocumentProxy } from 'unpdf'
-import { resolve } from './shared.mjs'
+import { resolve, wait } from './shared.mjs'
 
 const ETS_PDF = 'https://www.ets.org/content/dam/ets-org/pdfs/toeic/toeic-listening-reading-sample-test.pdf'
 const PRACTICE = 'https://www.learnenglishfeelgood.com/exam-prep/'
 const FIRST_NUMBER = { 3: 32, 4: 71, 5: 101, 6: 131, 7: 147 }
 const UA = 'englishgym/1.0 (personal study)'
-const wait = (ms) => new Promise((r) => setTimeout(r, ms))
 
 export async function download(url, name) {
     const file = resolve('raw/exam-' + name)

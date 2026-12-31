@@ -6,5 +6,6 @@ export const write = (name, data) => {
     mkdirSync(new URL('.', resolve(name)), { recursive: true })
     writeFileSync(resolve(name), typeof data === 'string' ? data : JSON.stringify(data, null, 1) + '\n')
 }
+export const wait = (ms) => new Promise((r) => setTimeout(r, ms))
 export const pad = (n) => String(n).padStart(2, '0')
 export const isMain = (url) => url === pathToFileURL(process.argv[1] ?? '').href

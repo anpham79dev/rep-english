@@ -1,11 +1,11 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { inflateRawSync } from 'node:zlib'
+import { wait } from './shared.mjs'
 
 const sources = JSON.parse(readFileSync(new URL('sources.json', import.meta.url)))
 const raw = new URL('raw/', import.meta.url)
 mkdirSync(raw, { recursive: true })
 
-const wait = (ms) => new Promise((r) => setTimeout(r, ms))
 const UA = `englishgym/1.0 (personal study, one-time fetch${process.env.CONTACT ? '; ' + process.env.CONTACT : ''})`
 let requestCount = 0
 
@@ -18,12 +18,12 @@ async function download(url, name) {
         if (r.ok) {
             const data = Buffer.from(await r.arrayBuffer())
             writeFileSync(file, data)
-            console.log('Đã tải', name)
+            console.log('Downloaded', name)
             return data
         }
         const canRetry = r.status === 429 || r.status >= 500
         if (!canRetry || attempt === 3) {
-            console.warn(`BỎ QUA ${url}: lỗi ${r.status}`)
+            console.warn(`SKIPPED ${url}: error ${r.status}`)
             return null
         }
         await wait(5000 * 2 ** attempt)
@@ -43,7 +43,7 @@ function unzip(zip, suffix) {
         }
         p += 46 + nameLength + extraLength + commentLength
     }
-    throw new Error('Không thấy ' + suffix + ' trong file zip')
+    throw new Error(suffix + ' not found in the zip file')
 }
 
 const zip = await download(sources.sentencePairs, 'vie-eng.zip')
@@ -55,6 +55,6 @@ for (const id of sources.topicPages) {
     for (const m of String(html ?? '').matchAll(/href="(\/a\/[^"?#]*\/(\d+)\.html)"/g)) links.add(m[1])
 }
 const byId = new Map([...links].map((l) => [l.match(/(\d+)\.html$/)[1], l]))
-console.log(`Có ${byId.size} bài`)
+console.log(`${byId.size} lessons`)
 for (const [id, l] of byId) await download(sources.baseUrl + l, `${id}.html`)
-console.log(`Xong. Gửi ${requestCount} request.`)
+console.log(`Done. ${requestCount} requests sent.`)

@@ -15,7 +15,7 @@ if (isMain(import.meta.url)) {
     write('../../public/content/questions/index.json', counts)
     write('../../public/content/credits.txt', `Bài giảng: VOA Learning English (learningenglish.voanews.com), phạm vi công cộng.
 Câu bài tập: Tatoeba (tatoeba.org), CC BY 2.0 France, qua ManyThings (www.manythings.org/anki). Tác giả từng câu nằm ở trường "source".
-Bộ ngữ pháp TOEIC trong công việc và các câu ghi nguồn tự biên soạn do EnglishGym biên soạn.
+Bộ ngữ pháp TOEIC trong công việc và các câu ghi nguồn tự biên soạn do Rep English biên soạn.
 `)
-    console.log(`Đã xuất ${questions.length} câu`)
+    console.log(`Exported ${questions.length} questions`)
 }

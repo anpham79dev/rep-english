@@ -49,16 +49,16 @@ if (isMain(import.meta.url)) {
             const { batch, prompt } = makeBatch(picked.slice(i, i + 28), [0, 1].map((k) => spare[(n * 2 + k) % spare.length]).filter(Boolean))
             write(`work/review/${name}.json`, batch)
             write(`work/review/${name}.prompt.txt`, prompt)
-            console.log(`${name}: ${batch.length} câu`)
+            console.log(`${name}: ${batch.length} questions`)
         }
-        if (!picked.length) console.log('Không còn câu mới để duyệt.')
+        if (!picked.length) console.log('No new questions to review.')
     } else if (existsSync(resolve('work/review/'))) {
         const approved = Object.fromEntries(read('approved.json', []).map((c) => [c.id, c]))
         for (const f of readdirSync(resolve('work/review/')).filter((f) => f.endsWith('.answer.txt'))) {
             const name = f.replace('.answer.txt', '')
             const batch = read(`work/review/${name}.json`)
             const kept = gradeBatch(batch, readFileSync(resolve('work/review/' + f), 'utf8'))
-            console.log(name, kept ? `giữ ${kept.length}/${batch.length - 2}` : 'KHÔNG bắt được câu bẫy, duyệt lại ở đoạn chat mới')
+            console.log(name, kept ? `kept ${kept.length}/${batch.length - 2}` : 'missed the trap questions, review again in a new chat')
             kept?.forEach((c) => (approved[c.id] = c))
         }
         write('approved.json', Object.values(approved).sort((a, b) => (a.id < b.id ? -1 : 1)))

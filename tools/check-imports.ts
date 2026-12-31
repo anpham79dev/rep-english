@@ -22,22 +22,22 @@ export function check(root: string): string[] {
         const [layer, room] = from.split('/')
         const code = readFileSync(join(root, from), 'utf8')
         if (code.includes('{@html'))
-            bad.push(`${from} chèn thẳng HTML, chữ do AI viết có thể chạy mã`)
+            bad.push(`${from} inserts raw HTML, AI text could run code`)
         if (/^import (?!type\b)[^\n]*contracts\/item/m.test(code))
-            bad.push(`${from} phải dùng import type với contracts/item, không thì Zod lọt vào web`)
+            bad.push(`${from} must use import type for contracts/item, or Zod ends up in the web build`)
         if (!(layer! in MAY)) continue
         for (const [, path] of code.matchAll(/(?:from|import\(?)\s*'(\.[^']+)'/g)) {
             const to = posix.join(posix.dirname(from), path!)
             const [toLayer, toRoom] = to.split('/')
             const sameRoom = toLayer === layer && (layer !== 'features' || toRoom === room)
             if (toLayer! in MAY && !sameRoom && !MAY[layer!]!.includes(toLayer!))
-                bad.push(`${from} không được gọi ${to}`)
+                bad.push(`${from} may not import ${to}`)
         }
     }
     return bad
 }
 if (import.meta.main) {
     const bad = check(process.argv[2] ?? 'src')
-    console.log(bad.join('\n') || 'Đúng luật')
+    console.log(bad.join('\n') || 'Layers OK')
     process.exitCode = bad.length ? 1 : 0
 }

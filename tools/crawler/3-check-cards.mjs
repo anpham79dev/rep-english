@@ -3,9 +3,9 @@ import { isMain, pad, read } from './shared.mjs'
 const normalize = (s) => s.replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ')
 export function checkCard(card, sourceText) {
     const source = normalize(sourceText)
-    const problems = ['formula', 'usage', 'pitfall', 'focus'].filter((k) => !card[k]).map((k) => 'thiếu ' + k)
-    if (card.examples?.length !== 4) problems.push('cần đúng 4 câu ví dụ')
-    for (const [, en] of card.examples ?? []) if (!source.includes(normalize(en))) problems.push('không có trong bài gốc: ' + en)
+    const problems = ['formula', 'usage', 'pitfall', 'focus'].filter((k) => !card[k]).map((k) => 'missing ' + k)
+    if (card.examples?.length !== 4) problems.push('needs exactly 4 examples')
+    for (const [, en] of card.examples ?? []) if (!source.includes(normalize(en))) problems.push('not in the source lesson: ' + en)
     return problems
 }
 const sourceText = (id) =>
@@ -31,8 +31,8 @@ ${sourceText(id)}`)
     else
         for (let n = 16; n <= 24; n++) {
             const card = read(`../../public/content/lessons/${pad(n)}.json`)
-            if (!card) console.log(n, 'chưa có thẻ')
-            else if (card.selfWritten) console.log(n, 'tự viết, không có bài gốc để đối chiếu')
+            if (!card) console.log(n, 'no card yet')
+            else if (card.selfWritten) console.log(n, 'self written, no source to compare')
             else console.log(n, checkCard(card, sourceText(n)).join('; ') || 'ok')
         }
 }

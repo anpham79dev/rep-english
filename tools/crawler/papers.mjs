@@ -3,7 +3,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { resolve } from './shared.mjs'
 import { setTimeout as delay } from 'node:timers/promises'
 
-export const editions = [
+const editions = [
     'very-easy-toeic-2-lr-practice-test',
     ...Array.from({ length: 10 }, (_, i) => 'new-economy-toeic-lr-test-' + (i + 1)),
     ...[[2026, 10], [2025, 1], [2024, 10], [2023, 10], [2022, 10], [2021, 5],

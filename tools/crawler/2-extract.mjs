@@ -32,10 +32,10 @@ if (isMain(import.meta.url)) {
     let failed = 0
     for (const n of ids) {
         const b = extractLesson(readFileSync(resolve(`raw/${n}.html`), 'utf8'))
-        const problem = b.blocked ? 'ghi công hãng tin khác, bỏ' : b.wordCount <= 300 ? `chỉ có ${b.wordCount} từ` : ''
+        const problem = b.blocked ? 'credits another news agency, skipped' : b.wordCount <= 300 ? `only ${b.wordCount} words` : ''
         if (problem) failed++
-        console.log(problem ? 'CẢNH BÁO' : 'ok', n, b.wordCount, b.title, problem)
+        console.log(problem ? 'WARNING' : 'ok', n, b.wordCount, b.title, problem)
         if (!b.blocked) write(`work/lessons/${n}.json`, b)
     }
-    console.log(`${ids.size - failed}/${ids.size} bài đạt`)
+    console.log(`${ids.size - failed}/${ids.size} lessons passed`)
 }
