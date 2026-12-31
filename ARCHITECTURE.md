@@ -1,217 +1,248 @@
-# Kiến trúc EnglishGym
+# EnglishGym architecture
 
-Tài liệu này nói code được chia thế nào, dữ liệu nằm ở đâu và đi qua những bước nào. Cách chạy và danh sách file nằm ở [README.md](README.md). Cách học và lịch học nằm ở [docs/plan-eng.md](docs/plan-eng.md).
+How the code is split, where data lives and which steps it goes through. For running the app and the file list see [README.md](README.md). Vietnamese words in `code` or in quotes are UI text or data values.
 
-## 1. Tổng quan
+## 1. Overview
 
 ```text
-┌──────────────────────── Trình duyệt ─────────────────────────┐
+┌──────────────────────────── Browser ─────────────────────────┐
 │  App.svelte                                                  │
-│   ├─ screens/   màn hình        ┐ đọc trạng thái, gọi hàm    │
-│   └─ overlays/  lớp phủ         ┘        │                   │
+│   ├─ screens/   screens         ┐ read state, call methods   │
+│   └─ overlays/  overlays        ┘        │                   │
 │                                          ▼                   │
-│                          app.svelte.js (một đối tượng app)   │
+│                          app.svelte.js (one app object)      │
 │                           │         │              │         │
 │                      core.js     store.js     recorder.js    │
-│                    luật, chấm   IndexedDB     voice.js       │
+│                   rules, grading IndexedDB    voice.js       │
 └──────┬──────────────────────────────────────────────┬────────┘
-       │ đọc file tĩnh                                │ người dùng tự chép, dán
+       │ reads static files                           │ user copies and pastes
        ▼                                              ▼
-  public/content/ (Vercel)                       Gemini web hoặc app
+  public/content/ (Vercel)                       Gemini web or app
 
-Chỉ khi chạy npm run dev:
-  nút Cào ──► /api/crawl, /api/exams, /api/tasks ──► tools/crawler/
+Signed in only:
+  cloud.js ──► /api/sync (Vercel function) ──► private Blob store
+
+Only under npm run dev:
+  crawl buttons ──► /api/crawl, /api/exams, /api/tasks ──► tools/crawler/
 ```
 
-- **Không có server.** Bản build chỉ là file tĩnh. Mọi dữ liệu học nằm trong IndexedDB của trình duyệt.
-- **Web không gọi AI.** Web soạn lời nhắn, người dùng gửi Gemini rồi dán câu trả lời về.
-- **Một người dùng.** Không có đăng nhập, đồng bộ hay phân quyền.
+- **No server of its own.** The build is static files only. Study data lives in the browser's IndexedDB, optionally synced through one Vercel function and Blob store.
+- **The app never calls an AI.** It writes the prompt, the user sends it to Gemini and pastes the answer back.
+- **One user.** One account, set by environment variables, for that user's devices. Until signed in, `app.locked` shows only `Login.svelte` (not in the personal build). The lock is in the browser; the server protects the synced data.
 
-## 2. Các lớp
+## 2. Layers
 
-| Lớp | Được làm | Không được làm |
+| Layer | May | May not |
 | --- | --- | --- |
-| `src/screens/`, `src/overlays/`, `src/components/` | Đọc `app`, gọi hàm của `app`, giữ trạng thái nhỏ của riêng mình như bộ lọc | Ghi IndexedDB, tự đặt luật tính điểm |
-| `src/app.svelte.js` | Giữ mọi trạng thái và hành động, nối các lớp dưới với nhau | Chứa phép tính có thể đặt ở `core.js` |
-| `src/lib/core.js` | Tính toán thuần: lịch, chấm điểm, thống kê, soạn và tách lời nhắn Gemini, ghép bản sao | Đụng DOM, mạng hay IndexedDB |
-| `src/lib/store.js` | Đọc, ghi IndexedDB, xuất và mở bản sao, chia sẻ file | Biết gì về màn hình |
-| `src/lib/recorder.js`, `voice.js`, `marks.js` | Ghi âm và ghép WAV. Đọc và nghe tiếng Anh. Tô chữ | Lưu dữ liệu |
+| `src/screens/`, `src/overlays/`, `src/components/` | Read `app`, call its methods, keep small local state such as filters | Write IndexedDB, invent scoring rules |
+| `src/app.svelte.js`, `src/state/` | Hold all state and actions, connect the layers below | Contain calculations that can live in `core.js` |
+| `src/lib/core.js` | Pure computation: schedule, grading, stats, writing and parsing Gemini prompts, merging backups | Touch the DOM, network or IndexedDB |
+| `src/lib/store.js` | Read and write IndexedDB, export and open backups, share files | Know anything about screens |
+| `src/lib/cloud.js` | Sign in, move data to and from the server | Know anything about screens |
+| `api/` | Check the account, keep and return synced files | Import from `src/` |
+| `src/lib/recorder.js`, `voice.js`, `marks.js` | Record and join WAV. Speak and listen to English. Highlight text | Store data |
 
-`core.js` là file duy nhất có unit test, nên luật mới đặt ở đó.
+`core.js` is where the running app's unit-tested rules are, so new rules go there.
 
-## 3. Màn hình và lớp phủ
+`app` is one object built from `Base` in `app.svelte.js` plus the mixins in `src/state/`: `withExams`, `withTasks`, `withGrammar`, `withSync`, `withErrorLog`, `withPractice`.
 
-`app.screen` là màn đang mở: `home`, `exams`, `topics`, `grammar`, `stats`, `sentences`. Máy tính có thanh bên đủ 6 màn, gập lại được. Điện thoại hiện 5 tab ở đáy, `sentences` mở từ màn Nói 15 đề. `Topbar` có nút nền sáng tối và cỡ chữ. Mỗi màn mở đầu bằng `PageHead`.
+## 3. Screens and overlays
 
-`app.overlay` là lớp phủ đang mở, chỉ có một lớp mỗi lúc. `Overlay.svelte` chọn component theo tên này.
+`app.screen` is the open screen: `home`, `exams`, `topics`, `grammar`, `stats`, `sentences`. Desktop has a foldable sidebar with all 6. Phones show 5 bottom tabs; `sentences` opens from the 15-topics screen. `Topbar` has the fold, light or dark, profile and text size buttons. Every screen starts with `PageHead`.
 
-| Nhóm | Lớp phủ |
+`app.overlay` is the open overlay, only one at a time. `Overlay.svelte` picks the component by this name.
+
+| Group | Overlays |
 | --- | --- |
-| Buổi nói 15 đề | `step`, `speak`, `send`, `review`, `finished` |
-| Đề đọc | `examSetup`, `exam`, `testForm` |
-| Nói và viết TOEIC | `speaking`, `writing`, `taskResult` |
-| Khác | `calendar`, `topic`, `handsFree`, `guide` |
+| Speaking session | `step`, `speak`, `send`, `review`, `finished` |
+| Reading tests | `examSetup`, `exam`, `testForm` |
+| TOEIC speaking and writing | `speaking`, `writing`, `taskResult` |
+| Other | `calendar`, `topic`, `handsFree`, `profile`, `guide` |
 
-`app.close()` là lối ra chung: dừng tiếng, lưu bài thi đang làm, bỏ lượt thi nói dở. Lớp phủ mới có việc phải dọn thì thêm vào đây.
+`app.close()` is the common way out: it stops audio, saves the test in progress and drops an unfinished speaking exam. A new overlay that needs cleanup adds it there.
 
-## 4. Dữ liệu
+## 4. Data
 
 ### 4.1. IndexedDB `englishgym`
 
-| Kho | Mỗi mục là | Trường chính |
+| Store | One record is | Main fields |
 | --- | --- | --- |
-| `topics` | Nội dung của một đề nói | `name`, `en`, `passage`, `questions`, `words`, `stuckSentences`, `listenAnswers` |
-| `takes` | Một lần nói | `topicId`, `kind` (1, 2, 3 hoặc `recheck`), `date`, `seconds`, `stuckCount`, `transcript`, `mistakes`, `sentences` |
-| `sentences` | Một câu để ôn | `kind` (`stuck`, `grammar`, `word`, `phrase`), `topicId`, `vi`, `en`, `level`, `dueDate`, `hidden` |
-| `questions` | Lịch sử làm một câu ngữ pháp | `lesson`, `attempts`, `correctCount`, `lastCorrect`, `history` theo ngày |
-| `tests` | Một đề | `name`, `key`, `items`, `script`, `answers`, `done`, `spent`, `past`, `flags`, `marks` |
-| `tasks` | Một lần nói, viết, hoặc một bộ đề cào về. Mục `dictation` là của bản cũ, vẫn tính vào ngày học | `kind` (`speaking`, `writing`, `dictation`, `set`), `setId`, `numbers`, `texts`, `review`, `date` |
-| `audio` | File, không vào bản sao | Xem bảng dưới |
+| `topics` | The content of one speaking topic | `name`, `en`, `passage`, `questions`, `words`, `stuckSentences`, `listenAnswers` |
+| `takes` | One talk | `topicId`, `kind` (1, 2, 3 or `recheck`), `date`, `seconds`, `stuckCount`, `transcript`, `mistakes`, `sentences` |
+| `sentences` | One sentence to review | `kind` (`stuck`, `grammar`, `word`, `phrase`), `topicId`, `vi`, `en`, `level`, `dueDate`, `hidden` |
+| `questions` | Answer history of one grammar question | `lesson`, `attempts`, `correctCount`, `lastCorrect`, `history` by day |
+| `tests` | One test | `name`, `key`, `items`, `script`, `answers`, `done`, `spent`, `past`, `flags`, `marks` |
+| `tasks` | One speaking or writing attempt, or one crawled question set. `dictation` records come from an older version and still count as study days | `kind` (`speaking`, `writing`, `dictation`, `set`), `setId`, `numbers`, `texts`, `review`, `date` |
+| `drills` | One answered drill | `point`, `via`, `ok`, `date` |
+| `listens` | One listening session outside the app | `date`, `minutes` |
+| `plays` | One played task type, test or Gemini round | `type`, `date`, `createdAt`, `mistakes`, `title`, `correct`, `total` |
+| `audio` | Files, not part of backups | See below |
 
-Câu gặp trong đề có `topicId` bằng 0 vì không thuộc đề nói nào.
+Sentences met in tests have `topicId` 0 because they belong to no speaking topic.
 
-| Khoá trong `audio` | Nội dung |
+| Key in `audio` | Content |
 | --- | --- |
-| `<takeId>` | Bản ghi một lần nói, mỗi đề giữ bản đầu và bản cuối |
-| `draft` | Bản nháp, lưu lại 5 giây một lần khi đang ghi |
-| `<testId>:pdf` | PDF của đề. `<testId>:audio` là file nghe của bản cũ, không dùng nữa |
-| `task-<taskId>:<số câu>` | Bản ghi từng câu thi nói |
+| `<takeId>` | Recording of one talk; each topic keeps the first and the last |
+| `draft` | Draft saved every 5 seconds while recording |
+| `<testId>:pdf` | PDF of a test. `<testId>:audio` is the listening file of an older version, no longer used |
+| `task-<taskId>:<number>` | Recording of each speaking exam question |
 
 ### 4.2. localStorage
 
-Khoá có tiền tố `eg:`. Đây là thứ mất cũng không sao và không vào bản sao: `stepsDone` (bước đã xong trong ngày), `choice` (buổi tự chọn), `quizDraft`, `draft:<setId>` (bài đang viết dở), `guideSeen`, `lastBackup`, `look` (nền sáng tối, cỡ chữ, thanh bên gập).
+Keys are prefixed `eg:`. Losing them is harmless and they are not in backups: `stepsDone` (steps finished today), `choice` (session chosen by hand), `quizDraft`, `draft:<setId>` (writing in progress), `guideSeen`, `lastBackup`, `look` (theme, text size, folded sidebar), `account` (email, token, last sync), `resetSeen`, `examCatalog` and `examCatalogETag` (which personal test catalog is already loaded).
 
-### 4.3. Quy tắc
+### 4.3. Rules
 
-- **Ghi qua `app.save({ tests: [...] })`.** Hàm này ghi mọi kho trong một transaction, rồi thay cả mảng trong `app`. Các mảng là `$state.raw`, sửa thẳng một mục thì màn hình không đổi.
-- **Không lưu thứ tính ra được.** Trạng thái đề, ngày đạt, streak, điểm và thống kê đều tính lại từ `takes`, `tests`, `tasks`, `questions`.
-- **Không xoá.** Bỏ một mục thì đặt `discarded`, để bản sao cũ không làm nó hiện lại. File trong `audio` thì xoá thật.
-- **`updatedAt` là lần sửa cuối.** Mở bản sao thì so từng mục, mục mới hơn thắng.
-- **Thêm kho mới:** thêm tên vào `STORES` trong `core.js`, `store.js` tự tạo. Thêm giá trị mặc định trong `mergeBackup` để bản sao cũ vẫn mở được.
+- **Write through `app.save({ tests: [...] })`.** It writes every store in one transaction, then replaces the whole array in `app`. The arrays are `$state.raw`, so mutating an item does not update the screen.
+- **Do not store what can be derived.** Topic status, pass date, streak, scores and stats are recomputed from `takes`, `tests`, `tasks`, `questions`.
+- **Do not delete.** Removing a record sets `discarded`, so an old backup cannot revive it. Files in `audio` are really deleted. The only exception is deleting all data from the profile.
+- **`updatedAt` is the last change.** Opening a backup compares record by record and the newer one wins.
+- **Adding a store:** add its name to `STORES` in `core.js` and `store.js` creates it. Give it a default in `mergeBackup` so old backups still open.
 
-### 4.4. Nội dung có sẵn
+### 4.4. Bundled content
 
-`public/content/` chỉ đọc và đi kèm bản build: `schedule.json` (lịch), `samples.json` (bài mẫu 15 đề), `lessons/`, `questions/`, `tasks.json` (bộ nói và viết), `credits.txt` (nguồn). Khi Gemini chưa viết bài cho một đề thì `topicOf()` dùng bài mẫu.
+`public/content/` is read-only and ships with the build: `schedule.json`, `samples.json` (sample passages of the 15 topics), `lessons/`, `questions/`, `tasks.json` (speaking and writing sets), `credits.txt` (sources). When Gemini has not written a passage for a topic yet, `topicOf()` uses the sample.
 
-## 5. Luồng chính
+### 4.5. Sync
 
-### 5.1. Màn Hôm nay
+The browser (`src/lib/cloud.js`) talks to one Vercel function, `/api/sync` (`api/sync.js`, logic in `api/_sync.js`). `POST ?op=login` checks email and password against `api/_account.js`, which keeps only a hash, and returns the key derived from the password as the token; changing the password signs every device out. Files are kept in a private Vercel Blob store (`api/_blob.js`), split into 3 MB parts to stay under the request size limit; a file counts only after `?op=commit`.
 
-`app.skills` dựng ba thẻ, mỗi thẻ một việc:
+1. **Records:** one file `store-<name>.json` per store, its description holding `stampOf()` of the content. A store whose stamp differs is downloaded and merged with the same rule as opening a backup, then uploaded if the merged result differs from the server.
+2. **Files:** `file-<key>` for each key of `syncFiles()`: the first and last recording of every topic, speaking exam recordings, test PDFs. Missing ones are uploaded or downloaded; files no record needs are deleted from the server. `test.pdfSize` decides which side holds a replaced PDF.
+3. **Clearing all data:** the server is emptied and a `reset` file holds the time. A device that has not applied it yet (`resetSeen`) deletes what was saved before that time.
 
-| Thẻ | Lấy từ |
+Automatic sync runs on open and when the app is hidden, never with an overlay open. There is no rate limit beyond a delay on a wrong password, and the hash is in git, so use a long password and keep the repository private.
+
+## 5. Main flows
+
+### 5.1. Today screen
+
+`app.skills` builds three cards, one task each:
+
+| Card | Comes from |
 | --- | --- |
-| Đọc | `nextBlock()`: phần đọc chưa làm kế tiếp |
-| Nói | `todayPlan()`: buổi chưa học kế tiếp trong lịch 15 đề |
-| Viết | `nextTask()`: dạng câu viết chưa làm kế tiếp |
+| Đọc (read) | `nextBlock()`: the next unfinished reading block |
+| Nói (speak) | `todayPlan()`: the next unstudied session in the 15-topic schedule |
+| Viết (write) | `nextTask()`: the next unfinished writing task type |
 
-Việc luôn là "phần chưa làm kế tiếp", không gắn với ngày, nên lỡ một hôm không bị dồn. `studyDays()` cho biết ngày nào học kĩ năng gì. Tuần đủ 4 ngày học thì chuỗi dài thêm một.
+The task is always "the next unfinished one", not tied to a date, so a missed day does not pile up. `studyDays()` tells which skills were studied on which day. A week with 4 study days extends the streak by one.
 
-### 5.2. Buổi nói 15 đề
+### 5.2. Speaking session
 
 ```text
-startSession ─► bước chưa xong ─► finishStep ─► bước kế ─► ... ─► finished
+startSession ─► unfinished step ─► finishStep ─► next step ─► ... ─► finished
                     │
         speak ─► send (Gemini) ─► parseFeedback ─► takes, topics, sentences
 ```
 
-Mỗi đề học ba ngày, các bước của từng ngày nằm ở `STEP_KEYS`. Bước đọc bài mẫu gồm cả hai câu hỏi hiểu bài (`ReadingQuestion`), điểm vẫn lưu ở `listenAnswers` và `listenScore` như bản cũ. `parseFeedback` thiếu phần nào thì báo và không lưu gì.
+Each topic takes three days; the steps of each day are in `STEP_KEYS`. The reading step includes two comprehension questions (`ReadingQuestion`); the score is still stored in `listenAnswers` and `listenScore` as in the older version. If `parseFeedback` finds a section missing it reports it and saves nothing.
 
-### 5.3. Làm đề đọc
+### 5.3. Reading tests
 
 ```text
 openExamSetup ─► startExam ─► mergeBlocks ─► openExam ─► submitExam ─► gradeBlock
- chọn phần,       làm lại thì    gộp nhiều      phòng thi     doneTimes chia
- giờ, chế độ      cất kết quả    phần làm một                 giờ về từng phần
-                  cũ vào past
+ pick blocks,     on redo,     join blocks    exam room    doneTimes splits
+ time, mode       move old     into one                    time back per block
+                  result to past
 ```
 
-- Đề 200 câu chia thành 8 phần (`BLOCKS`). Đề có `format: 'toeic-lr'` và đề mô phỏng `gym-mock-*` thì chia theo 7 Part (`MOCK_PARTS`), cộng lại đúng 120 phút. `blocksOf()` chỉ đưa ra phần đọc. Đề giấy, tức đề không có `items` và `script`, thì có thêm phần nghe để gõ đáp án. Kết quả nghe đã làm ở bản cũ vẫn tính vào thống kê và ngày học. Phòng thi luôn chạy trên một khối, kể cả khi làm nhiều phần hay cả đề. Kết quả vẫn lưu theo từng phần trong `done`.
-- **Luyện tập:** lưu được từ, thoát ra thì lần sau làm tiếp.
-- **Thi thử:** cả đề, hết giờ tự nộp.
-- **Làm lại câu sai** (`retry`) chỉ để luyện, không ghi vào kết quả.
-- **Tô và ghi chú:** `marks` giữ vị trí chữ trong phần tử có `data-mark`. `marks.js` vẽ bằng CSS Highlight, không chèn thẻ mới vào nội dung Svelte đang giữ. Trình duyệt không hỗ trợ thì chữ không có màu, ghi chú vẫn lưu.
-- Đề nạp vào đi qua `textOnly()` để bỏ ảnh. Lời giải ở `explanation`.
-- `level` (Cơ bản, Trung bình, Nâng cao) ước tính từ số từ của bài đọc và lời thoại, dùng để lọc danh sách.
+- A 200-question test has 8 blocks (`BLOCKS`). Tests with `format: 'toeic-lr'` and the `gym-mock-*` mocks use the 7 Parts (`MOCK_PARTS`), 120 minutes in total. `blocksOf()` returns reading blocks only; paper tests, meaning tests without `items` and `script`, also get listening blocks for typing answers. Listening results from the older version still count in stats and study days. The exam room always runs on one block, even for several blocks or a whole test. Results are still stored per block in `done`.
+- **Practice mode:** you can save words, and leaving lets you continue later.
+- **Mock mode:** the whole test, submitted automatically when time is up.
+- **Redoing wrong questions** (`retry`) is practice only and is not written to the results.
+- **Highlights and notes:** `marks` holds character positions inside an element with `data-mark`. `marks.js` paints them with CSS Highlight without inserting elements into content Svelte owns. On browsers without support there is no colour, but notes are still saved.
+- Loaded tests go through `textOnly()` to drop pictures. Explanations are in `explanation`.
+- `level` (`Cơ bản`, `Trung bình`, `Nâng cao`: basic, intermediate, advanced) is estimated from the word count of passages and scripts, and filters the list.
 
-### 5.4. Nói và viết TOEIC
+### 5.4. TOEIC speaking and writing
 
-Mọi bộ đề, tự soạn hay cào về, dùng chung một dạng:
+Every set, self-written or crawled, has one shape:
 
 ```text
 { id, kind: 'speaking' | 'writing', name,
-  items: { <số câu>: { text, intro, info, words, task, scene } } }
+  items: { <number>: { text, intro, info, words, task, scene } } }
 ```
 
-Câu có `scene` là câu tả ảnh của bản cũ, `scene` tả hình bằng chữ. `taskGroups()` bỏ qua các câu này và câu bị thiếu. Chúng còn trong dữ liệu để mở lại được bài đã làm.
+Items with `scene` are picture questions from the older version, with the picture described in words. `taskGroups()` skips them and missing items. They stay in the data so past work can be opened.
 
-- **Nói:** `startSpeaking()` đi qua từng câu theo các chặng `read`, `listen`, `prepare`, `talk`. Thời gian lấy từ `speakingTimes()`. Mỗi câu lưu một bản ghi, cuối cùng `mergeToWav()` ghép thành một file WAV để chỉ phải gửi một lần. Thoát giữa chừng thì xoá các bản ghi của lượt đó.
-- **Viết:** chữ đang gõ lưu ngay vào `localStorage`, nộp mới vào `tasks`.
-- **Chấm:** `promptReview()` soạn lời nhắn, `parseReview()` tách câu trả lời thành điểm, câu sửa, bài mẫu và câu để ôn. Điểm vượt thang hoặc thiếu phần nào thì không nhận.
+- **Speaking:** `startSpeaking()` walks each question through the stages `read`, `listen`, `prepare`, `talk`. Timing comes from `speakingTimes()`. Each question is one recording; at the end `mergeToWav()` joins them into one WAV file so it is sent only once. Leaving halfway deletes that attempt's recordings.
+- **Writing:** text is saved to `localStorage` as you type and goes into `tasks` on submit.
+- **Grading:** `promptReview()` writes the prompt, `parseReview()` splits the answer into scores, corrections, a model answer and sentences to review. A score out of range or a missing section is rejected.
 
-### 5.5. Ôn câu
+### 5.5. Error log
 
-Câu mới hẹn vào hôm sau. Bật ra được thì hẹn xa dần 1, 3, 7, 16, 35 ngày, chưa được thì quay về đầu. Mỗi ngày nhiều nhất 25 câu.
+`errorLog()` in `src/lib/errorlog.js` turns quiz history, test answers, corrections in takes and tasks, drill results and Gemini round mistakes into events, then scores each point with `src/core/levels.ts`. Nothing about it is stored. Points are `grammar:<lesson>`, `part:<n>`, `speaking`, `writing`; a speaking mistake of topic n counts towards grammar lesson n. `makeDrill()` builds up to 5 exercises from the learner's corrected sentences in four frames (choose, tap, order, type), graded by `src/core/grade.ts`.
 
-## 6. Cào dữ liệu
+### 5.6. Extra practice
 
-`tools/crawler/vite-plugin.mjs` gắn các đường dẫn vào server của Vite. Plugin có `apply: 'serve'` nên không có trong bản build. Mọi lệnh cần header `x-englishgym`, để trang web khác không gọi lén được.
+`app.drill` is one run of exercises, played by `Player.svelte` for the error log, the task types and the smart cards. Items follow `src/contracts/item.ts`; checking one saves a drill (`point`), a play (`typeId`) or a sentence review (`card`). Samples are in `public/content/items.json`; `BANK_TYPES` and `CHECKS` in `src/lib/practice.js` build runs from `public/content/questions`; a type with neither opens a Gemini prompt, and the pasted `LOI:` lines go to `plays`.
 
-| Đường dẫn | Chạy | Kết quả |
+### 5.6. Sentence review
+
+A new sentence is due the next day. Each correct recall pushes it out by 1, 3, 7, 16, 35 days; a miss goes back to the start. At most 25 sentences a day.
+
+## 6. Crawling
+
+`tools/crawler/vite-plugin.mjs` adds routes to the Vite server. The plugin has `apply: 'serve'`, so the build does not contain them. Running a crawl needs the `x-englishgym` header, so other sites cannot trigger it.
+
+| Route | Runs | Result |
 | --- | --- | --- |
-| `/api/crawl` | Các bước `1-download` đến `7-export` | Câu ngữ pháp, ghi vào `public/content/questions/` |
-| `/api/exams` | `exams.mjs`, `full-tests.mjs` (đề mô phỏng), `papers.mjs` (990English) | Đề nghe đọc, trả thẳng cho trình duyệt |
-| `/api/tasks` | `tasks.mjs` | Đề mẫu nói và viết của ETS, chỉ lấy chữ, trả thẳng cho trình duyệt |
+| `/api/crawl` | Steps `1-download` to `7-export` | Grammar questions, written to `public/content/questions/` |
+| `/api/exams` | `exams.mjs`, `full-tests.mjs` (mock tests), `papers.mjs` (990English) | Tests, returned straight to the browser |
+| `/api/tasks` | `tasks.mjs` | ETS speaking and writing sample, text only, returned straight to the browser |
 
-**Hai loại nguồn, hai cách xử lý:**
+**Two kinds of source, two treatments:**
 
-- VOA và Tatoeba cho đăng lại, nên câu ngữ pháp nằm trong repo.
-- Đề luyện thi có bản quyền, nên chỉ nằm trong IndexedDB và `tools/crawler/raw/` (git bỏ qua). Không ghi vào `public/`, git hay bản đưa lên mạng.
+- VOA and Tatoeba allow republishing, so grammar questions are in the repo.
+- Practice tests are copyrighted, so they only live in IndexedDB and `tools/crawler/raw/` (ignored by git). Never write them to `public/`, git or a deployed build.
 
-`npm run exams:sync` ghi đề nghe đọc đã cào ra `raw/exams.json`. Có file này thì `npm run dev` tự nạp đề lúc mở web (`loadPersonalExams()`). File được tải riêng qua URL, không nằm trong mã JS. `npm run build:personal` đóng gói luôn đề vào `dist/`, nên **chỉ dùng trên máy mình, không đưa lên mạng**.
+`npm run exams:sync` writes the crawled tests to `raw/exams.json`. With that file `npm run dev` loads the tests when the app opens (`loadPersonalExams()`). The file is fetched by URL, not compiled into the JS. `npm run build:personal` bundles the tests into `dist/`, so **use it only on your own machine and never deploy it**.
 
-## 7. Build và chạy ngoại tuyến
+## 7. Build and offline use
 
-- `vite.config.js` build ra `dist/`, rồi điền danh sách file và mã băm nội dung vào `sw.js`.
-- `sw.js` mở app từ bản đã lưu trước, nên mạng treo hay mất vẫn vào được ngay. Bản mới tải ngầm rồi chờ. `watchForUpdate()` trong `main.js` thấy bản chờ thì đặt `app.waitingUpdate`, màn hình hiện "Có bản mới". Bấm Dùng ngay thì bản mới thay bản cũ và trang tải lại. Đang mở lớp phủ thì chưa hiện, để không ngắt bài đang làm.
-- Chạy `npm run dev` thì service worker bị gỡ.
-- Vercel chạy `npm run build` theo `vercel.json`. Ghi âm cần HTTPS hoặc `localhost`.
-- Giữ cổng 3000 khi chạy trên máy, vì IndexedDB gắn với địa chỉ. Đổi cổng là không thấy dữ liệu cũ. `localhost` và bản trên Vercel cũng là hai kho riêng, chuyển qua lại bằng bản sao.
+- `vite.config.js` builds into `dist/`, then writes the file list and a content hash into `sw.js`.
+- `vite.config.js` loads the crawler plugin only for the dev server, so a build needs neither `tools/` (left out by `.vercelignore`) nor the crawler libraries.
+- Vercel serves `api/sync.js` as a function; `npm run dev` serves the same code through `tools/dev-sync.mjs`.
+- `sw.js` serves the app from cache first, so it opens at once on a slow or missing network. A new version downloads in the background and waits. When `watchForUpdate()` in `main.js` sees it, it sets `app.waitingUpdate` and the screen shows "Có bản mới" (new version). Tapping "Dùng ngay" swaps versions and reloads. It is hidden while an overlay is open, so work is not interrupted.
+- Under `npm run dev` the service worker is removed.
+- Vercel runs `npm run build` as set in `vercel.json`. Recording needs HTTPS or `localhost`.
+- Keep port 3000 locally, because IndexedDB belongs to the address. Changing it hides the old data. `localhost` and the Vercel copy are also separate stores; move between them by signing in on both, or with a backup.
 
-## 8. Kiểm tra
+## 8. Checks
 
-| Lệnh | Kiểm gì |
+| Command | Checks |
 | --- | --- |
-| `npm test` | Luật trong `core.js` và code nền của bản 4 |
-| `npm run check` | Kiểu dữ liệu, luật tầng, rồi `npm test` |
-| `cd tools/crawler && npm test` | Tách bài giảng, lọc câu, đọc đề ETS |
-| `npm run build` | Lỗi biên dịch |
+| `npm test` | Rules in `core.js`, the TypeScript base, and syncing (client against the real API with storage in memory) |
+| `npm run check` | Types, layer rules, then `npm test` |
+| `cd tools/crawler && npm test` | Lesson extraction, question filtering, ETS test reading |
+| `npm run build` | Compile errors |
 
-Giao diện, ghi âm và giọng đọc không có test tự động. Sửa giao diện thì xem lại ở 360px và 1280px, cả nền sáng và tối.
+`.github/workflows/check.yml` runs the build, `npm run check` and the crawler tests on every push. UI, recording and speech have no automated tests. After a UI change, check at 360px and 1280px, in light and dark.
 
-## 9. Vì sao làm vậy
+## 9. Why it is this way
 
-| Quyết định | Lý do |
+| Decision | Reason |
 | --- | --- |
-| Không có server | Một người dùng, web không tự gọi AI, nên không còn việc cho server |
-| Dán qua lại với Gemini | Không tốn tiền API. Đổi lại mỗi lần chấm mất vài thao tác |
-| Lời nhắn dùng dòng `a => b`, không dùng JSON | Chép JSON trên điện thoại dễ thiếu ngoặc, sai cũng khó sửa tay |
-| Một đối tượng `app` | Các màn dùng chung gần hết trạng thái, chia nhiều store thì phải nối lại với nhau |
-| Lịch ôn cố định | Vài trăm câu thì không cần thuật toán phức tạp |
-| Không quy điểm ra thang 990 | Cách quy đổi thay đổi theo từng đề, số tự tính dễ gây hiểu nhầm |
+| Almost no server | One user and no AI calls from the app; the only function is the one that syncs |
+| One account in the code | No user database or environment variables; only a hash is stored and it never reaches the browser bundle |
+| Copy and paste with Gemini | No API cost, at the price of a few taps per grading |
+| Prompts use `a => b` lines, not JSON | JSON copied on a phone easily loses brackets and is hard to fix by hand |
+| One `app` object | Screens share nearly all state, several stores would have to be wired back together |
+| Fixed review schedule | A few hundred sentences do not need a complex algorithm |
+| No conversion to the 990 scale | Conversion differs per test, and a home-made number misleads |
 
-## 10. Code nền của bản 4
+## 10. TypeScript base of the next version
 
-Viết bằng TypeScript, đi kèm [docs/plan.md](docs/plan.md). Đã có test, chưa màn nào dùng. App vẫn chạy trên `app.svelte.js` và kho `englishgym`. Kho mới tên `englishgym4`, tách hẳn kho cũ.
+Tested, but no screen uses it yet. The app still runs on `app.svelte.js` and the `englishgym` database. The new database is `englishgym4`, fully separate; the new code never alters or deletes the old one.
 
-| Thư mục | Việc |
+| Folder | Job |
 | --- | --- |
-| `src/contracts/` | Dạng dữ liệu dùng chung: bài, sự kiện, việc chờ |
-| `src/core/` | Luật thuần: chấm câu, nhóm lỗi, mức, hạn mức |
-| `src/data/` | Kho `englishgym4`. `record()` ghi một sự kiện và cộng luôn số liệu trong một transaction, `rebuild()` tính lại từ đầu |
-| `src/jobs/` | Hàng đợi việc chạy ngầm, hỏng thì hẹn làm lại |
-| `src/ai/` | Gọi Gemini, kiểm câu trả lời, nhớ kết quả |
-| `src/worker.ts`, `src/calc.ts` | Việc tính nặng chạy ở luồng riêng |
-| `src/ui/`, `src/app/` | Danh sách dài, khung bắt lỗi từng phòng. `ROOMS` đang trống |
+| `src/contracts/` | Shared data shapes: items, events, jobs |
+| `src/core/` | Pure rules: grading answers, grouping mistakes, levels, quota |
+| `src/data/` | The `englishgym4` database. `record()` writes an event and updates the totals in one transaction, `rebuild()` recomputes from scratch |
+| `src/jobs/` | Background job queue with retry on failure |
+| `src/ai/` | Calling Gemini, checking the answer, caching results |
+| `src/worker.ts`, `src/calc.ts` | Heavy computation on a worker thread |
+| `src/ui/`, `src/app/` | Long lists, a shell that contains errors per room. `ROOMS` is empty for now |
 
-Tầng nào được gọi tầng nào do `tools/check-imports.ts` kiểm. Sự kiện chỉ ghi thêm, không sửa. Muốn bỏ một việc thì ghi sự kiện `void`.
+`tools/check-imports.ts` enforces which layer may import which. Events are append-only; to cancel one, record a `void` event.
