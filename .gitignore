@@ -4,6 +4,7 @@ node_modules
 data/*.db*
 .env
 .env.local
+.env.production
 backups/
 
 # Raw data from crawling lessons
